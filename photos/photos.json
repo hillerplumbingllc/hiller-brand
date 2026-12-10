@@ -1,6 +1,19 @@
 {
  "photos": [
   {
+   "file": "lifestyle/dsc_4883.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "pets",
+    "friendly",
+    "yard"
+   ],
+   "description": "Smiling technician crouching to greet a small dog on a lawn beside blooming azaleas"
+  },
+  {
    "file": "lifestyle/dsc_4897.jpg",
    "width": 2400,
    "height": 1602,
@@ -14,6 +27,84 @@
    "description": "Smiling technician kneeling in a front yard by pink azaleas, petting a small dog and holding a Hiller dog treat"
   },
   {
+   "file": "portraits/_kr12339.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Smiling studio portrait of a technician with hand on hip, ID badge on belt, soft blue backdrop"
+  },
+  {
+   "file": "portraits/_kr12354.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "full length",
+    "happy"
+   ],
+   "description": "Full-length portrait of a smiling technician with tool bag against a light blue wall"
+  },
+  {
+   "file": "portraits/_kr12399.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Studio portrait of a smiling technician holding a tablet and tool bag on a soft blue backdrop"
+  },
+  {
+   "file": "portraits/_kr12407.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Smiling studio portrait of a technician hugging a tablet, ID badge on belt, soft blue backdrop"
+  },
+  {
+   "file": "portraits/_kr12408.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Smiling studio portrait of a technician with hands on hips, soft blue backdrop"
+  },
+  {
+   "file": "portraits/_kr12493.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Smiling studio portrait of a technician holding a tablet and tool bag on a soft blue backdrop"
+  },
+  {
    "file": "portraits/_kr12500.jpg",
    "width": 1024,
    "height": 1534,
@@ -24,6 +115,111 @@
     "technician"
    ],
    "description": "Full-length technician portrait in a doorway, holding a tablet and tool bag, smiling"
+  },
+  {
+   "file": "portraits/_kr12516.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "serious"
+   ],
+   "description": "Serious studio portrait of a technician with arms crossed on a soft blue backdrop"
+  },
+  {
+   "file": "portraits/_kr12520.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Big-smile studio portrait of a technician with arms crossed on a soft blue backdrop"
+  },
+  {
+   "file": "portraits/_kr12523.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "studio",
+    "happy"
+   ],
+   "description": "Smiling studio portrait of a young technician with arms crossed on a soft blue backdrop"
+  },
+  {
+   "file": "technicians/_kr12925.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "plumbing",
+    "tankless water heater",
+    "customer"
+   ],
+   "description": "Smiling technician and homeowner looking at an opened tankless water heater on a utility room wall"
+  },
+  {
+   "file": "technicians/_kr12980.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "plumbing",
+    "tankless water heater",
+    "customer",
+    "happy"
+   ],
+   "description": "Smiling technician pointing out features of a tankless water heater to a homeowner"
+  },
+  {
+   "file": "technicians/_kr12991.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "heating",
+    "cooling",
+    "hvac",
+    "portrait"
+   ],
+   "description": "Smiling technician beside an indoor air handler with foil ductwork, looking at camera"
+  },
+  {
+   "file": "technicians/_kr13048.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "heating",
+    "cooling",
+    "hvac"
+   ],
+   "description": "Technician working inside an open indoor air handler with foil-wrapped ductwork"
+  },
+  {
+   "file": "technicians/_kr13276.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "thermostat",
+    "customer"
+   ],
+   "description": "Technician setting a smart thermostat while explaining it to a homeowner"
   },
   {
    "file": "technicians/_kr13434.jpg",
@@ -52,6 +248,46 @@
    "description": "Technician and homeowner chatting beside a smart thermostat, phone in hand"
   },
   {
+   "file": "technicians/_kr13477.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "customer",
+    "kitchen",
+    "tablet"
+   ],
+   "description": "Technician explaining options on a tablet to a homeowner across a kitchen island"
+  },
+  {
+   "file": "technicians/_kr13538.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "kitchen",
+    "tablet",
+    "happy"
+   ],
+   "description": "Smiling technician handing a tablet to a homeowner in a white kitchen"
+  },
+  {
+   "file": "technicians/_kr13688.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "tablet",
+    "conversation"
+   ],
+   "description": "Technician reviewing a tablet with a homeowner in a bright living room"
+  },
+  {
    "file": "technicians/_mpg8666.jpg",
    "width": 1024,
    "height": 684,
@@ -63,6 +299,46 @@
     "arrival"
    ],
    "description": "Technician putting on red shoe covers on a front porch before entering a home"
+  },
+  {
+   "file": "technicians/_mpg8669.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "shoe covers",
+    "respect",
+    "arrival"
+   ],
+   "description": "Technician pulling on red shoe covers on a front porch, tool bag at his feet"
+  },
+  {
+   "file": "technicians/_mpg8698.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "lighting",
+    "porch"
+   ],
+   "description": "Technician on a ladder replacing a porch light fixture, flowers behind"
+  },
+  {
+   "file": "technicians/dsc_4443.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "heating",
+    "hvac",
+    "safety",
+    "detail"
+   ],
+   "description": "Close shot over a technician's shoulder showing the Hiller Certified Safe patch while he tests a furnace with a meter"
   },
   {
    "file": "technicians/dsc_4507.jpg",
@@ -90,6 +366,20 @@
    "description": "Technician in gloves working on AC unit wiring on a rooftop, trees behind"
   },
   {
+   "file": "technicians/dsc_4605.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "heating",
+    "cooling",
+    "hvac",
+    "filter"
+   ],
+   "description": "Technician in gloves checking a dirty air filter in an indoor air handler closet"
+  },
+  {
    "file": "technicians/dsc_4711.jpg",
    "width": 2400,
    "height": 1602,
@@ -103,6 +393,18 @@
    "description": "Technician working in an open electrical panel in a garage, brick wall on the right half for text"
   },
   {
+   "file": "technicians/dsc_4717.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "panel"
+   ],
+   "description": "Technician checking breakers in an open electrical panel on a bright white wall"
+  },
+  {
    "file": "technicians/dsc_4755.jpg",
    "width": 2400,
    "height": 1602,
@@ -113,6 +415,60 @@
     "panel"
    ],
    "description": "Smiling technician working on an electrical panel in a bright garage"
+  },
+  {
+   "file": "technicians/dsc_4850.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "family",
+    "kitchen",
+    "happy"
+   ],
+   "description": "Technician handing a Hiller teddy bear to a smiling child at a kitchen island, mom smiling behind"
+  },
+  {
+   "file": "technicians/dsc_4863.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "family",
+    "kitchen",
+    "happy"
+   ],
+   "description": "Smiling technician with a tablet and a homeowner in a bright kitchen while a child colors a Happy Hiller Home page"
+  },
+  {
+   "file": "technicians/dsc_4947.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "water heater",
+    "basement"
+   ],
+   "description": "Technician kneeling on a smiley mat testing an electric water heater in a blue basement, open wall on the right"
+  },
+  {
+   "file": "technicians/dsc_4955.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "water heater",
+    "basement"
+   ],
+   "description": "Close view of a technician in gloves testing an electric water heater element with a meter"
   },
   {
    "file": "technicians/dsc_4966.jpg",
@@ -182,6 +538,18 @@
    "description": "Technician reviewing options on a tablet with a smiling couple in their kitchen"
   },
   {
+   "file": "technicians/dsc_5252.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "generator"
+   ],
+   "description": "Technician checking an open Kohler standby generator beside a brick house and electric meter"
+  },
+  {
    "file": "technicians/dsc_5253.jpg",
    "width": 2400,
    "height": 1602,
@@ -218,6 +586,19 @@
    "description": "Technician servicing a Kohler standby generator beside a brick home"
   },
   {
+   "file": "technicians/dsc_5295.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "electrical",
+    "generator",
+    "yard"
+   ],
+   "description": "Technician seen from behind walking toward a standby generator beside a brick home, shoe covers in pocket"
+  },
+  {
    "file": "technicians/hiller-2023-168.jpg",
    "width": 2400,
    "height": 1600,
@@ -228,6 +609,19 @@
     "arrival"
    ],
    "description": "Homeowner smiling as she opens her front door to a technician seen from behind"
+  },
+  {
+   "file": "technicians/hiller-2023-173.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "arrival",
+    "happy"
+   ],
+   "description": "Smiling homeowner at her front door as a technician with a tablet walks up the porch, van visible behind"
   },
   {
    "file": "technicians/hiller-2023-178.jpg",
@@ -370,6 +764,31 @@
    "description": "Technician explaining a light switch repair to a homeowner in a wood-trimmed hallway"
   },
   {
+   "file": "technicians/hiller-2023-674.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "switch"
+   ],
+   "description": "Technician wiring a light switch beside a wood door frame, open white wall on the right"
+  },
+  {
+   "file": "technicians/hiller-2023-708.jpg",
+   "width": 1600,
+   "height": 2400,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "plumbing",
+    "drain",
+    "shoe covers"
+   ],
+   "description": "Tall shot of a technician running a drain snake in a marble shower on a smiley-face mat"
+  },
+  {
    "file": "technicians/hiller-2023-725.jpg",
    "width": 2400,
    "height": 1600,
@@ -381,6 +800,19 @@
     "shoe covers"
    ],
    "description": "Technician in shoe covers clearing a shower drain on a smiley-face mat in a marble bathroom"
+  },
+  {
+   "file": "technicians/hiller-2023-742.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "plumbing",
+    "drain",
+    "shoe covers"
+   ],
+   "description": "Technician in shoe covers running a drain snake in a marble shower, smiley-face mat, seen from above"
   },
   {
    "file": "technicians/mpg8927.jpg",
@@ -395,6 +827,19 @@
    "description": "Technician knocking at a customer's front door on a flower-lined porch"
   },
   {
+   "file": "technicians/mpg8935.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "arrival",
+    "handshake"
+   ],
+   "description": "Smiling technician shaking a homeowner's hand at the front door, shoe covers in hand"
+  },
+  {
    "file": "technicians/mpg8945.jpg",
    "width": 1024,
    "height": 684,
@@ -406,6 +851,19 @@
     "happy"
    ],
    "description": "Smiling technician shaking hands with a homeowner at the front door"
+  },
+  {
+   "file": "technicians/mpg8981.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "portrait",
+    "happy"
+   ],
+   "description": "Smiling technician with tool bag beside a Hiller van (older van wrap showing 844-MYHILLER)"
   },
   {
    "file": "technicians/mpg9080.jpg",
@@ -432,6 +890,57 @@
     "happy"
    ],
    "description": "Homeowner opening her front door to a smiling technician"
+  },
+  {
+   "file": "technicians/mpg9444.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "plumbing",
+    "detail"
+   ],
+   "description": "Technician in blue gloves inspecting a drain part in a tiled bathroom"
+  },
+  {
+   "file": "technicians/mpg9627.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "kitchen",
+    "tablet"
+   ],
+   "description": "Technician showing a tablet to a homeowner in a white marble kitchen"
+  },
+  {
+   "file": "technicians/mpg9689.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "tablet",
+    "conversation"
+   ],
+   "description": "Technician explaining options to a homeowner with a tablet in an entry hall"
+  },
+  {
+   "file": "technicians/mpg9779.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "tablet",
+    "conversation"
+   ],
+   "description": "Technician walking a homeowner through options on a tablet by a staircase"
   },
   {
    "file": "trucks/_kr13851.jpg",
@@ -523,6 +1032,19 @@
    "description": "Hiller van parked on the right of a wide brick street in front of townhomes, lots of open pavement for text"
   },
   {
+   "file": "trucks/dsc_4371.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "street",
+    "open space"
+   ],
+   "description": "Hiller van parked in front of brick townhomes, wide empty brick street below for text"
+  },
+  {
    "file": "trucks/dsc_4375.jpg",
    "width": 2400,
    "height": 1602,
@@ -610,6 +1132,32 @@
     "happy"
    ],
    "description": "Smiling technician leaning out of a Hiller van window, smiley logo beside him"
+  },
+  {
+   "file": "trucks/hiller-2023-557.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "happy",
+    "on our way"
+   ],
+   "description": "Smiling technician waving from a Hiller van with a tree-lined street and porch behind"
+  },
+  {
+   "file": "trucks/septic-truck-render.jpg",
+   "width": 2400,
+   "height": 1500,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "septic",
+    "render"
+   ],
+   "description": "3D render of the Hiller septic service truck, side view, transparent background (a render, not a photo)"
   }
  ],
  "note": "Approved Hiller photos, full frame, resized to at most 2400 px. 'subject' is where the person or main subject sits (left, center, right), so text can go on the other side. Every photo is screened: no face masks, nothing mirrored. Base URL: https://raw.githubusercontent.com/hillerplumbingllc/hiller-brand/main/photos/"
