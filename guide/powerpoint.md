@@ -20,7 +20,7 @@ Every Hiller deck is built from the official template, `template/Hiller-PowerPoi
             "Text 1": [["", "Q1 Call Center", "Results"]],
             "Text 2": "Wins and next steps",
             "Text 3": "[Presenter Name] · [Month Year]"},
-   "pictures": {"Photo": {"file": "photos/technicians/dsc_4677.jpg", "focus": [0.7, 0.5]}},
+   "pictures": {"Photo": {"file": "photos/technicians/_kr13688.jpg", "focus": [0.7, 0.5]}},
    "notes": "Welcome everyone and set up the three things we will cover."},
 
   {"use": "agenda",
