@@ -1395,19 +1395,6 @@
    "description": "Smiling technician waving from a Hiller van with a tree-lined street and porch behind"
   },
   {
-   "file": "trucks/septic-truck-render.jpg",
-   "width": 2400,
-   "height": 1500,
-   "shape": "wide",
-   "subject": "center",
-   "tags": [
-    "truck",
-    "septic",
-    "render"
-   ],
-   "description": "3D render of the Hiller septic service truck, side view, transparent background (a render, not a photo)"
-  },
-  {
    "file": "trucks/septic-truck-render.png",
    "width": 2400,
    "height": 1500,

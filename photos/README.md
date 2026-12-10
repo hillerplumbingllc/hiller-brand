@@ -1,6 +1,6 @@
 # Approved Hiller photos
 
-110 photos, all real Hiller shoots, full frame, resized to at most 2400 px on the long edge. Every photo was checked: no face masks, nothing mirrored, near-duplicates removed.
+109 photos, all real Hiller shoots, full frame, resized to at most 2400 px on the long edge. Every photo was checked: no face masks, nothing mirrored, near-duplicates removed.
 
 Claude: read `photos.json` (same list, machine readable) to pick photos. `subject` says where the person or main subject sits, so text or panels can go on the other side.
 
@@ -87,7 +87,7 @@ People: please add new photos through Hiller Marketing so they get screened and 
 | [technicians/mpg9689.jpg](technicians/mpg9689.jpg) | wide | right | Technician explaining options to a homeowner with a tablet in an entry hall |
 | [technicians/mpg9779.jpg](technicians/mpg9779.jpg) | wide | center | Technician walking a homeowner through options on a tablet by a staircase |
 
-## Trucks and vans (22)
+## Trucks and vans (21)
 
 | File | Shape | Subject | What it shows |
 |---|---|---|---|
@@ -111,7 +111,6 @@ People: please add new photos through Hiller Marketing so they get screened and 
 | [trucks/hiller-2023-546.jpg](trucks/hiller-2023-546.jpg) | wide | center | Smiling technician waving from the driver's window of a Hiller van, big smiley on the door |
 | [trucks/hiller-2023-549.jpg](trucks/hiller-2023-549.jpg) | wide | center | Smiling technician leaning out of a Hiller van window, smiley logo beside him |
 | [trucks/hiller-2023-557.jpg](trucks/hiller-2023-557.jpg) | wide | right | Smiling technician waving from a Hiller van with a tree-lined street and porch behind |
-| [trucks/septic-truck-render.jpg](trucks/septic-truck-render.jpg) | wide | center | 3D render of the Hiller septic service truck, side view, transparent background (a render, not a photo) |
 | [trucks/septic-truck-render.png](trucks/septic-truck-render.png) | wide | center | 3D render of the Hiller septic service truck, side view, transparent background (a render, not a photo) |
 
 ## Portraits (10)
