@@ -5,28 +5,29 @@ description: "Hiller (Happy Hiller) brand kit. Use whenever making anything for 
 
 # Hiller brand
 
-This skill keeps everything made for Hiller Plumbing, Heating, Cooling & Electrical on brand. The brand rules, logos, approved photos, slide art and PowerPoint template live in Hiller's public brand repository, so they are always current:
-
-`https://raw.githubusercontent.com/hillerplumbingllc/hiller-brand/main/`
+This skill keeps everything made for Hiller Plumbing, Heating, Cooling & Electrical on brand. The brand rules, logos, approved photos and the PowerPoint template live in Hiller's brand repository on GitHub, so they are always current.
 
 ## First step, every time
 
-Fetch and follow the repository's instructions before you design anything:
+Copy the kit with git and follow its instructions before you design anything:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/hillerplumbingllc/hiller-brand/main/CLAUDE.md
+git clone --depth 1 https://github.com/hillerplumbingllc/hiller-brand.git
+cat hiller-brand/CLAUDE.md
 ```
 
-Without a shell, read the same file with your web fetch tool. It tells you which guide to read for the piece you are making, how to pick and download photos from `photos/photos.json`, and how to build Claude Slides decks, Claude Design pages, PowerPoint files and documents. Download only the files the piece needs.
+Use `git clone` from github.com. Do not fetch single files from raw.githubusercontent.com: personal Claude accounts block that address by default.
 
-If the repository cannot be reached, say so plainly, follow the rules below, and leave clear placeholders where the logo and photos go. Never type "Hiller" in a font as a stand-in for the logo and never use stock or AI-generated people.
+If the clone fails, or you cannot run code, stop. Do not make a stand-in with other colors, typed logos or stock images. Tell the person: "I can't reach the Hiller brand kit from here, so I stopped instead of making something off brand. In Claude, open Settings, then Capabilities, and turn on Code execution and file creation (called Create and edit files on newer Settings pages) and Use the internet while making files. Then send your request again."
+
+PowerPoints are always built from the kit's template with its `scripts/build_deck.py`, never drawn from scratch. CLAUDE.md explains how.
 
 ## The rules that matter most
 
-1. The Hiller logo (real file from `assets/logos/`) on every slide and page: full color on light backgrounds, white on navy or photos.
+1. The Hiller logo (real file, never typed) on every slide and page.
 2. Aleo Bold for headlines, Montserrat for everything else. No other fonts.
-3. Navy `#1D4F91` is the hero, Yellow `#FFDD00` the spark. Red `#D40031` only in the logo and urgent moments, never as text on navy. The old green is retired.
-4. Real Hiller photos only, full frame. Never AI-generated people, never anyone in a face mask, never a mirrored photo.
+3. Navy `#1D4F91` is the hero, Yellow `#FFDD00` the spark. Red `#D40031` only in the logo and urgent moments. No other colors.
+4. Real Hiller photos only. Never AI-generated people, never anyone in a face mask, never a mirrored photo.
 5. Light theme by default. Navy only for covers, section breaks and closing slides.
 6. No em dashes, no emoji, no chevron or arrow graphics.
 7. Never invent facts, numbers, quotes, reviews or prices. Use obvious placeholders like `[GOAL %]` and list them for the person.

@@ -1,105 +1,87 @@
-# Building PowerPoint files from the Hiller template
+# Building a Hiller PowerPoint
 
-The official template is `template/hiller-template.potx`. It holds Hiller's Slide Master, theme colors, fonts and 26 layouts with named placeholders, so a deck built from it stays editable and on brand in PowerPoint.
+Every Hiller deck is built from the official template, `template/Hiller-PowerPoint-Template-2027.pptx`, by copying its slides and filling them in. Do not draw slides from scratch, do not start from a blank or default PowerPoint, and do not restyle anything: the template already carries the logo, colors, fonts, locked brand art and real, editable charts.
 
-## Start a deck
+`scripts/build_deck.py` does the copying. You write a short JSON plan of which template slides to use and what goes in them; the script builds the .pptx.
+
+## 1. Plan the deck
+
+- One message per slide. Match the number of slides the person asked for.
+- Start with a cover (`cover`, or one of the alternate covers), end with `closing` or `contact` if it fits the talk.
+- Pick each slide from `guide/slide-catalog.md`. Vary the layouts: text, columns, photos, numbers, charts. A layout can be used more than once.
+- Use only the person's facts. Example math they asked for (such as "a 25% lift on an illustrative $400 ticket") is fine when it is labeled illustrative. Anything else you don't know becomes a placeholder like `[GOAL %]`.
+
+## 2. Write the plan (spec.json)
+
+```json
+{"slides": [
+  {"use": "cover",
+   "text": {"Text 0": "DISTRICT MEETING",
+            "Text 1": "Three Options on Every Call",
+            "Text 2": "Elevating the standard across every trade",
+            "Text 3": "District Manager · [Month Year]"},
+   "pictures": {"Photo": {"file": "photos/technicians/dsc_4677.jpg", "focus": [0.7, 0.5]}},
+   "notes": "Open with why this matters to customers."},
+
+  {"use": "title-text",
+   "text": {"Text 1": "THE STANDARD",
+            "Text 2": "Three options, every call",
+            "Text 3": ["Present at least three meaningful options",
+                       "Explain the benefits of each one",
+                       "Let the customer choose what fits"]}},
+
+  {"use": "chart-bar-takeaways",
+   "text": {"Text 1": "THE IMPACT", "Text 2": "What a 25% lift looks like",
+            "Text 24": "Illustrative example",
+            "Text 25": ["Starting ticket: $400", "With three options: $500"]},
+   "charts": {"Column chart": {"categories": ["One option", "Three options"],
+                               "series": {"Average ticket": [400, 500]},
+                               "number_format": "$#,##0"}}},
+
+  {"use": "agenda",
+   "text": {"Text 2": [["Why it matters", "Customers choose, we educate"],
+                       ["The standard", "Three options on every call"]]}}
+]}
+```
+
+Each slide has `use` (a slide key from the catalog) and any of:
+
+| Field | What it does |
+|---|---|
+| `text` | Part name to new text. A string is one paragraph. A list is one paragraph per item (bullets, agenda items, lines). When the catalog shows a paragraph as `"a" + "b"`, it has two styled parts (a bold topic and a smaller description, for example): pass them as a list inside the list, `[["Topic", "Description"]]`. In a list box, item 1 takes style 1 and later items the style the catalog names; for a sub-point write `{"style": 2, "text": "..."}` where the catalog lists that style. |
+| `pictures` | Part name to a photo: a path in `photos/` (or a file the person gave you), or `{"file": ..., "focus": [x, y], "alt": ...}`. The photo is cropped to fill the frame without stretching; `focus` (0 to 1) keeps the subject in view. Pick by the descriptions in `photos/photos.json`. |
+| `charts` | Part name to `{"categories": [...], "series": {"Name": [numbers]}, "number_format": "#,##0"}`. The chart stays a real PowerPoint chart that people can edit with Edit Data. Use the person's numbers or clearly labeled illustrative ones. |
+| `tables` | Part name to a list of rows (the first row is the header). Rows are added or removed to fit; every row needs the table's number of columns. |
+| `delete` | Part names to remove, such as an unused card's heading and text, or a template headshot you have no photo for. Delete every part of a card together (the catalog's positions show which parts sit together). |
+| `notes` | Speaker notes. The template's own notes are instructions, so the script replaces them; give every slide notes or they end up empty. |
+
+Rules for the plan:
+
+- Keep each text within the catalog's `max` characters. Shorter is better; headlines fit on one line.
+- Fill or delete every text part on a slide you use. The script lists anything still showing the template's example text.
+- Locked parts (logo, overlays, backgrounds) are not in the catalog and cannot be changed. Do not add another logo.
+- Photos of named people (team, leader, closing headshot): use them only with the person's own name, or delete them. Never leave a template headshot beside someone else's name.
+- No em dashes anywhere: the script refuses them.
+
+## 3. Build
 
 ```bash
-python3 scripts/new_deck_from_template.py "/path/to/Deck Name.pptx"
+pip install python-pptx 2>/dev/null   # only if it is missing
+python3 scripts/build_deck.py spec.json "Deck Name.pptx"
 ```
 
-This writes an empty .pptx with every Hiller layout and no sample slides. (python-pptx cannot open the .potx directly; this script converts it.) Run it from the repository folder; it finds the template on its own.
+Run it from the `hiller-brand` folder. If it stops, its message names the slide and part to fix.
 
-## Fill it with python-pptx
+## 4. Look at every slide
 
-```python
-from pptx import Presentation
-from pptx.chart.data import CategoryChartData
-from pptx.enum.chart import XL_CHART_TYPE
+Render the deck and look at each slide:
 
-PHOTOS = "hiller-brand/photos/"   # after downloading, see CLAUDE.md
-prs = Presentation("Deck Name.pptx")
-L = {layout.name: layout for layout in prs.slide_layouts}
-
-s = prs.slides.add_slide(L["Cover (Photo)"])
-s.placeholders[15].insert_picture(PHOTOS + "[a wide photo from photos.json].jpg")
-s.placeholders[0].text = "Q1 Service Review"
-s.placeholders[13].text = "Hiller Operations"          # small caps label
-s.placeholders[1].text = "Bookings, capacity and reviews"
-s.placeholders[14].text = "[Presenter]  ·  [Month Year]"
-
-s = prs.slides.add_slide(L["Title and Text"])
-s.placeholders[20].text = "Customer feedback"           # eyebrow label
-s.placeholders[0].text = "What customers told us"
-tf = s.placeholders[1].text_frame
-tf.text = "On-time arrival drives five-star reviews"
-tf.add_paragraph().text = "True Transparency Pricing builds trust"
-
-s = prs.slides.add_slide(L["Chart"])
-s.placeholders[20].text = "Bookings"
-s.placeholders[0].text = "Same-day bookings rose every month"
-data = CategoryChartData()
-data.categories = ["Jan", "Feb", "Mar"]
-data.add_series("Booked", (120, 140, 155))              # real numbers only
-chart = s.placeholders[1].insert_chart(XL_CHART_TYPE.COLUMN_CLUSTERED, data).chart
-chart.has_title = False                                 # the slide title carries the point
-chart.has_legend = False                                # one series needs no legend
-s.placeholders[21].text = "Source: [source]"
-
-prs.save("Deck Name.pptx")
+```bash
+soffice --headless --convert-to pdf "Deck Name.pptx" && pdftoppm -png -r 50 "Deck Name.pdf" slide
 ```
 
-Rules for PowerPoint output:
+(If a pptx skill is available, use its render step instead.) Fix text that overflows its box or runs into another part by shortening it, then rebuild. If you cannot render, keep every text well under its `max`.
 
-- Use layouts and placeholders; do not draw loose text boxes over them. Fill every placeholder you keep, and delete the ones you do not need (`sp = ph._element; sp.getparent().remove(sp)`) so no "Click to add text" prompts remain.
-- Photos go into picture placeholders with `insert_picture`, which crops to fill. Pick photos whose subject suits the crop (see `photos/photos.json`).
-- The logo, slide numbers, navy panels and accent rules are already on the layouts. Do not add another logo.
-- Text is styled by the layouts (Aleo headlines, Montserrat body, brand colors). Avoid setting fonts or colors by hand except for emphasis (bold).
-- Charts pick up the theme colors (navy first). Turn off the chart's own title when the slide title says it.
-- Keep text short enough to fit; the layouts are sized for about 6 bullets.
-- If a pptx skill is available, render the deck to images and look at every slide before handing it over.
+## 5. Hand it over
 
-## Layouts and placeholder numbers
-
-Slide number placeholders (idx 12) are left out of this table; they fill themselves.
-
-| Layout | Placeholders (idx name) |
-|---|---|
-| Cover (Photo) | 15 Photo; 0 Title 1; 13 Label; 1 Subtitle 2; 14 Presenter and Date |
-| Cover (Photo Mosaic) | 13 Label; 0 Title 1; 1 Subtitle 2; 14 Presenter and Date; 15 Photo Large; 16 Photo Top; 17 Photo Bottom |
-| Agenda | 20 Label; 0 Title 1; 1 Agenda List; 15 Photo |
-| Section Break (Full Photo) | 15 Photo; 0 Title 1; 13 Section Label |
-| Section Break (Photo Band) | 15 Photo; 13 Section Tab; 0 Title 1; 14 Section Description; 16 Section Number |
-| Title and Text | 20 Label; 0 Title 1; 1 Body 2 |
-| Title and Text (Small Text) | 20 Label; 0 Title 1; 1 Body 2 |
-| Two Columns | 20 Label; 0 Title 1; 1 Body 2; 2 Body 3 |
-| Comparison | 20 Label; 0 Title 1; 13 Heading 1; 1 Body 2; 14 Heading 2; 2 Body 3 |
-| Three Columns | 20 Label; 0 Title 1; 13 Heading 1; 1 Text 1; 14 Heading 2; 2 Text 2; 15 Heading 3; 3 Text 3 |
-| Text and Photo | 20 Label; 0 Title 1; 1 Body 2; 15 Photo |
-| Table | 20 Label; 0 Title 1; 1 Table 2; 21 Source Note |
-| Chart | 20 Label; 0 Title 1; 1 Chart 2; 21 Source Note |
-| Chart and Notes | 20 Label; 0 Title 1; 1 Chart 2; 13 Notes Heading; 2 Notes |
-| Big Numbers | 20 Label; 0 Title 1; 13 Number 1; 1 Number Label 1; 14 Number 2; 2 Number Label 2; 15 Number 3; 3 Number Label 3; 21 Source Note |
-| Timeline | 20 Label; 0 Title 1; 13 Step Number 1; 22 Step Heading 1; 1 Step Text 1; 14 Step Number 2; 23 Step Heading 2; 2 Step Text 2; 15 Step Number 3; 24 Step Heading 3; 3 Step Text 3; 16 Step Number 4; 25 Step Heading 4; 4 Step Text 4 |
-| Do and Don’t | 20 Label; 0 Title 1; 15 Photo 1; 1 Text 1; 16 Photo 2; 2 Text 2 |
-| Team | 20 Label; 0 Title 1; 15 Photo 1; 26 Name 1; 1 Role 1; 16 Photo 2; 27 Name 2; 2 Role 2; 17 Photo 3; 28 Name 3; 3 Role 3; 18 Photo 4; 29 Name 4; 4 Role 4 |
-| Two Photos | 20 Label; 0 Title 1; 15 Photo 1; 1 Caption 1; 16 Photo 2; 2 Caption 2 |
-| Photo Grid | 20 Label; 0 Title 1; 15 Photo Large; 16 Photo Top Right; 17 Photo Bottom Right |
-| Big Photo | 15 Photo; 13 Caption |
-| Quote | 13 Quote; 14 Attribution; 15 Photo |
-| Statement | 13 Highlight Label; 0 Statement; 14 Supporting Line |
-| Title Only | 20 Label; 0 Title 1 |
-| Blank | none |
-| Closing | 15 Photo; 0 Title 1; 13 Contact Details |
-
-Notes on a few layouts:
-
-- **Cover (Photo):** use a wide photo with the person in the right third; the navy panel covers the left two thirds.
-- **Section Break (Full Photo):** the title shows in large capitals; keep it to one short line. Label example: "Hiller  |  Section 01".
-- **Section Break (Photo Band):** Section Tab like "Section 02", Section Number like "02".
-- **Big Numbers:** numbers such as "98%" or "12,400"; labels are one short line each.
-- **Closing:** Title "Thank you"; Contact Details is the presenter's name, title, email and phone, one per line.
-
-## Patterns that are not PowerPoint layouts yet
-
-The live Hiller template deck in Claude also has patterns that this .potx does not include yet: leader note, mission and values, services overview, icon features, process, stats with photo, donut chart, KPI scorecard, roadmap, SWOT, plans and pricing, testimonials, quote with photo, before and after, and contact. In PowerPoint, build these on the **Title Only** layout following `presentations.md`, using brand colors and fonts; a future version of the template will add them as layouts.
+Send the .pptx file. In your reply, list every placeholder or illustrative number the person needs to check or fill in. The fonts are embedded in the file, so it looks right in PowerPoint without installing anything.
