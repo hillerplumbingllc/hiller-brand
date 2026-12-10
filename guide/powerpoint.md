@@ -34,7 +34,7 @@ A Hiller deck should feel like a designed presentation, not a document. Choose e
 More rules for a deck people want to watch:
 
 - **Fill the layout.** Each layout is designed for an amount of content: a card meant for four lines looks empty with one. If your text fills less than half of a box, choose a smaller layout (icon rows, big numbers) or give it more substance. `build_deck.py` warns about boxes that are mostly empty.
-- **Never use the same layout on two slides in a row**, and don't repeat a layout more than twice in a deck.
+- **Reusing a layout is fine** when it is the right one for the content.
 - **Use each photo only once per deck**, never use a photo whose description says it shows the older van wrap (844-MYHILLER), and pick photos that match the slide: the trade being discussed, a technician with a customer for customer-experience points, a tablet for coaching or reviews.
 - **Six or fewer words in a headline when you can.** Short headlines and short lines beat full sentences on slides. Put the detail in the speaker notes.
 - **Don't say the same thing twice.** If two slides would list the same items (for example the GM's tools as both "your role" and "action items"), merge them into one slide and use the freed slide for something new.
@@ -86,6 +86,7 @@ Each slide has `use` (a slide key from the catalog) and any of these. The exampl
 | `pictures` | Part name to a photo: a path in `photos/` (or a file the person gave you), or `{"file": ..., "focus": [x, y], "alt": ...}`. The photo is cropped to fill the frame without stretching; `focus` (0 to 1) keeps the subject in view. Pick by the descriptions in `photos/photos.json`. |
 | `charts` | Part name to `{"categories": [...], "series": {"Name": [numbers]}, "number_format": "#,##0"}`. The chart stays a real PowerPoint chart that people can edit with Edit Data. Use the person's numbers or clearly labeled illustrative ones. |
 | `tables` | Part name to a list of rows (the first row is the header). Rows are added or removed to fit; every row needs the table's number of columns. |
+| `autosize` | On by default: body text grows to fill the space under it and reads well on a screen or video call (up to 28pt, 20pt inside cards). Set `"autosize": false` on a slide to keep the template's sizes. |
 | `move` | Part name to a new position or size in pixels on the 1280 x 720 slide, any of `{"x", "y", "w", "h"}`. Use it to close a gap after deleting something, such as moving the closing slide's name left after removing the headshot. |
 | `delete` | Part names to remove, such as an unused card's heading and text, or a template headshot you have no photo for. Delete every part of a card together (the catalog's positions show which parts sit together). |
 | `notes` | Speaker notes. The template's own notes are instructions, so the script replaces them; give every slide notes or they end up empty. |

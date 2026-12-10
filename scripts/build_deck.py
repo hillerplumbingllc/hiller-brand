@@ -137,6 +137,85 @@ def box_fit(shape):
     return need, box_h, avail_w
 
 
+def _scale_text(shape, k):
+    """Scale every font size and point-based spacing in a text box by k (from the template's sizes)."""
+    body = shape.text_frame._txBody
+    for el in body.iter():
+        tag = el.tag.split("}")[1]
+        if tag in ("rPr", "endParaRPr", "defRPr") and el.get("sz"):
+            base = int(el.get("_base_sz") or el.get("sz")); el.set("_base_sz", str(base))
+            el.set("sz", str(int(round(base * k / 50.0)) * 50))       # half-point steps
+        elif tag == "spcPts" and el.getparent().tag.split("}")[1] in ("lnSpc", "spcBef", "spcAft"):
+            base = int(el.get("_base_val") or el.get("val")); el.set("_base_val", str(base))
+            el.set("val", str(int(round(base * k))))
+    for el in body.iter():
+        for a in ("_base_sz", "_base_val"):
+            if a in el.attrib: pass
+
+
+def autosize(slide, shape):
+    """Make body text easy to read on a screen: extend the box into empty space below it, then size the text up
+    to fill it. Headlines and one-line labels keep their designed size."""
+    body = shape.text_frame._txBody
+    runs = list(body.iter(qn("a:r")))
+    if not runs: return
+    sizes = [_rstyle(r)[1] for r in runs]
+    faces = {(r.find(qn("a:rPr")).find(qn("a:latin")).get("typeface", "") if r.find(qn("a:rPr")) is not None and r.find(qn("a:rPr")).find(qn("a:latin")) is not None else "") for r in runs}
+    if max(sizes) > 22 or any("aleo" in f.lower() for f in faces) and len(body.findall(qn("a:p"))) == 1:
+        return                                   # headlines, big numbers, single-line Aleo headings
+    if any(_rstyle(r)[3] for r in runs) or max(sizes) < 9:
+        return                                   # caps eyebrows and fine print
+    x0, x1 = shape.left, shape.left + shape.width
+    y0, y1 = shape.top, shape.top + shape.height
+    limit = 640 * EMU_PER_PX                     # keep clear of the logo
+    inside_card = False
+    for o in slide.shapes:
+        if o._element is shape._element or (o.width >= 1270 * EMU_PER_PX and o.height >= 715 * EMU_PER_PX): continue
+        ox0, ox1, oy0, oy1 = o.left, o.left + o.width, o.top, o.top + o.height
+        if ox0 <= x0 and ox1 >= x1 and oy0 <= y0 and oy1 >= y1:          # a card around the box
+            limit = min(limit, oy1 - 24 * EMU_PER_PX); inside_card = True
+        elif ox0 < x1 and ox1 > x0 and oy0 >= y1 - 2 * EMU_PER_PX:      # something below, in the same column
+            limit = min(limit, oy0 - 16 * EMU_PER_PX)
+    if limit > y1:
+        shape.height = int(limit - y0)
+    cap = 20 if inside_card else 28
+    # keep the hierarchy: body text never outgrows the heading right above it in the same column
+    for o in slide.shapes:
+        if o._element is shape._element or not o.has_text_frame or not o.text_frame.text.strip(): continue
+        if o.left < x1 and o.left + o.width > x0 and 0 <= y0 - (o.top + o.height) <= 40 * EMU_PER_PX:
+            hs = [_rstyle(r)[1] for r in o.text_frame._txBody.iter(qn("a:r"))]
+            if hs: cap = min(cap, max(hs) - 2)
+    best = 1.0
+    k = 1.05
+    while k <= 1.6 and max(sizes) * k <= cap:
+        _scale_text(shape, k)
+        need, have, _ = box_fit(shape)
+        if need > have * 0.92: break
+        best = k; k += 0.05
+    _scale_text(shape, best)
+    for el in body.iter():
+        el.attrib.pop("_base_sz", None); el.attrib.pop("_base_val", None)
+    # still lots of room: spread the paragraphs out so a short list fills its area instead of huddling at the top
+    paras = [p for p in body.findall(qn("a:p")) if para_text(p).strip()]
+    need, have, _ = box_fit(shape)
+    if len(paras) > 1 and need < have * 0.7:
+        size_pt = max(_rstyle(r)[1] for r in body.iter(qn("a:r")))
+        extra_pt = min((have * 0.75 - need) / (len(paras) - 1) / PX_PER_PT, size_pt * 0.9)
+        for p in paras[1:]:
+            ppr = p.find(qn("a:pPr"))
+            if ppr is None:
+                ppr = p.makeelement(qn("a:pPr"), {}); p.insert(0, ppr)
+            bef = ppr.find(qn("a:spcBef"))
+            if bef is None:
+                bef = ppr.makeelement(qn("a:spcBef"), {})
+                ls = ppr.find(qn("a:lnSpc"))
+                (ls.addnext(bef) if ls is not None else ppr.insert(0, bef))
+            pts = bef.find(qn("a:spcPts"))
+            cur = int(pts.get("val")) if pts is not None else 0
+            for c in list(bef): bef.remove(c)
+            el = bef.makeelement(qn("a:spcPts"), {"val": str(int(cur + extra_pt * 100))}); bef.append(el)
+
+
 # ---------- step 1: copy template slides at the package level (handles using one layout more than once)
 def prepare_package(order):
     """order: template slide numbers (1-based) in output order. Returns pptx bytes holding exactly those slides."""
@@ -395,6 +474,10 @@ def main(spec_path, out_path):
             if name not in shapes: fail("%s: cannot delete %r, no such part" % (where, name))
             if "(locked)" in name: fail("%s: %s is locked brand art; leave it" % (where, name))
             el = shapes[name]._element; el.getparent().remove(el)
+        if s.get("autosize", True):
+            for sh in slide.shapes:
+                if sh.has_text_frame and sh.name in s.get("text", {}) and sh.name not in s.get("move", {}):
+                    autosize(slide, sh)
         # speaker notes: the template's notes are instructions, so replace them
         if slide.has_notes_slide or s.get("notes"):
             slide.notes_slide.notes_text_frame.text = s.get("notes", "")
@@ -418,12 +501,6 @@ def main(spec_path, out_path):
     if len(text_only) > 1:
         design.append("slides %s use text-only layouts. Keep it to one per deck: use icon-features, timeline, process-photo, "
                       "text-photo, big-numbers or statement instead." % ", ".join(map(str, text_only)))
-    for i in range(1, len(uses)):
-        if uses[i] == uses[i - 1]:
-            design.append("slides %d and %d both use %s. Never use the same layout twice in a row." % (i, i + 1, uses[i]))
-    for u in set(uses):
-        if uses.count(u) > 2 and u not in ("section", "section-band"):
-            design.append("%s is used %d times. Vary the layouts." % (u, uses.count(u)))
     import hashlib
     seen_photo = {}
     for i, slide in enumerate(prs.slides, 1):
