@@ -1,0 +1,616 @@
+{
+ "photos": [
+  {
+   "file": "lifestyle/dsc_4897.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "lifestyle",
+    "customer care",
+    "happy"
+   ],
+   "description": "Smiling technician kneeling in a front yard by pink azaleas, petting a small dog and holding a Hiller dog treat"
+  },
+  {
+   "file": "portraits/_kr12500.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "portrait",
+    "technician"
+   ],
+   "description": "Full-length technician portrait in a doorway, holding a tablet and tool bag, smiling"
+  },
+  {
+   "file": "technicians/_kr13434.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "customer",
+    "thermostat",
+    "heating",
+    "cooling"
+   ],
+   "description": "Homeowner and technician looking at a phone app next to a smart thermostat"
+  },
+  {
+   "file": "technicians/_kr13437.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "thermostat"
+   ],
+   "description": "Technician and homeowner chatting beside a smart thermostat, phone in hand"
+  },
+  {
+   "file": "technicians/_mpg8666.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "shoe covers",
+    "respect",
+    "arrival"
+   ],
+   "description": "Technician putting on red shoe covers on a front porch before entering a home"
+  },
+  {
+   "file": "technicians/dsc_4507.jpg",
+   "width": 1602,
+   "height": 2400,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "cooling",
+    "hvac",
+    "rooftop"
+   ],
+   "description": "Technician in gloves using a drill on a rooftop AC unit, tool bag beside him"
+  },
+  {
+   "file": "technicians/dsc_4517.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac"
+   ],
+   "description": "Technician in gloves working on AC unit wiring on a rooftop, trees behind"
+  },
+  {
+   "file": "technicians/dsc_4711.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "panel",
+    "open space"
+   ],
+   "description": "Technician working in an open electrical panel in a garage, brick wall on the right half for text"
+  },
+  {
+   "file": "technicians/dsc_4755.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "panel"
+   ],
+   "description": "Smiling technician working on an electrical panel in a bright garage"
+  },
+  {
+   "file": "technicians/dsc_4966.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "drain",
+    "open space"
+   ],
+   "description": "Technician in gloves working on a basement drain pipe with a pipe wrench, open wall on the right"
+  },
+  {
+   "file": "technicians/dsc_5007.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "drain camera"
+   ],
+   "description": "Technician running a drain camera line in a basement, monitor on the floor"
+  },
+  {
+   "file": "technicians/dsc_5080.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "thermostat",
+    "heating",
+    "cooling",
+    "open space"
+   ],
+   "description": "Technician in gloves installing a thermostat base, large open cream wall on the right for text"
+  },
+  {
+   "file": "technicians/dsc_5089.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "thermostat",
+    "heating",
+    "cooling",
+    "open space"
+   ],
+   "description": "Technician in gloves adjusting a wall thermostat in a hallway, wide open wall on the right for text"
+  },
+  {
+   "file": "technicians/dsc_5201.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "tablet",
+    "pricing",
+    "happy"
+   ],
+   "description": "Technician reviewing options on a tablet with a smiling couple in their kitchen"
+  },
+  {
+   "file": "technicians/dsc_5253.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "generator"
+   ],
+   "description": "Technician opening a Kohler generator beside meters on a brick wall"
+  },
+  {
+   "file": "technicians/dsc_5276.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "electrical",
+    "generator"
+   ],
+   "description": "Technician checking inside an open Kohler standby generator beside a brick home, tool bag in front"
+  },
+  {
+   "file": "technicians/dsc_5278.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "generator"
+   ],
+   "description": "Technician servicing a Kohler standby generator beside a brick home"
+  },
+  {
+   "file": "technicians/hiller-2023-168.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "arrival"
+   ],
+   "description": "Homeowner smiling as she opens her front door to a technician seen from behind"
+  },
+  {
+   "file": "technicians/hiller-2023-178.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "cooling",
+    "hvac"
+   ],
+   "description": "Technician checking an AC condenser with a meter between two outdoor units"
+  },
+  {
+   "file": "technicians/hiller-2023-182.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "cooling",
+    "hvac"
+   ],
+   "description": "Technician testing an outdoor AC unit with gauges and a meter, tool bag at his feet"
+  },
+  {
+   "file": "technicians/hiller-2023-214.jpg",
+   "width": 1600,
+   "height": 2400,
+   "shape": "tall",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac"
+   ],
+   "description": "Tall shot of a technician reading a clamp meter between AC units, red tool bag in front"
+  },
+  {
+   "file": "technicians/hiller-2023-232.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac"
+   ],
+   "description": "Close view of a technician testing an outdoor AC unit with a clamp meter and gauges"
+  },
+  {
+   "file": "technicians/hiller-2023-248.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac",
+    "happy"
+   ],
+   "description": "Smiling technician working with a screwdriver at an AC unit with gauges attached"
+  },
+  {
+   "file": "technicians/hiller-2023-258.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac"
+   ],
+   "description": "Low-angle shot of a technician reading a clamp meter at an AC unit"
+  },
+  {
+   "file": "technicians/hiller-2023-270.jpg",
+   "width": 1600,
+   "height": 2400,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "cooling",
+    "hvac",
+    "portrait",
+    "happy"
+   ],
+   "description": "Tight portrait of a smiling technician holding a clamp meter by an AC unit"
+  },
+  {
+   "file": "technicians/hiller-2023-281.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac",
+    "happy",
+    "portrait"
+   ],
+   "description": "Technician smiling at the camera while testing an outdoor AC unit"
+  },
+  {
+   "file": "technicians/hiller-2023-621.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "arrival",
+    "happy"
+   ],
+   "description": "Smiling homeowner opening her front door to a technician on the porch"
+  },
+  {
+   "file": "technicians/hiller-2023-631.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "arrival",
+    "happy"
+   ],
+   "description": "Homeowner waving hello to a smiling technician at her front door"
+  },
+  {
+   "file": "technicians/hiller-2023-659.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "electrical",
+    "customer",
+    "conversation"
+   ],
+   "description": "Technician explaining a light switch repair to a homeowner in a wood-trimmed hallway"
+  },
+  {
+   "file": "technicians/hiller-2023-725.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "plumbing",
+    "drain",
+    "shoe covers"
+   ],
+   "description": "Technician in shoe covers clearing a shower drain on a smiley-face mat in a marble bathroom"
+  },
+  {
+   "file": "technicians/mpg8927.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "arrival",
+    "doorbell"
+   ],
+   "description": "Technician knocking at a customer's front door on a flower-lined porch"
+  },
+  {
+   "file": "technicians/mpg8945.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "arrival",
+    "happy"
+   ],
+   "description": "Smiling technician shaking hands with a homeowner at the front door"
+  },
+  {
+   "file": "technicians/mpg9080.jpg",
+   "width": 1024,
+   "height": 684,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "arrival",
+    "truck",
+    "happy"
+   ],
+   "description": "Smiling technician walking up from a Hiller van carrying his tool bag"
+  },
+  {
+   "file": "technicians/mpg9136.jpg",
+   "width": 1024,
+   "height": 1534,
+   "shape": "tall",
+   "subject": "right",
+   "tags": [
+    "customer",
+    "arrival",
+    "happy"
+   ],
+   "description": "Homeowner opening her front door to a smiling technician"
+  },
+  {
+   "file": "trucks/_kr13851.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "portrait",
+    "pride"
+   ],
+   "description": "Technician standing confidently beside a Hiller van under a blue sky"
+  },
+  {
+   "file": "trucks/_kr13861.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "team",
+    "portrait"
+   ],
+   "description": "Two technicians standing beside a Hiller van, one smiling with a tool bag"
+  },
+  {
+   "file": "trucks/_kr13865.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "team",
+    "portrait"
+   ],
+   "description": "Two smiling technicians standing beside a Hiller van under a blue sky"
+  },
+  {
+   "file": "trucks/_kr13872.jpg",
+   "width": 1024,
+   "height": 683,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "portrait",
+    "pride"
+   ],
+   "description": "Young technician with tool bag standing beside a Hiller van under a blue sky"
+  },
+  {
+   "file": "trucks/dsc_4366.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "street"
+   ],
+   "description": "Front three-quarter view of a Hiller van parked on a brick street with greenery"
+  },
+  {
+   "file": "trucks/dsc_4367.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "street"
+   ],
+   "description": "Hiller van parked on a brick street in front of townhomes, cones-free wide shot with lots of open pavement"
+  },
+  {
+   "file": "trucks/dsc_4369.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "street",
+    "open space"
+   ],
+   "description": "Hiller van parked on the right of a wide brick street in front of townhomes, lots of open pavement for text"
+  },
+  {
+   "file": "trucks/dsc_4375.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "street"
+   ],
+   "description": "Hiller van parked on a brick street by modern townhomes, rear and side logos visible"
+  },
+  {
+   "file": "trucks/hiller-2023-496.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "truck",
+    "customer",
+    "on our way"
+   ],
+   "description": "Homeowner waving to a technician in a Hiller van, van fills the right side"
+  },
+  {
+   "file": "trucks/hiller-2023-497.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "customer"
+   ],
+   "description": "Hiller van driving past as a homeowner waves in the foreground"
+  },
+  {
+   "file": "trucks/hiller-2023-512.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "customer",
+    "on our way"
+   ],
+   "description": "Technician waving from a Hiller van as a homeowner waves from the front walk"
+  },
+  {
+   "file": "trucks/hiller-2023-518.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "customer",
+    "on our way"
+   ],
+   "description": "Technician waving from a Hiller van parked on a tree-lined street while a homeowner waves back in the foreground"
+  },
+  {
+   "file": "trucks/hiller-2023-546.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "happy",
+    "on our way"
+   ],
+   "description": "Smiling technician waving from the driver's window of a Hiller van, big smiley on the door"
+  },
+  {
+   "file": "trucks/hiller-2023-549.jpg",
+   "width": 2400,
+   "height": 1600,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "portrait",
+    "happy"
+   ],
+   "description": "Smiling technician leaning out of a Hiller van window, smiley logo beside him"
+  }
+ ],
+ "note": "Approved Hiller photos, full frame, resized to at most 2400 px. 'subject' is where the person or main subject sits (left, center, right), so text can go on the other side. Every photo is screened: no face masks, nothing mirrored. Base URL: https://raw.githubusercontent.com/hillerplumbingllc/hiller-brand/main/photos/"
+}
