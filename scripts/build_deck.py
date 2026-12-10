@@ -400,13 +400,38 @@ def main(spec_path, out_path):
         for part in cat[s["use"]]["parts"]:
             if part["kind"] == "text":
                 examples.setdefault(i, []).append((part["name"], part["example"]))
-    fit = []
+    fit, design = [], []
     for i, (slide, s) in enumerate(zip(prs.slides, slides), 1):
         for sh in slide.shapes:
             if sh.has_text_frame and sh.name in s.get("text", {}):
                 need, have, _ = box_fit(sh)
                 if need > have + 1.5:
                     fit.append("slide %d %s: needs about %d px of height, the box has %d. Shorten it." % (i, sh.name, need, have))
+                elif have > 150 and need < have * 0.35 and not any(x.has_chart for x in slide.shapes):
+                    design.append("slide %d (%s) %s: the text fills only %d%% of its box, so the slide will look empty. "
+                                  "Add substance or choose a layout made for less text (see \"Make it look good\")."
+                                  % (i, s["use"], sh.name, round(100 * need / have)))
+    # layout variety and photo reuse
+    uses = [s["use"] for s in slides]
+    text_only = [i + 1 for i, u in enumerate(uses) if cat[u].get("text_only")]
+    if len(text_only) > 1:
+        design.append("slides %s use text-only layouts. Keep it to one per deck: use icon-features, timeline, process-photo, "
+                      "text-photo, big-numbers or statement instead." % ", ".join(map(str, text_only)))
+    for i in range(1, len(uses)):
+        if uses[i] == uses[i - 1]:
+            design.append("slides %d and %d both use %s. Never use the same layout twice in a row." % (i, i + 1, uses[i]))
+    for u in set(uses):
+        if uses.count(u) > 2 and u not in ("section", "section-band"):
+            design.append("%s is used %d times. Vary the layouts." % (u, uses.count(u)))
+    import hashlib
+    seen_photo = {}
+    for i, slide in enumerate(prs.slides, 1):
+        for sh in slide.shapes:
+            if sh.shape_type == 13 and "logo" not in sh.name.lower() and "(locked)" not in sh.name and sh.width > 200 * EMU_PER_PX:
+                h = hashlib.sha1(sh.image.blob).hexdigest()
+                if h in seen_photo and seen_photo[h] != i:
+                    design.append("slides %d and %d show the same photo. Use each photo once per deck." % (seen_photo[h], i))
+                seen_photo.setdefault(h, i)
     prs.save(out_path)
     # report anything still showing template example text
     check = Presentation(out_path)
@@ -422,6 +447,9 @@ def main(spec_path, out_path):
             if ex_first.strip() in [pp.text.strip() for pp in sh.text_frame.paragraphs]:
                 leftovers.append("slide %d %s: %r" % (i, name, sh.text_frame.text[:60]))
     print("Built %s with %d slides." % (out_path, len(check.slides)))
+    if design:
+        print("Design checks (fix these so the deck looks designed, not like a document):")
+        for l in design: print("  " + l)
     if fit:
         print("Text that probably will not fit (fix before handing over):")
         for l in fit: print("  " + l)

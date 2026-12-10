@@ -29,6 +29,39 @@ TIPS = {"plans-pricing": "For options or packages, not only monthly plans. Every
         "team-4": "Real employees. Use only with the right names, or swap in the right photos.",
         "team-6": "Real employees. Use only with the right names, or swap in the right photos.",
         "icon-features": "The icons stay as they are (clock, check mark, thumbs up), so pick points they suit."}
+# what each layout is best for; "text" layouts have no picture, icons, numbers or chart, so use them sparingly
+BEST_FOR = {
+ "cover": "Opening slide with a strong photo.", "cover-mosaic": "Opening slide with three photos.",
+ "cover-two-techs": "Opening slide.", "cover-tablet": "Opening slide.", "cover-van": "Opening slide.", "cover-building": "Opening slide.",
+ "agenda": "The order of the talk, 3 to 4 topics, with a photo.",
+ "leader-message": "A short message from a named leader, with their photo.",
+ "vision-values": "Hiller's vision and the five groups it serves (WIN5). Company content, not general use.",
+ "services": "Four trades or four categories, each with an icon and a short line.",
+ "section": "Section break with a full photo: one short title.", "section-band": "Section break with a photo band and a number.",
+ "title-text": "TEXT ONLY. A short list that has no better home. Prefer text-photo.",
+ "title-text-small": "TEXT ONLY. A procedure or policy that needs full sentences.",
+ "two-columns": "TEXT ONLY. Two lists side by side.",
+ "comparison": "TEXT ONLY. Two options or before and after, 3 to 5 points each. Prefer do-dont or chart when it fits.",
+ "three-columns": "TEXT ONLY. Three ideas that each need 3 to 5 lines. For short ideas use icon-features or services.",
+ "text-photo": "A point and 3 to 4 supporting lines, with a photo. The default for most talking points.",
+ "icon-features": "Three short points with icons and a photo: roles, expectations, benefits, action items.",
+ "process-photo": "Four numbered steps with a photo: how to do something, in order.",
+ "table": "Data the audience needs to read row by row.",
+ "chart-line": "A trend over time.", "chart-bar-takeaways": "Comparing a few values, with 2 to 3 takeaways.",
+ "chart-donut": "Parts of a whole, 2 to 4 parts.", "kpi-scorecard": "Three measures against goal, plus a trend.",
+ "big-numbers": "Three headline numbers or short facts (3+, 24/7, 98%).", "stats-photo": "Four numbers with a photo.",
+ "timeline": "Four steps or dates in order: plans, rollouts, action items over time.",
+ "roadmap": "Work across quarters.", "swot": "Strengths, weaknesses, opportunities and threats.",
+ "plans-pricing": "Three options or packages side by side, the middle one featured.",
+ "do-dont": "Right way next to wrong way, with photos.", "team-4": "Four people, with their real photos.",
+ "team-6": "Six people, with their real photos.", "two-photos": "Two photos with captions.",
+ "before-after": "Before and after photos of the same job.", "photo-grid": "Three photos that show a story.",
+ "big-photo": "One photo that says it all, with a caption.", "quote": "A real quote from a named person.",
+ "quote-photo": "A real quote over a photo.", "testimonials": "Real customer reviews, with permission.",
+ "statement": "One big idea, a purpose or a standard, in one sentence.",
+ "title-only": "A simple diagram: up to five boxes in a row.", "blank": "Only when nothing else fits.",
+ "contact": "How to reach a team or department.", "closing": "Thank you and presenter contact."}
+
 E = 9525
 px = lambda v: round(v / E)
 
@@ -73,6 +106,10 @@ def show_parts(parts):
 prs = Presentation(TEMPLATE)
 out, md = [], []
 md.append("# Slide catalog: Hiller PowerPoint Template 2027\n")
+md.append("Choose layouts with the guide in `guide/powerpoint.md` (\"Make it look good\"). Quick list of what each slide is best for:\n")
+md.append("| Key | Best for |\n|---|---|")
+for k in KEYS.values(): md.append("| `%s` | %s |" % (k, BEST_FOR.get(k, "")))
+md.append("")
 md.append("Generated from `template/Hiller-PowerPoint-Template-2027.pptx` by `scripts/make_catalog.py`. "
           "Positions are pixels on a 1280 x 720 slide. **fits** is measured with the real fonts: about how many characters "
           "fit on one line, and how many lines the box holds. Stay inside it; `build_deck.py` warns when text will not fit. "
@@ -98,7 +135,8 @@ for idx, s in enumerate(prs.slides, 1):
         elif sh.has_table:
             d.update(kind="table", rows=[[c.text for c in r.cells] for r in sh.table.rows])
         elif sh.shape_type == 13:
-            d.update(kind="picture", alt=sh._element.xpath("./p:nvPicPr/p:cNvPr")[0].get("descr", ""))
+            d.update(kind="picture", role="icon" if sh.width / E < 120 and sh.height / E < 120 else "photo",
+                     alt=sh._element.xpath("./p:nvPicPr/p:cNvPr")[0].get("descr", ""))
         elif sh.has_text_frame and sh.text_frame.text.strip():
             body = sh.text_frame._txBody
             models, styles, is_list, follow = box_styles(body)
@@ -116,9 +154,11 @@ for idx, s in enumerate(prs.slides, 1):
             if sh.width / E >= 1270 and sh.height / E >= 715: continue
             d.update(kind="shape")
         parts.append(d)
-    out.append({"key": key, "template_slide": idx, "name": name, "tip": tip,
+    out.append({"key": key, "template_slide": idx, "name": name, "best_for": BEST_FOR.get(key, ""),
+                "text_only": BEST_FOR.get(key, "").startswith("TEXT ONLY"), "tip": tip,
                 "parts": [{k: v for k, v in d.items() if not k.startswith("_")} for d in parts]})
     md.append("\n## `%s`: %s\n" % (key, name))
+    md.append("**Best for:** " + BEST_FOR.get(key, "") + "\n")
     if tip: md.append(tip + "\n")
     for d in parts:
         pos = "at %d,%d size %dx%d" % (d["x"], d["y"], d["w"], d["h"])
@@ -134,7 +174,10 @@ for idx, s in enumerate(prs.slides, 1):
             else:
                 md.append("- `%s` text (%s), %s, %s: %s" % (d["name"], d["style"], fit, pos, d["_show"][0]))
         elif d["kind"] == "picture":
-            md.append("- `%s` picture, %s: %s" % (d["name"], pos, d["alt"]))
+            if d["role"] == "icon":
+                md.append("- `%s` icon (%s), %s: leave it, or delete it with its text" % (d["name"], d["alt"] or "icon", pos))
+            else:
+                md.append("- `%s` **photo**, %s: %s" % (d["name"], pos, d["alt"]))
         elif d["kind"] == "chart":
             md.append("- `%s` %s chart, %s: categories %s, series %s" % (d["name"], d["chart_type"], pos, d["categories"], d["series"]))
         elif d["kind"] == "table":

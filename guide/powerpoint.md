@@ -8,8 +8,36 @@ Every Hiller deck is built from the official template, `template/Hiller-PowerPoi
 
 - One message per slide. Match the number of slides the person asked for.
 - Start with a cover (`cover`, or one of the alternate covers), end with `closing` or `contact` if it fits the talk.
-- Pick each slide from `guide/slide-catalog.md`. Vary the layouts: text, columns, photos, numbers, charts. A layout can be used more than once.
 - Use only the person's facts. Example math they asked for (such as "a 25% lift on an illustrative $400 ticket") is fine when it is labeled illustrative. Anything else you don't know becomes a placeholder like `[GOAL %]`.
+
+### Make it look good
+
+A Hiller deck should feel like a designed presentation, not a document. Choose each layout for **what the slide has to show**, not for how many lines of text you have.
+
+**Every content slide needs something to look at:** a photo, icons, numbered steps, big numbers or a chart. Text-only layouts (`title-text`, `title-text-small`, `two-columns`, `three-columns`, `comparison`) are the last resort: **at most one per deck**, and only when the content truly needs full sentences.
+
+| When the slide is... | Use | Not |
+|---|---|---|
+| Action items, expectations, responsibilities, a GM's role (3 items) | `icon-features` | a bullet list |
+| Action items over time, a rollout, "this week / this month" (4 steps) | `timeline` | a bullet list |
+| How to do something, in order (4 steps) | `process-photo` | a bullet list |
+| A standard, rule or purpose in one sentence | `statement` | `title-text` |
+| A standard as three short facts ("3+ options", "Every call", "All trades") | `big-numbers` | bullets |
+| A talking point with 3 or 4 supporting lines | `text-photo` | `title-text` |
+| Three or four categories, trades or pillars with a short line each | `services` (four) or `icon-features` (three) | `three-columns` |
+| Options or packages a customer chooses between | `plans-pricing` | `three-columns` |
+| Right way vs. wrong way | `do-dont` | `comparison` |
+| Numbers, a before and after, a lift | `chart-bar-takeaways`, `big-numbers` or `stats-photo` | text |
+| A story or a real job | `photo-grid`, `before-after`, `big-photo` | text |
+| A real quote or review | `quote`, `quote-photo`, `testimonials` | text |
+
+More rules for a deck people want to watch:
+
+- **Fill the layout.** Each layout is designed for an amount of content: a card meant for four lines looks empty with one. If your text fills less than half of a box, choose a smaller layout (icon rows, big numbers) or give it more substance. `build_deck.py` warns about boxes that are mostly empty.
+- **Never use the same layout on two slides in a row**, and don't repeat a layout more than twice in a deck.
+- **Use each photo only once per deck**, and pick photos that match the slide: the trade being discussed, a technician with a customer for customer-experience points, a tablet for coaching or reviews.
+- **Six or fewer words in a headline when you can.** Short headlines and short lines beat full sentences on slides. Put the detail in the speaker notes.
+- **Vary the rhythm.** Follow a dense slide (chart, cards) with a simple one (statement, big photo). A section break or statement every 4 to 5 slides helps a longer deck breathe.
 
 ## 2. Write the plan (spec.json)
 

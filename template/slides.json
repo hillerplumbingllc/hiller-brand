@@ -3,6 +3,8 @@
   "key": "cover",
   "template_slide": 1,
   "name": "Cover (Photo)",
+  "best_for": "Opening slide with a strong photo.",
+  "text_only": false,
   "tip": "Swap the photo for a wide shot with the person in the right third.",
   "parts": [
    {
@@ -12,6 +14,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician on the job"
    },
    {
@@ -80,6 +83,8 @@
   "key": "agenda",
   "template_slide": 8,
   "name": "Agenda",
+  "best_for": "The order of the talk, 3 to 4 topics, with a photo.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -143,6 +148,7 @@
     "w": 459,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician and customer in a kitchen"
    }
   ]
@@ -151,6 +157,8 @@
   "key": "leader-message",
   "template_slide": 9,
   "name": "Leader Message",
+  "best_for": "A short message from a named leader, with their photo.",
+  "text_only": false,
   "tip": "Use the presenter's own photo and name, or a general Hiller photo and no name.",
   "parts": [
    {
@@ -160,6 +168,7 @@
     "w": 427,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician handing paperwork to a homeowner"
    },
    {
@@ -249,6 +258,8 @@
   "key": "vision-values",
   "template_slide": 10,
   "name": "Vision and Values",
+  "best_for": "Hiller's vision and the five groups it serves (WIN5). Company content, not general use.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -347,6 +358,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Home"
    },
    {
@@ -386,6 +398,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Users"
    },
    {
@@ -425,6 +438,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Chart"
    },
    {
@@ -464,6 +478,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Globe"
    },
    {
@@ -503,6 +518,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Trust"
    },
    {
@@ -525,6 +541,8 @@
   "key": "services",
   "template_slide": 11,
   "name": "Services",
+  "best_for": "Four trades or four categories, each with an icon and a short line.",
+  "text_only": false,
   "tip": "Remove a card if a presentation covers fewer trades.",
   "parts": [
    {
@@ -570,6 +588,7 @@
     "w": 100,
     "h": 100,
     "kind": "picture",
+    "role": "icon",
     "alt": "Plumbing icon"
    },
    {
@@ -615,6 +634,7 @@
     "w": 100,
     "h": 100,
     "kind": "picture",
+    "role": "icon",
     "alt": "Heating icon"
    },
    {
@@ -660,6 +680,7 @@
     "w": 100,
     "h": 100,
     "kind": "picture",
+    "role": "icon",
     "alt": "Cooling icon"
    },
    {
@@ -705,6 +726,7 @@
     "w": 100,
     "h": 100,
     "kind": "picture",
+    "role": "icon",
     "alt": "Electrical icon"
    },
    {
@@ -741,6 +763,8 @@
   "key": "section",
   "template_slide": 12,
   "name": "Section Break (Full Photo)",
+  "best_for": "Section break with a full photo: one short title.",
+  "text_only": false,
   "tip": "The title turns to capitals on its own. Keep it to one line.",
   "parts": [
    {
@@ -750,6 +774,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller van parked outside a home"
    },
    {
@@ -786,6 +811,8 @@
   "key": "title-text",
   "template_slide": 13,
   "name": "Title and Text",
+  "best_for": "TEXT ONLY. A short list that has no better home. Prefer text-photo.",
+  "text_only": true,
   "tip": "",
   "parts": [
    {
@@ -850,6 +877,8 @@
   "key": "title-text-small",
   "template_slide": 14,
   "name": "Title and Text (Small Text)",
+  "best_for": "TEXT ONLY. A procedure or policy that needs full sentences.",
+  "text_only": true,
   "tip": "For procedures and longer lists.",
   "parts": [
    {
@@ -933,6 +962,8 @@
   "key": "two-columns",
   "template_slide": 15,
   "name": "Two Columns",
+  "best_for": "TEXT ONLY. Two lists side by side.",
+  "text_only": true,
   "tip": "Each column takes text, a table, a chart or a picture.",
   "parts": [
    {
@@ -1032,6 +1063,8 @@
   "key": "comparison",
   "template_slide": 16,
   "name": "Comparison",
+  "best_for": "TEXT ONLY. Two options or before and after, 3 to 5 points each. Prefer do-dont or chart when it fits.",
+  "text_only": true,
   "tip": "",
   "parts": [
    {
@@ -1152,6 +1185,8 @@
   "key": "three-columns",
   "template_slide": 17,
   "name": "Three Columns",
+  "best_for": "TEXT ONLY. Three ideas that each need 3 to 5 lines. For short ideas use icon-features or services.",
+  "text_only": true,
   "tip": "",
   "parts": [
    {
@@ -1296,6 +1331,8 @@
   "key": "text-photo",
   "template_slide": 18,
   "name": "Text and Photo",
+  "best_for": "A point and 3 to 4 supporting lines, with a photo. The default for most talking points.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -1362,6 +1399,7 @@
     "w": 493,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician and customer working in a kitchen"
    }
   ]
@@ -1370,6 +1408,8 @@
   "key": "icon-features",
   "template_slide": 19,
   "name": "Icon Features",
+  "best_for": "Three short points with icons and a photo: roles, expectations, benefits, action items.",
+  "text_only": false,
   "tip": "The icons stay as they are (clock, check mark, thumbs up), so pick points they suit.",
   "parts": [
    {
@@ -1415,6 +1455,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Clock"
    },
    {
@@ -1460,6 +1501,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Verified"
    },
    {
@@ -1505,6 +1547,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "ThumbsUp"
    },
    {
@@ -1542,6 +1585,7 @@
     "w": 459,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician clearing a drain"
    }
   ]
@@ -1550,6 +1594,8 @@
   "key": "process-photo",
   "template_slide": 20,
   "name": "Process with Photo",
+  "best_for": "Four numbered steps with a photo: how to do something, in order.",
+  "text_only": false,
   "tip": "Four steps; delete one you do not need.",
   "parts": [
    {
@@ -1559,6 +1605,7 @@
     "w": 427,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician and homeowner checking under a kitchen sink"
    },
    {
@@ -1763,6 +1810,8 @@
   "key": "table",
   "template_slide": 21,
   "name": "Table",
+  "best_for": "Data the audience needs to read row by row.",
+  "text_only": false,
   "tip": "Insert a table and it picks up the Hiller style.",
   "parts": [
    {
@@ -1879,6 +1928,8 @@
   "key": "chart-line",
   "template_slide": 22,
   "name": "Line chart",
+  "best_for": "A trend over time.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -1982,6 +2033,8 @@
   "key": "chart-bar-takeaways",
   "template_slide": 23,
   "name": "Bar chart with takeaways",
+  "best_for": "Comparing a few values, with 2 to 3 takeaways.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -2095,6 +2148,8 @@
   "key": "chart-donut",
   "template_slide": 24,
   "name": "Donut Chart",
+  "best_for": "Parts of a whole, 2 to 4 parts.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -2396,6 +2451,8 @@
   "key": "kpi-scorecard",
   "template_slide": 25,
   "name": "KPI Report",
+  "best_for": "Three measures against goal, plus a trend.",
+  "text_only": false,
   "tip": "Three scorecards with progress to goal, plus a trend chart.",
   "parts": [
    {
@@ -2449,6 +2506,7 @@
     "w": 17,
     "h": 17,
     "kind": "picture",
+    "role": "icon",
     "alt": "Chart"
    },
    {
@@ -2532,6 +2590,7 @@
     "w": 17,
     "h": 17,
     "kind": "picture",
+    "role": "icon",
     "alt": "CheckCircle"
    },
    {
@@ -2615,6 +2674,7 @@
     "w": 17,
     "h": 17,
     "kind": "picture",
+    "role": "icon",
     "alt": "Star"
    },
    {
@@ -2744,6 +2804,8 @@
   "key": "big-numbers",
   "template_slide": 26,
   "name": "Big Numbers",
+  "best_for": "Three headline numbers or short facts (3+, 24/7, 98%).",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -2797,6 +2859,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Star"
    },
    {
@@ -2850,6 +2913,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Clock"
    },
    {
@@ -2903,6 +2967,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Users"
    },
    {
@@ -2953,6 +3018,8 @@
   "key": "stats-photo",
   "template_slide": 27,
   "name": "Stats with Photo",
+  "best_for": "Four numbers with a photo.",
+  "text_only": false,
   "tip": "Check every figure before presenting.",
   "parts": [
    {
@@ -2962,6 +3029,7 @@
     "w": 773,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Two Hiller technicians beside a service van"
    },
    {
@@ -3106,6 +3174,8 @@
   "key": "timeline",
   "template_slide": 28,
   "name": "Timeline",
+  "best_for": "Four steps or dates in order: plans, rollouts, action items over time.",
+  "text_only": false,
   "tip": "Four steps; delete a step you do not need.",
   "parts": [
    {
@@ -3318,6 +3388,8 @@
   "key": "roadmap",
   "template_slide": 29,
   "name": "Roadmap",
+  "best_for": "Work across quarters.",
+  "text_only": false,
   "tip": "Seven rows; delete rows you do not need and stretch each bar to its quarters.",
   "parts": [
    {
@@ -3778,6 +3850,8 @@
   "key": "swot",
   "template_slide": 30,
   "name": "SWOT",
+  "best_for": "Strengths, weaknesses, opportunities and threats.",
+  "text_only": false,
   "tip": "Example points; replace with your own.",
   "parts": [
    {
@@ -3831,6 +3905,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "ThumbsUp"
    },
    {
@@ -3887,6 +3962,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Wrench"
    },
    {
@@ -3943,6 +4019,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Lightbulb"
    },
    {
@@ -3999,6 +4076,7 @@
     "w": 29,
     "h": 29,
     "kind": "picture",
+    "role": "icon",
     "alt": "Warning"
    },
    {
@@ -4038,6 +4116,8 @@
   "key": "plans-pricing",
   "template_slide": 31,
   "name": "Plans or Pricing",
+  "best_for": "Three options or packages side by side, the middle one featured.",
+  "text_only": false,
   "tip": "For options or packages, not only monthly plans. Every word is an example: change or delete \"per month\" and the MOST POPULAR badge unless they are true, and use [PRICE] for any price you were not given.",
   "parts": [
    {
@@ -4125,6 +4205,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4148,6 +4229,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4171,6 +4253,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4258,6 +4341,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4281,6 +4365,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4304,6 +4389,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4327,6 +4413,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4400,6 +4487,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4423,6 +4511,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4446,6 +4535,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4469,6 +4559,7 @@
     "w": 23,
     "h": 23,
     "kind": "picture",
+    "role": "icon",
     "alt": "Check"
    },
    {
@@ -4491,6 +4582,8 @@
   "key": "do-dont",
   "template_slide": 32,
   "name": "Do and Don’t",
+  "best_for": "Right way next to wrong way, with photos.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -4528,6 +4621,7 @@
     "w": 559,
     "h": 293,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician smiling from a van"
    },
    {
@@ -4545,6 +4639,7 @@
     "w": 31,
     "h": 31,
     "kind": "picture",
+    "role": "icon",
     "alt": ""
    },
    {
@@ -4582,6 +4677,7 @@
     "w": 559,
     "h": 293,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician smiling from a van, shown mirrored"
    },
    {
@@ -4599,6 +4695,7 @@
     "w": 31,
     "h": 31,
     "kind": "picture",
+    "role": "icon",
     "alt": ""
    },
    {
@@ -4635,6 +4732,8 @@
   "key": "team-4",
   "template_slide": 33,
   "name": "Team",
+  "best_for": "Four people, with their real photos.",
+  "text_only": false,
   "tip": "Real employees. Use only with the right names, or swap in the right photos.",
   "parts": [
    {
@@ -4672,6 +4771,7 @@
     "w": 211,
     "h": 211,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4709,6 +4809,7 @@
     "w": 211,
     "h": 211,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4746,6 +4847,7 @@
     "w": 211,
     "h": 211,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4783,6 +4885,7 @@
     "w": 211,
     "h": 211,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4819,6 +4922,8 @@
   "key": "team-6",
   "template_slide": 34,
   "name": "Team, two rows of three",
+  "best_for": "Six people, with their real photos.",
+  "text_only": false,
   "tip": "Real employees. Use only with the right names, or swap in the right photos.",
   "parts": [
    {
@@ -4856,6 +4961,7 @@
     "w": 156,
     "h": 156,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4893,6 +4999,7 @@
     "w": 156,
     "h": 156,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4930,6 +5037,7 @@
     "w": 156,
     "h": 156,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -4967,6 +5075,7 @@
     "w": 156,
     "h": 156,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -5004,6 +5113,7 @@
     "w": 156,
     "h": 156,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -5041,6 +5151,7 @@
     "w": 156,
     "h": 156,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller team member"
    },
    {
@@ -5077,6 +5188,8 @@
   "key": "two-photos",
   "template_slide": 35,
   "name": "Two Photos",
+  "best_for": "Two photos with captions.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -5114,6 +5227,7 @@
     "w": 559,
     "h": 369,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician and customer in a kitchen"
    },
    {
@@ -5140,6 +5254,7 @@
     "w": 559,
     "h": 369,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician reviewing a tablet with a homeowner"
    },
    {
@@ -5165,6 +5280,8 @@
   "key": "before-after",
   "template_slide": 36,
   "name": "Before and After",
+  "best_for": "Before and after photos of the same job.",
+  "text_only": false,
   "tip": "Use two photos taken from the same angle.",
   "parts": [
    {
@@ -5291,6 +5408,8 @@
   "key": "photo-grid",
   "template_slide": 37,
   "name": "Photo Grid",
+  "best_for": "Three photos that show a story.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -5328,6 +5447,7 @@
     "w": 691,
     "h": 451,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician greeting a homeowner at the door"
    },
    {
@@ -5337,6 +5457,7 @@
     "w": 441,
     "h": 209,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician working on an outdoor unit"
    },
    {
@@ -5346,6 +5467,7 @@
     "w": 441,
     "h": 209,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician at a doorway"
    }
   ]
@@ -5354,6 +5476,8 @@
   "key": "big-photo",
   "template_slide": 38,
   "name": "Big Photo",
+  "best_for": "One photo that says it all, with a caption.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -5363,6 +5487,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician kneeling in a garden"
    },
    {
@@ -5385,6 +5510,8 @@
   "key": "quote",
   "template_slide": 39,
   "name": "Quote",
+  "best_for": "A real quote from a named person.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -5439,6 +5566,7 @@
     "w": 344,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician handing paperwork to a homeowner"
    }
   ]
@@ -5447,6 +5575,8 @@
   "key": "quote-photo",
   "template_slide": 40,
   "name": "Quote over Photo",
+  "best_for": "A real quote over a photo.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -5456,6 +5586,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician reviewing a tablet with a homeowner"
    },
    {
@@ -5509,6 +5640,8 @@
   "key": "testimonials",
   "template_slide": 41,
   "name": "Testimonials",
+  "best_for": "Real customer reviews, with permission.",
+  "text_only": false,
   "tip": "Use real reviews only, with the customer’s permission.",
   "parts": [
    {
@@ -5554,6 +5687,7 @@
     "w": 153,
     "h": 25,
     "kind": "picture",
+    "role": "photo",
     "alt": "Five stars"
    },
    {
@@ -5613,6 +5747,7 @@
     "w": 153,
     "h": 25,
     "kind": "picture",
+    "role": "photo",
     "alt": "Five stars"
    },
    {
@@ -5672,6 +5807,7 @@
     "w": 153,
     "h": 25,
     "kind": "picture",
+    "role": "photo",
     "alt": "Five stars"
    },
    {
@@ -5722,6 +5858,8 @@
   "key": "statement",
   "template_slide": 42,
   "name": "Statement",
+  "best_for": "One big idea, a purpose or a standard, in one sentence.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -5772,6 +5910,8 @@
   "key": "title-only",
   "template_slide": 43,
   "name": "Title Only",
+  "best_for": "A simple diagram: up to five boxes in a row.",
+  "text_only": false,
   "tip": "The title and logo are set; everything below is yours to build.",
   "parts": [
    {
@@ -6107,6 +6247,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Lightbulb"
    },
    {
@@ -6143,6 +6284,8 @@
   "key": "blank",
   "template_slide": 44,
   "name": "Blank",
+  "best_for": "Only when nothing else fits.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6165,6 +6308,8 @@
   "key": "contact",
   "template_slide": 45,
   "name": "Contact",
+  "best_for": "How to reach a team or department.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6224,6 +6369,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Chat"
    },
    {
@@ -6269,6 +6415,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "Globe"
    },
    {
@@ -6314,6 +6461,7 @@
     "w": 37,
     "h": 37,
     "kind": "picture",
+    "role": "icon",
     "alt": "PaperPlane"
    },
    {
@@ -6351,6 +6499,7 @@
     "w": 459,
     "h": 585,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician waving from a service van"
    }
   ]
@@ -6359,6 +6508,8 @@
   "key": "closing",
   "template_slide": 46,
   "name": "Closing",
+  "best_for": "Thank you and presenter contact.",
+  "text_only": false,
   "tip": "The headshot is a real Hiller leader. Swap in the presenter's own photo, or delete the headshot, its ring and move the name and contact lines left (see `move`).",
   "parts": [
    {
@@ -6368,6 +6519,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Two Hiller technicians beside a service van"
    },
    {
@@ -6399,6 +6551,7 @@
     "w": 109,
     "h": 109,
     "kind": "picture",
+    "role": "icon",
     "alt": "Jimmy Hiller headshot"
    },
    {
@@ -6446,6 +6599,8 @@
   "key": "section-band",
   "template_slide": 48,
   "name": "Section Break (Photo Band)",
+  "best_for": "Section break with a photo band and a number.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6455,6 +6610,7 @@
     "w": 1280,
     "h": 451,
     "kind": "picture",
+    "role": "photo",
     "alt": "Technician talking with a homeowner"
    },
    {
@@ -6519,6 +6675,8 @@
   "key": "cover-mosaic",
   "template_slide": 49,
   "name": "Cover (Photo Mosaic)",
+  "best_for": "Opening slide with three photos.",
+  "text_only": false,
   "tip": "Three photos and a navy background.",
   "parts": [
    {
@@ -6592,6 +6750,7 @@
     "w": 297,
     "h": 533,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician at work"
    },
    {
@@ -6601,6 +6760,7 @@
     "w": 235,
     "h": 293,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician at work"
    },
    {
@@ -6610,6 +6770,7 @@
     "w": 235,
     "h": 317,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician at work"
    }
   ]
@@ -6618,6 +6779,8 @@
   "key": "cover-two-techs",
   "template_slide": 50,
   "name": "Alternate cover: two technicians at the van",
+  "best_for": "Opening slide.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6627,6 +6790,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician on the job"
    },
    {
@@ -6694,6 +6858,8 @@
   "key": "cover-tablet",
   "template_slide": 51,
   "name": "Alternate cover: technician with a tablet and homeowner",
+  "best_for": "Opening slide.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6703,6 +6869,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician on the job"
    },
    {
@@ -6770,6 +6937,8 @@
   "key": "cover-van",
   "template_slide": 52,
   "name": "Alternate cover: technician at the van",
+  "best_for": "Opening slide.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6779,6 +6948,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician on the job"
    },
    {
@@ -6846,6 +7016,8 @@
   "key": "cover-building",
   "template_slide": 53,
   "name": "Alternate cover: Hiller van outside a building",
+  "best_for": "Opening slide.",
+  "text_only": false,
   "tip": "",
   "parts": [
    {
@@ -6855,6 +7027,7 @@
     "w": 1280,
     "h": 720,
     "kind": "picture",
+    "role": "photo",
     "alt": "Hiller technician on the job"
    },
    {
