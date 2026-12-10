@@ -15,7 +15,7 @@ Use `git clone` from `github.com`. Do not download single files from `raw.github
 
 **If the clone fails, or you cannot run code at all, stop.** Do not build a stand-in with other colors, typed logos or stock images: an off-brand deck is worse than none. Reply with exactly this, then wait:
 
-> I can't reach the Hiller brand kit from here, so I stopped instead of making something off brand. In Claude, open Settings, then Capabilities, and turn on **Code execution and file creation** (called **Create and edit files** on newer Settings pages) and **Use the internet while making files** (the standard download sites setting is enough). Then send your request again.
+> I can't reach the Hiller brand kit from here, so I stopped instead of making something off brand. In Claude, open Settings, then Capabilities, and turn on **Code execution and file creation** (called **Create and edit files** on newer Settings pages) and **Use the internet while making files** (called **Allow network egress** on some Settings pages; the standard download sites setting is enough). Then send your request again.
 
 ## Step 2: read what the piece needs
 

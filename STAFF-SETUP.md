@@ -2,7 +2,7 @@
 
 One-time setup, about one minute. No connectors, no downloads.
 
-First, in Claude open **Settings > Capabilities** and make sure **Code execution and file creation** (called **Create and edit files** on newer Settings pages) and **Use the internet while making files** are on. Claude needs both to copy the Hiller kit (logo, photos, template). Without them it will stop and tell you, instead of making something off brand.
+First, in Claude open **Settings > Capabilities** and make sure **Code execution and file creation** (called **Create and edit files** on newer Settings pages) and **Use the internet while making files** (called **Allow network egress** on some pages) are on. Both are on by default for personal accounts, so this is usually just a check. The direct link is https://claude.ai/settings/capabilities. Claude needs both to copy the Hiller kit (logo, photos, template). Without them it will stop and tell you, instead of making something off brand.
 
 ## Set it up once
 

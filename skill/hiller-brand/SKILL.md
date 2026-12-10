@@ -18,7 +18,7 @@ cat hiller-brand/CLAUDE.md
 
 Use `git clone` from github.com. Do not fetch single files from raw.githubusercontent.com: personal Claude accounts block that address by default.
 
-If the clone fails, or you cannot run code, stop. Do not make a stand-in with other colors, typed logos or stock images. Tell the person: "I can't reach the Hiller brand kit from here, so I stopped instead of making something off brand. In Claude, open Settings, then Capabilities, and turn on Code execution and file creation (called Create and edit files on newer Settings pages) and Use the internet while making files. Then send your request again."
+If the clone fails, or you cannot run code, stop. Do not make a stand-in with other colors, typed logos or stock images. Tell the person: "I can't reach the Hiller brand kit from here, so I stopped instead of making something off brand. In Claude, open Settings, then Capabilities, and turn on Code execution and file creation (called Create and edit files on newer Settings pages) and Use the internet while making files (called Allow network egress on some Settings pages). Then send your request again."
 
 PowerPoints are always built from the kit's template with its `scripts/build_deck.py`, never drawn from scratch. CLAUDE.md explains how.
 
