@@ -35,10 +35,106 @@ CATALOG = os.path.join(ROOT, "template", "slides.json")
 A = "http://schemas.openxmlformats.org/drawingml/2006/main"
 R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 BANNED = {"—": "em dash"}
+# template text that is often kept on purpose, so the leftover check skips it
+KEEP_AS_IS = {"Agenda", "Thank you", "Plumbing", "Heating", "Cooling", "Electrical", "OUR VISION", "WHAT GUIDES US",
+              "Care is Our Core Value\u2122", "Customers", "Employees", "Company", "Communities", "Vendors",
+              "We\u2019re here to help", "Hiller at a glance", "WHAT WE DO", "Meet the team", "Before and after",
+              "What customers are saying", "Key takeaways", "Do", "Don\u2019t"}
 
 
 def fail(msg):
     sys.exit("build_deck: " + msg)
+
+
+
+# ---------- text measurement with the real Hiller fonts (estimates whether text fits its box)
+FONTS = os.path.join(ROOT, "assets", "fonts")
+PX_PER_PT = 4 / 3          # the slide is 1280 px = 960 pt wide
+EMU_PER_PX = 9525
+_fonts = {}
+
+
+def _font(rpr, size_pt):
+    from PIL import ImageFont
+    face = ""
+    if rpr is not None:
+        lat = rpr.find(qn("a:latin"))
+        face = lat.get("typeface", "") if lat is not None else ""
+    fam = "Aleo" if "aleo" in face.lower() else "Montserrat"
+    b = rpr is not None and rpr.get("b") == "1"
+    i = rpr is not None and rpr.get("i") == "1"
+    style = {(False, False): "Regular", (True, False): "Bold", (False, True): "Italic", (True, True): "BoldItalic"}[(b, i)]
+    key = (fam, style, size_pt)
+    if key not in _fonts:
+        _fonts[key] = ImageFont.truetype(os.path.join(FONTS, "%s-%s.ttf" % (fam, style)), max(1, round(size_pt * PX_PER_PT * 4)))
+    return _fonts[key]
+
+
+def _rstyle(r):
+    rpr = r.find(qn("a:rPr"))
+    size = int(rpr.get("sz", "1800")) / 100 if rpr is not None else 18
+    spc = int(rpr.get("spc", "0")) / 100 if rpr is not None else 0
+    cap = rpr is not None and rpr.get("cap") == "all"
+    return rpr, size, spc, cap
+
+
+def text_width(text, r):
+    rpr, size, spc, cap = _rstyle(r)
+    t = text.upper() if cap else text
+    return _font(rpr, size).getlength(t) / 4 + spc * PX_PER_PT * len(t)
+
+
+def _para_layout(p, avail_w):
+    """Lines a paragraph wraps to, and its line height in px."""
+    ppr = p.find(qn("a:pPr"))
+    marl = int(ppr.get("marL", "0")) / EMU_PER_PX if ppr is not None else 0
+    width = max(20, avail_w - marl)
+    lines, cur, maxsz = 1, 0.0, 0
+    for el in p:
+        tag = el.tag.split("}")[1]
+        if tag == "br":
+            lines += 1; cur = 0.0; continue
+        if tag != "r": continue
+        _, size, _, _ = _rstyle(el); maxsz = max(maxsz, size)
+        for tok in re.split(r"(\s+)", el.findtext(qn("a:t")) or ""):
+            if not tok: continue
+            w = text_width(tok, el)
+            if tok.isspace():
+                cur += w; continue
+            if cur + w > width and cur > 0:
+                lines += 1; cur = w
+            else:
+                cur += w
+    if not maxsz:
+        end = p.find(qn("a:endParaRPr")); maxsz = int(end.get("sz", "1800")) / 100 if end is not None else 18
+    lh = maxsz * PX_PER_PT * 1.2
+    if ppr is not None:
+        ls = ppr.find(qn("a:lnSpc"))
+        if ls is not None:
+            pts, pct = ls.find(qn("a:spcPts")), ls.find(qn("a:spcPct"))
+            if pts is not None: lh = int(pts.get("val")) / 100 * PX_PER_PT
+            elif pct is not None: lh = maxsz * PX_PER_PT * 1.2 * int(pct.get("val")) / 100000
+    def gap(tag):
+        if ppr is None: return 0
+        g = ppr.find(qn(tag))
+        if g is None: return 0
+        pts = g.find(qn("a:spcPts"))
+        return int(pts.get("val")) / 100 * PX_PER_PT if pts is not None else 0
+    return lines, lh, gap("a:spcBef"), gap("a:spcAft")
+
+
+def box_fit(shape):
+    """(needed height px, box height px, avail width px) for a text shape."""
+    body = shape.text_frame._txBody
+    bpr = body.find(qn("a:bodyPr"))
+    ins = lambda k, d: int(bpr.get(k, d)) / EMU_PER_PX if bpr is not None else int(d) / EMU_PER_PX
+    avail_w = shape.width / EMU_PER_PX - ins("lIns", "91440") - ins("rIns", "91440")
+    box_h = shape.height / EMU_PER_PX - ins("tIns", "45720") - ins("bIns", "45720")
+    need = 0.0
+    for k, p in enumerate(body.findall(qn("a:p"))):
+        lines, lh, before, after = _para_layout(p, avail_w)
+        need += lines * lh + (before if k else 0) + after
+    return need, box_h, avail_w
 
 
 # ---------- step 1: copy template slides at the package level (handles using one layout more than once)
@@ -236,6 +332,11 @@ def fill_chart(shape, value, where):
             fail("%s: chart series %r has %d values for %d categories" % (where, name, len(vals), len(value["categories"])))
         cd.add_series(name, vals)
     shape.chart.replace_data(cd)
+    ch = shape.chart
+    if "BAR" in str(ch.chart_type) or "COLUMN" in str(ch.chart_type):
+        vals = [v for vs in value["series"].values() for v in vs if v is not None]
+        if vals and min(vals) >= 0:
+            ch.value_axis.minimum_scale = 0   # bars start at zero, so differences are not exaggerated
     fmt = value.get("number_format")
     if fmt:   # axis and data labels follow the data's number format
         for nf in shape.chart._chartSpace.iter("{http://schemas.openxmlformats.org/drawingml/2006/chart}numFmt"):
@@ -276,7 +377,7 @@ def main(spec_path, out_path):
     for i, (slide, s) in enumerate(zip(prs.slides, slides), 1):
         where = "slide %d (%s)" % (i, s["use"])
         shapes = {sh.name: sh for sh in slide.shapes}
-        for kind in ("text", "pictures", "charts", "tables"):
+        for kind in ("text", "pictures", "charts", "tables", "move"):
             for name in s.get(kind, {}):
                 if name not in shapes:
                     fail("%s: no part named %r. Parts: %s" % (where, name, ", ".join(shapes)))
@@ -285,6 +386,10 @@ def main(spec_path, out_path):
         for name, v in s.get("pictures", {}).items(): fill_picture(slide, shapes[name], v, where)
         for name, v in s.get("charts", {}).items(): fill_chart(shapes[name], v, where)
         for name, v in s.get("tables", {}).items(): fill_table(shapes[name], v, where)
+        for name, box in s.get("move", {}).items():   # pixels on the 1280 x 720 slide
+            sh = shapes[name]
+            for k, attr in (("x", "left"), ("y", "top"), ("w", "width"), ("h", "height")):
+                if k in box: setattr(sh, attr, int(box[k] * EMU_PER_PX))
         for name in s.get("delete", []):
             if name not in shapes: fail("%s: cannot delete %r, no such part" % (where, name))
             if "(locked)" in name: fail("%s: %s is locked brand art; leave it" % (where, name))
@@ -295,6 +400,13 @@ def main(spec_path, out_path):
         for part in cat[s["use"]]["parts"]:
             if part["kind"] == "text":
                 examples.setdefault(i, []).append((part["name"], part["example"]))
+    fit = []
+    for i, (slide, s) in enumerate(zip(prs.slides, slides), 1):
+        for sh in slide.shapes:
+            if sh.has_text_frame and sh.name in s.get("text", {}):
+                need, have, _ = box_fit(sh)
+                if need > have * 1.04 + 2:
+                    fit.append("slide %d %s: needs about %d px of height, the box has %d. Shorten it." % (i, sh.name, need, have))
     prs.save(out_path)
     # report anything still showing template example text
     check = Presentation(out_path)
@@ -306,9 +418,13 @@ def main(spec_path, out_path):
             if sh is None or not sh.has_text_frame: continue
             ex_first = ex[0] if isinstance(ex, list) else ex
             ex_first = ex_first[0] if isinstance(ex_first, list) else ex_first
-            if ex_first and ex_first.strip() and ex_first.strip() in sh.text_frame.text:
+            if not ex_first or ex_first.strip().isdigit() or ex_first.strip() in KEEP_AS_IS: continue
+            if ex_first.strip() in [pp.text.strip() for pp in sh.text_frame.paragraphs]:
                 leftovers.append("slide %d %s: %r" % (i, name, sh.text_frame.text[:60]))
     print("Built %s with %d slides." % (out_path, len(check.slides)))
+    if fit:
+        print("Text that probably will not fit (fix before handing over):")
+        for l in fit: print("  " + l)
     if leftovers:
         print("Still showing the template's example text. Replace or delete it, unless you meant to keep it (like \"Agenda\"):")
         for l in leftovers: print("  " + l)

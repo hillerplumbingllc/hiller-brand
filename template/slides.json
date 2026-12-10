@@ -7,56 +7,72 @@
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Hiller technician on the job"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 135,
     "y": 205,
     "w": 455,
     "h": 24,
+    "kind": "text",
     "example": "HILLER MARKETING",
-    "max": 24
+    "fits": {
+     "chars_per_line": 32,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 258,
     "w": 544,
     "h": 204,
+    "kind": "text",
     "example": [
      "Presentation ",
      "Template ",
      "Guide"
     ],
-    "max": 40
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 3
+    },
+    "style": "Aleo regular 56pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 495,
     "w": 524,
     "h": 38,
+    "kind": "text",
     "example": "Every layout, with examples",
-    "max": 37
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 22pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 72,
     "y": 629,
     "w": 524,
     "h": 22,
+    "kind": "text",
     "example": "Hiller Marketing · December 2026",
-    "max": 44
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    }
   ]
  },
@@ -68,21 +84,25 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 683,
     "h": 52,
+    "kind": "text",
     "example": "Agenda",
-    "max": 12
+    "fits": {
+     "chars_per_line": 35,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 67,
     "y": 203,
     "w": 717,
     "h": 400,
+    "kind": "text",
     "example": [
      [
       "First topic",
@@ -98,10 +118,13 @@
      ],
      "Fourth topic"
     ],
-    "max": 51,
-    "lines": 4,
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 11
+    },
+    "style": "Montserrat bold 22pt",
     "list": true,
-    "follow": 2,
+    "follow_style": 2,
     "styles": [
      [
       "First topic",
@@ -115,11 +138,11 @@
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 763,
     "y": 53,
     "w": 459,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician and customer in a kitchen"
    }
   ]
@@ -128,70 +151,97 @@
   "key": "leader-message",
   "template_slide": 9,
   "name": "Leader Message",
-  "tip": "Swap in the presenter’s photo, name and title.",
+  "tip": "Use the presenter's own photo and name, or a general Hiller photo and no name.",
   "parts": [
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 57,
     "y": 53,
     "w": 427,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician handing paperwork to a homeowner"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 553,
     "y": 100,
     "w": 689,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 55,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 553,
     "y": 134,
     "w": 689,
     "h": 92,
+    "kind": "text",
     "example": "Headline for your welcome message",
-    "max": 45
+    "fits": {
+     "chars_per_line": 35,
+     "lines": 2
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 553,
     "y": 267,
     "w": 689,
     "h": 95,
+    "kind": "text",
     "example": "Use this slide for a welcome or a short message from a leader. Two or three sentences work best: what this presentation covers and why it matters to the team.",
-    "max": 201
+    "fits": {
+     "chars_per_line": 65,
+     "lines": 3
+    },
+    "style": "Montserrat regular 16pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 553,
     "y": 427,
     "w": 689,
     "h": 38,
+    "kind": "text",
     "example": "Care is Our Core Value™.",
-    "max": 34
+    "fits": {
+     "chars_per_line": 52,
+     "lines": 1
+    },
+    "style": "Aleo regular italic 22pt"
+   },
+   {
+    "name": "Shape 5",
+    "x": 553,
+    "y": 487,
+    "w": 80,
+    "h": 4,
+    "kind": "shape"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 553,
     "y": 507,
     "w": 689,
     "h": 59,
+    "kind": "text",
     "example": [
      "Leader name",
      "Title"
     ],
-    "max": 17,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 65,
+     "lines": 2
+    },
+    "style": "Montserrat bold 15pt"
    }
   ]
  },
@@ -203,151 +253,271 @@
   "parts": [
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 93,
     "w": 412,
     "h": 25,
+    "kind": "text",
     "example": "OUR VISION",
-    "max": 16
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 133,
     "w": 412,
     "h": 233,
+    "kind": "text",
     "example": "To be the model of how home service companies operate across America, setting new standards for service excellence and customer happiness.",
-    "max": 176
+    "fits": {
+     "chars_per_line": 26,
+     "lines": 6
+    },
+    "style": "Aleo bold 25pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 573,
     "y": 93,
     "w": 669,
     "h": 23,
+    "kind": "text",
     "example": "WHAT GUIDES US",
-    "max": 21
+    "fits": {
+     "chars_per_line": 54,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 573,
     "y": 123,
     "w": 669,
     "h": 52,
+    "kind": "text",
     "example": "Care is Our Core Value™",
-    "max": 32
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 573,
     "y": 200,
     "w": 669,
     "h": 33,
+    "kind": "text",
     "example": [
      "WIN5:",
      " every decision should help all five win together."
     ],
-    "max": 74
+    "fits": {
+     "chars_per_line": 60,
+     "lines": 1
+    },
+    "style": "Montserrat bold 16pt"
+   },
+   {
+    "name": "Shape 7",
+    "x": 573,
+    "y": 280,
+    "w": 203,
+    "h": 133,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 8",
+    "x": 593,
+    "y": 300,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 608,
     "y": 315,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Home"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 593,
     "y": 367,
     "w": 168,
     "h": 29,
+    "kind": "text",
     "example": "Customers",
-    "max": 15
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
+   },
+   {
+    "name": "Shape 10",
+    "x": 796,
+    "y": 280,
+    "w": 203,
+    "h": 133,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 11",
+    "x": 816,
+    "y": 300,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 831,
     "y": 315,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Users"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 816,
     "y": 367,
     "w": 168,
     "h": 29,
+    "kind": "text",
     "example": "Employees",
-    "max": 15
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
+   },
+   {
+    "name": "Shape 13",
+    "x": 1019,
+    "y": 280,
+    "w": 203,
+    "h": 133,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 14",
+    "x": 1039,
+    "y": 300,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 1053,
     "y": 315,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Chart"
    },
    {
     "name": "Text 15",
-    "kind": "text",
     "x": 1039,
     "y": 367,
     "w": 168,
     "h": 29,
+    "kind": "text",
     "example": "Company",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
+   },
+   {
+    "name": "Shape 16",
+    "x": 573,
+    "y": 433,
+    "w": 203,
+    "h": 133,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 17",
+    "x": 593,
+    "y": 453,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 4",
-    "kind": "picture",
     "x": 608,
     "y": 468,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Globe"
    },
    {
     "name": "Text 18",
-    "kind": "text",
     "x": 593,
     "y": 520,
     "w": 168,
     "h": 29,
+    "kind": "text",
     "example": "Communities",
-    "max": 17
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
+   },
+   {
+    "name": "Shape 19",
+    "x": 796,
+    "y": 433,
+    "w": 203,
+    "h": 133,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 20",
+    "x": 816,
+    "y": 453,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 5",
-    "kind": "picture",
     "x": 831,
     "y": 468,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Trust"
    },
    {
     "name": "Text 21",
-    "kind": "text",
     "x": 816,
     "y": 520,
     "w": 168,
     "h": 29,
+    "kind": "text",
     "example": "Vendors",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    }
   ]
  },
@@ -359,139 +529,211 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "WHAT WE DO",
-    "max": 16
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Four trades, one happy experience",
-    "max": 45
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 183,
+    "w": 267,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 84,
     "y": 220,
     "w": 100,
     "h": 100,
+    "kind": "picture",
     "alt": "Plumbing icon"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 84,
     "y": 347,
     "w": 220,
     "h": 35,
+    "kind": "text",
     "example": "Plumbing",
-    "max": 14
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 84,
     "y": 392,
     "w": 220,
     "h": 89,
+    "kind": "text",
     "example": "Drains, leaks, water heaters and repiping",
-    "max": 55
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 3
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 6",
+    "x": 357,
+    "y": 183,
+    "w": 267,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 384,
     "y": 220,
     "w": 100,
     "h": 100,
+    "kind": "picture",
     "alt": "Heating icon"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 384,
     "y": 347,
     "w": 220,
     "h": 35,
+    "kind": "text",
     "example": "Heating",
-    "max": 12
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 384,
     "y": 392,
     "w": 220,
     "h": 89,
+    "kind": "text",
     "example": "Furnaces, heat pumps and seasonal tune-ups",
-    "max": 56
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 3
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 9",
+    "x": 657,
+    "y": 183,
+    "w": 267,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 683,
     "y": 220,
     "w": 100,
     "h": 100,
+    "kind": "picture",
     "alt": "Cooling icon"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 683,
     "y": 347,
     "w": 220,
     "h": 35,
+    "kind": "text",
     "example": "Cooling",
-    "max": 12
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 683,
     "y": 392,
     "w": 220,
     "h": 89,
+    "kind": "text",
     "example": "AC repair, replacement and maintenance",
-    "max": 51
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 3
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 12",
+    "x": 956,
+    "y": 183,
+    "w": 267,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 983,
     "y": 220,
     "w": 100,
     "h": 100,
+    "kind": "picture",
     "alt": "Electrical icon"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 983,
     "y": 347,
     "w": 220,
     "h": 35,
+    "kind": "text",
     "example": "Electrical",
-    "max": 16
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 983,
     "y": 392,
     "w": 220,
     "h": 89,
+    "kind": "text",
     "example": "Panels, wiring, lighting and generators",
-    "max": 52
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 3
+    },
+    "style": "Montserrat regular 16pt"
    }
   ]
  },
@@ -503,32 +745,40 @@
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Hiller van parked outside a home"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 72,
     "y": 483,
     "w": 1145,
     "h": 131,
+    "kind": "text",
     "example": "SECTION TITLE",
-    "max": 20
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 1
+    },
+    "style": "Montserrat bold 84pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 667,
     "w": 593,
     "h": 21,
+    "kind": "text",
     "example": "HILLER | SECTION 01",
-    "max": 27
+    "fits": {
+     "chars_per_line": 50,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    }
   ]
  },
@@ -540,31 +790,39 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 63,
     "y": 183,
     "w": 1194,
     "h": 205,
+    "kind": "text",
     "example": [
      "First bullet point: one idea per line",
      "Supporting detail for the point above",
@@ -573,12 +831,17 @@
      "Supporting detail for the point above",
      "Fourth bullet point"
     ],
-    "max": 50,
-    "lines": 6,
+    "fits": {
+     "chars_per_line": 90,
+     "lines": 6
+    },
+    "style": "Montserrat regular 20pt",
     "list": true,
-    "follow": 1,
+    "follow_style": 1,
     "styles": [
-     "First bullet point: one idea per line"
+     [
+      "First bullet point: one idea per line"
+     ]
     ]
    }
   ]
@@ -591,31 +854,39 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Headline for a slide with more text",
-    "max": 47
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 68,
     "y": 183,
     "w": 1189,
     "h": 189,
+    "kind": "text",
     "example": [
      [
       "Bold first step.",
@@ -639,16 +910,21 @@
       " with its details right after it."
      ]
     ],
-    "max": 186,
-    "lines": 6,
+    "fits": {
+     "chars_per_line": 113,
+     "lines": 7
+    },
+    "style": "Montserrat bold 15pt",
     "list": true,
-    "follow": 1,
+    "follow_style": 1,
     "styles": [
      [
       "Bold first step.",
       " Use this slide for procedures and longer lists. Start each point with a short bold phrase, then explain it in a sentence or two."
      ],
-     "Optional sub-point with extra detail"
+     [
+      "Optional sub-point with extra detail"
+     ]
     ]
    }
   ]
@@ -661,31 +937,39 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 65,
     "y": 183,
     "w": 567,
     "h": 187,
+    "kind": "text",
     "example": [
      "Left heading",
      "First point",
@@ -694,21 +978,26 @@
      "First point",
      "Second point"
     ],
-    "max": 20,
-    "lines": 6,
+    "fits": {
+     "chars_per_line": 47,
+     "lines": 6
+    },
+    "style": "Montserrat regular 18pt",
     "list": true,
-    "follow": 1,
+    "follow_style": 1,
     "styles": [
-     "Left heading"
+     [
+      "Left heading"
+     ]
     ]
    },
    {
     "name": "Table 0",
-    "kind": "table",
     "x": 665,
     "y": 201,
     "w": 556,
     "h": 203,
+    "kind": "table",
     "rows": [
      [
       "Item",
@@ -747,84 +1036,114 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Comparison headline goes here",
-    "max": 40
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 183,
     "w": 559,
     "h": 59,
+    "kind": "text",
     "example": "Option one",
-    "max": 16
+    "fits": {
+     "chars_per_line": 41,
+     "lines": 2
+    },
+    "style": "Montserrat bold 18pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 65,
     "y": 279,
     "w": 567,
     "h": 124,
+    "kind": "text",
     "example": [
      "First point",
      "Second point",
      "Third point"
     ],
-    "max": 19,
-    "lines": 3,
+    "fits": {
+     "chars_per_line": 47,
+     "lines": 4
+    },
+    "style": "Montserrat regular 18pt",
     "list": true,
-    "follow": 2,
+    "follow_style": 2,
     "styles": [
-     "First point",
-     "Second point"
+     [
+      "First point"
+     ],
+     [
+      "Second point"
+     ]
     ]
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 664,
     "y": 183,
     "w": 559,
     "h": 59,
+    "kind": "text",
     "example": "Option two",
-    "max": 16
+    "fits": {
+     "chars_per_line": 41,
+     "lines": 2
+    },
+    "style": "Montserrat bold 18pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 672,
     "y": 279,
     "w": 567,
     "h": 124,
+    "kind": "text",
     "example": [
      "First point",
      "Second point",
      "Third point"
     ],
-    "max": 19,
-    "lines": 3,
+    "fits": {
+     "chars_per_line": 47,
+     "lines": 4
+    },
+    "style": "Montserrat regular 18pt",
     "list": true,
-    "follow": 2,
+    "follow_style": 2,
     "styles": [
-     "First point",
-     "Second point"
+     [
+      "First point"
+     ],
+     [
+      "Second point"
+     ]
     ]
    }
   ]
@@ -837,83 +1156,139 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 165,
+    "w": 366,
+    "h": 451,
+    "kind": "shape"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 88,
     "y": 213,
     "w": 314,
     "h": 35,
+    "kind": "text",
     "example": "First idea",
-    "max": 16
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 88,
     "y": 264,
     "w": 314,
     "h": 60,
+    "kind": "text",
     "example": "One or two sentences that explain the first idea.",
-    "max": 65
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 6",
+    "x": 457,
+    "y": 165,
+    "w": 366,
+    "h": 451,
+    "kind": "shape"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 487,
     "y": 213,
     "w": 314,
     "h": 35,
+    "kind": "text",
     "example": "Second idea",
-    "max": 17
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 487,
     "y": 264,
     "w": 314,
     "h": 60,
+    "kind": "text",
     "example": "One or two sentences that explain the second idea.",
-    "max": 66
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 9",
+    "x": 856,
+    "y": 165,
+    "w": 366,
+    "h": 451,
+    "kind": "shape"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 887,
     "y": 213,
     "w": 314,
     "h": 35,
+    "kind": "text",
     "example": "Third idea",
-    "max": 16
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 887,
     "y": 264,
     "w": 314,
     "h": 60,
+    "kind": "text",
     "example": "One or two sentences that explain the third idea.",
-    "max": 65
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
    }
   ]
  },
@@ -925,53 +1300,68 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 652,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 52,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 652,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 33,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 65,
     "y": 197,
     "w": 644,
     "h": 169,
+    "kind": "text",
     "example": [
      "First point: one idea per line",
      "Second point",
      "Third point",
      "Fourth point"
     ],
-    "max": 41,
-    "lines": 4,
+    "fits": {
+     "chars_per_line": 54,
+     "lines": 5
+    },
+    "style": "Montserrat regular 18pt",
     "list": true,
-    "follow": 2,
+    "follow_style": 2,
     "styles": [
-     "First point: one idea per line",
-     "Second point"
+     [
+      "First point: one idea per line"
+     ],
+     [
+      "Second point"
+     ]
     ]
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 729,
     "y": 53,
     "w": 493,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician and customer working in a kitchen"
    }
   ]
@@ -980,122 +1370,178 @@
   "key": "icon-features",
   "template_slide": 19,
   "name": "Icon Features",
-  "tip": "To swap an icon in PowerPoint: right-click it > Change Graphic > From Icons.",
+  "tip": "The icons stay as they are (clock, check mark, thumbs up), so pick points they suit.",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 652,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 52,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 652,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 33,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 200,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 76,
     "y": 219,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Clock"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 156,
     "y": 200,
     "w": 551,
     "h": 31,
+    "kind": "text",
     "example": "First feature",
-    "max": 20
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 156,
     "y": 233,
     "w": 551,
     "h": 28,
+    "kind": "text",
     "example": "One or two short lines about this feature.",
-    "max": 56
+    "fits": {
+     "chars_per_line": 59,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 6",
+    "x": 57,
+    "y": 333,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 76,
     "y": 352,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Verified"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 156,
     "y": 333,
     "w": 551,
     "h": 31,
+    "kind": "text",
     "example": "Second feature",
-    "max": 21
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 156,
     "y": 367,
     "w": 551,
     "h": 28,
+    "kind": "text",
     "example": "One or two short lines about this feature.",
-    "max": 56
+    "fits": {
+     "chars_per_line": 59,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 9",
+    "x": 57,
+    "y": 467,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 76,
     "y": 485,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "ThumbsUp"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 156,
     "y": 467,
     "w": 551,
     "h": 31,
+    "kind": "text",
     "example": "Third feature",
-    "max": 20
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 156,
     "y": 500,
     "w": 551,
     "h": 28,
+    "kind": "text",
     "example": "One or two short lines about this feature.",
-    "max": 56
+    "fits": {
+     "chars_per_line": 59,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 763,
     "y": 53,
     "w": 459,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician clearing a drain"
    }
   ]
@@ -1108,152 +1554,208 @@
   "parts": [
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 57,
     "y": 53,
     "w": 427,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician and homeowner checking under a kitchen sink"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 553,
     "y": 35,
     "w": 689,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 55,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 553,
     "y": 65,
     "w": 689,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 35,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 553,
     "y": 180,
     "w": 64,
     "h": 64,
+    "kind": "text",
     "example": "1",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 639,
     "y": 180,
     "w": 602,
     "h": 31,
+    "kind": "text",
     "example": "Step one",
-    "max": 14
+    "fits": {
+     "chars_per_line": 50,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 639,
     "y": 213,
     "w": 602,
     "h": 28,
+    "kind": "text",
     "example": "One line about this step.",
-    "max": 35
+    "fits": {
+     "chars_per_line": 64,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 553,
     "y": 290,
     "w": 64,
     "h": 64,
+    "kind": "text",
     "example": "2",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 639,
     "y": 290,
     "w": 602,
     "h": 31,
+    "kind": "text",
     "example": "Step two",
-    "max": 14
+    "fits": {
+     "chars_per_line": 50,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 639,
     "y": 323,
     "w": 602,
     "h": 28,
+    "kind": "text",
     "example": "One line about this step.",
-    "max": 35
+    "fits": {
+     "chars_per_line": 64,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 553,
     "y": 400,
     "w": 64,
     "h": 64,
+    "kind": "text",
     "example": "3",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 639,
     "y": 400,
     "w": 602,
     "h": 31,
+    "kind": "text",
     "example": "Step three",
-    "max": 16
+    "fits": {
+     "chars_per_line": 50,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 639,
     "y": 433,
     "w": 602,
     "h": 28,
+    "kind": "text",
     "example": "One line about this step.",
-    "max": 35
+    "fits": {
+     "chars_per_line": 64,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 553,
     "y": 510,
     "w": 64,
     "h": 64,
+    "kind": "text",
     "example": "4",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 639,
     "y": 510,
     "w": 602,
     "h": 31,
+    "kind": "text",
     "example": "Step four",
-    "max": 15
+    "fits": {
+     "chars_per_line": 50,
+     "lines": 1
+    },
+    "style": "Aleo bold 19pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 639,
     "y": 543,
     "w": 602,
     "h": 28,
+    "kind": "text",
     "example": "One line about this step.",
-    "max": 35
+    "fits": {
+     "chars_per_line": 64,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
@@ -1265,31 +1767,39 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Table headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Table 0",
-    "kind": "table",
     "x": 59,
     "y": 184,
     "w": 1163,
     "h": 295,
+    "kind": "table",
     "rows": [
      [
       "Item",
@@ -1351,49 +1861,61 @@
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 605,
     "w": 1200,
     "h": 22,
+    "kind": "text",
     "example": "Example data for layout purposes only.",
-    "max": 51
+    "fits": {
+     "chars_per_line": 150,
+     "lines": 1
+    },
+    "style": "Montserrat regular italic 12pt"
    }
   ]
  },
  {
   "key": "chart-line",
   "template_slide": 22,
-  "name": "Chart",
-  "tip": "In PowerPoint, insert a chart and it uses Hiller colors automatically.",
+  "name": "Line chart",
+  "tip": "",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Chart headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Line chart",
-    "kind": "chart",
     "x": 57,
     "y": 175,
     "w": 1160,
     "h": 417,
+    "kind": "chart",
     "chart_type": "LINE_MARKERS",
     "categories": [
      "Jan",
@@ -1442,49 +1964,61 @@
    },
    {
     "name": "Text 27",
-    "kind": "text",
     "x": 57,
     "y": 605,
     "w": 1200,
     "h": 22,
+    "kind": "text",
     "example": "Active members. Example data for layout purposes only.",
-    "max": 71
+    "fits": {
+     "chars_per_line": 150,
+     "lines": 1
+    },
+    "style": "Montserrat regular italic 12pt"
    }
   ]
  },
  {
   "key": "chart-bar-takeaways",
   "template_slide": 23,
-  "name": "Chart and Notes",
+  "name": "Bar chart with takeaways",
   "tip": "",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Chart headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Column chart",
-    "kind": "chart",
     "x": 57,
     "y": 183,
     "w": 767,
     "h": 445,
+    "kind": "chart",
     "chart_type": "COLUMN_CLUSTERED",
     "categories": [
      "Jun",
@@ -1506,34 +2040,53 @@
     }
    },
    {
+    "name": "Shape 23",
+    "x": 849,
+    "y": 183,
+    "w": 373,
+    "h": 451,
+    "kind": "shape"
+   },
+   {
     "name": "Text 24",
-    "kind": "text",
     "x": 880,
     "y": 220,
     "w": 321,
     "h": 32,
+    "kind": "text",
     "example": "Key takeaways",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 25",
-    "kind": "text",
     "x": 885,
     "y": 263,
     "w": 315,
     "h": 126,
+    "kind": "text",
     "example": [
      "First takeaway from the chart",
      "Second takeaway",
      "Third takeaway"
     ],
-    "max": 40,
-    "lines": 3,
+    "fits": {
+     "chars_per_line": 31,
+     "lines": 5
+    },
+    "style": "Montserrat regular 15pt",
     "list": true,
-    "follow": 2,
+    "follow_style": 2,
     "styles": [
-     "First takeaway from the chart",
-     "Second takeaway"
+     [
+      "First takeaway from the chart"
+     ],
+     [
+      "Second takeaway"
+     ]
     ]
    }
   ]
@@ -1542,35 +2095,43 @@
   "key": "chart-donut",
   "template_slide": 24,
   "name": "Donut Chart",
-  "tip": "In PowerPoint, insert a doughnut chart and it uses Hiller colors automatically.",
+  "tip": "",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Chart headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Donut chart",
-    "kind": "chart",
     "x": 80,
     "y": 193,
     "w": 400,
     "h": 400,
+    "kind": "chart",
     "chart_type": "DOUGHNUT",
     "categories": [
      "Category one",
@@ -1589,153 +2150,245 @@
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 74,
     "y": 341,
     "w": 412,
     "h": 64,
+    "kind": "text",
     "example": "12,480",
-    "max": 12
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Aleo bold 40pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 74,
     "y": 408,
     "w": 412,
     "h": 25,
+    "kind": "text",
     "example": "total label",
-    "max": 17
+    "fits": {
+     "chars_per_line": 44,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 5",
+    "x": 587,
+    "y": 220,
+    "w": 24,
+    "h": 24,
+    "kind": "shape"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 631,
     "y": 207,
     "w": 524,
     "h": 31,
+    "kind": "text",
     "example": "Category one",
-    "max": 19
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 631,
     "y": 237,
     "w": 524,
     "h": 23,
+    "kind": "text",
     "example": "Short description",
-    "max": 25
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 1160,
     "y": 213,
     "w": 76,
     "h": 41,
+    "kind": "text",
     "example": "38%",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 1
+    },
+    "style": "Aleo bold 24pt"
+   },
+   {
+    "name": "Shape 9",
+    "x": 587,
+    "y": 317,
+    "w": 24,
+    "h": 24,
+    "kind": "shape"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 631,
     "y": 303,
     "w": 523,
     "h": 31,
+    "kind": "text",
     "example": "Category two",
-    "max": 19
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 631,
     "y": 333,
     "w": 523,
     "h": 23,
+    "kind": "text",
     "example": "Short description",
-    "max": 25
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 1159,
     "y": 310,
     "w": 77,
     "h": 41,
+    "kind": "text",
     "example": "27%",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 1
+    },
+    "style": "Aleo bold 24pt"
+   },
+   {
+    "name": "Shape 13",
+    "x": 587,
+    "y": 413,
+    "w": 24,
+    "h": 24,
+    "kind": "shape"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 631,
     "y": 400,
     "w": 523,
     "h": 31,
+    "kind": "text",
     "example": "Category three",
-    "max": 21
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 15",
-    "kind": "text",
     "x": 631,
     "y": 430,
     "w": 523,
     "h": 23,
+    "kind": "text",
     "example": "Short description",
-    "max": 25
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Text 16",
-    "kind": "text",
     "x": 1159,
     "y": 406,
     "w": 77,
     "h": 41,
+    "kind": "text",
     "example": "24%",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 1
+    },
+    "style": "Aleo bold 24pt"
+   },
+   {
+    "name": "Shape 17",
+    "x": 587,
+    "y": 510,
+    "w": 24,
+    "h": 24,
+    "kind": "shape"
    },
    {
     "name": "Text 18",
-    "kind": "text",
     "x": 631,
     "y": 497,
     "w": 524,
     "h": 31,
+    "kind": "text",
     "example": "Category four",
-    "max": 20
+    "fits": {
+     "chars_per_line": 46,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 19",
-    "kind": "text",
     "x": 631,
     "y": 527,
     "w": 524,
     "h": 23,
+    "kind": "text",
     "example": "Short description",
-    "max": 25
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Text 20",
-    "kind": "text",
     "x": 1159,
     "y": 503,
     "w": 76,
     "h": 41,
+    "kind": "text",
     "example": "11%",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 1
+    },
+    "style": "Aleo bold 24pt"
    },
    {
     "name": "Text 21",
-    "kind": "text",
     "x": 57,
     "y": 620,
     "w": 1200,
     "h": 22,
+    "kind": "text",
     "example": "Example data for layout purposes only.",
-    "max": 51
+    "fits": {
+     "chars_per_line": 150,
+     "lines": 1
+    },
+    "style": "Montserrat regular italic 12pt"
    }
   ]
  },
@@ -1747,158 +2400,310 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Scorecard headline goes here",
-    "max": 39
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 183,
+    "w": 373,
+    "h": 131,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 4",
+    "x": 84,
+    "y": 199,
+    "w": 32,
+    "h": 32,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 91,
     "y": 206,
     "w": 17,
     "h": 17,
+    "kind": "picture",
     "alt": "Chart"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 127,
     "y": 207,
     "w": 145,
     "h": 18,
+    "kind": "text",
     "example": "MEASURE ONE",
-    "max": 17
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Montserrat bold 9.5pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 84,
     "y": 236,
     "w": 159,
     "h": 46,
+    "kind": "text",
     "example": "$1.42M",
-    "max": 12
+    "fits": {
+     "chars_per_line": 9,
+     "lines": 1
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 288,
     "y": 253,
     "w": 116,
     "h": 22,
+    "kind": "text",
     "example": "84% of goal",
-    "max": 17
+    "fits": {
+     "chars_per_line": 13,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
+   },
+   {
+    "name": "Shape 8",
+    "x": 84,
+    "y": 287,
+    "w": 320,
+    "h": 9,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 9",
+    "x": 84,
+    "y": 287,
+    "w": 269,
+    "h": 9,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 10",
+    "x": 57,
+    "y": 326,
+    "w": 373,
+    "h": 131,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 11",
+    "x": 84,
+    "y": 342,
+    "w": 32,
+    "h": 32,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 91,
     "y": 349,
     "w": 17,
     "h": 17,
+    "kind": "picture",
     "alt": "CheckCircle"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 127,
     "y": 350,
     "w": 149,
     "h": 18,
+    "kind": "text",
     "example": "MEASURE TWO",
-    "max": 17
+    "fits": {
+     "chars_per_line": 17,
+     "lines": 1
+    },
+    "style": "Montserrat bold 9.5pt"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 84,
     "y": 379,
     "w": 87,
     "h": 46,
+    "kind": "text",
     "example": "91%",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 289,
     "y": 397,
     "w": 115,
     "h": 22,
+    "kind": "text",
     "example": "96% of goal",
-    "max": 17
+    "fits": {
+     "chars_per_line": 13,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
+   },
+   {
+    "name": "Shape 15",
+    "x": 84,
+    "y": 430,
+    "w": 320,
+    "h": 9,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 16",
+    "x": 84,
+    "y": 430,
+    "w": 307,
+    "h": 9,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 17",
+    "x": 57,
+    "y": 469,
+    "w": 373,
+    "h": 131,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 18",
+    "x": 84,
+    "y": 485,
+    "w": 32,
+    "h": 32,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 91,
     "y": 493,
     "w": 17,
     "h": 17,
+    "kind": "picture",
     "alt": "Star"
    },
    {
     "name": "Text 19",
-    "kind": "text",
     "x": 127,
     "y": 494,
     "w": 168,
     "h": 18,
+    "kind": "text",
     "example": "MEASURE THREE",
-    "max": 20
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 9.5pt"
    },
    {
     "name": "Text 20",
-    "kind": "text",
     "x": 84,
     "y": 523,
     "w": 78,
     "h": 46,
+    "kind": "text",
     "example": "612",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 21",
-    "kind": "text",
     "x": 289,
     "y": 540,
     "w": 115,
     "h": 22,
+    "kind": "text",
     "example": "72% of goal",
-    "max": 17
+    "fits": {
+     "chars_per_line": 13,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
+   },
+   {
+    "name": "Shape 22",
+    "x": 84,
+    "y": 573,
+    "w": 320,
+    "h": 9,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 23",
+    "x": 84,
+    "y": 573,
+    "w": 230,
+    "h": 9,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 24",
+    "x": 451,
+    "y": 183,
+    "w": 772,
+    "h": 417,
+    "kind": "shape"
    },
    {
     "name": "Text 25",
-    "kind": "text",
     "x": 481,
     "y": 209,
     "w": 687,
     "h": 31,
+    "kind": "text",
     "example": "Chart title",
-    "max": 17
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Trend chart",
-    "kind": "chart",
     "x": 461,
     "y": 252,
     "w": 740,
     "h": 333,
+    "kind": "chart",
     "chart_type": "LINE_MARKERS",
     "categories": [
      "Jun",
@@ -1921,13 +2726,17 @@
    },
    {
     "name": "Text 37",
-    "kind": "text",
     "x": 57,
     "y": 620,
     "w": 1200,
     "h": 22,
+    "kind": "text",
     "example": "Example data for layout purposes only.",
-    "max": 51
+    "fits": {
+     "chars_per_line": 150,
+     "lines": 1
+    },
+    "style": "Montserrat regular italic 12pt"
    }
   ]
  },
@@ -1935,124 +2744,208 @@
   "key": "big-numbers",
   "template_slide": 26,
   "name": "Big Numbers",
-  "tip": "To swap an icon in PowerPoint (Microsoft 365): right-click it > Change Graphic > From Icons, then search for a new one. It keeps the size and color.",
+  "tip": "",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 183,
+    "w": 366,
+    "h": 369,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 4",
+    "x": 91,
+    "y": 216,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 109,
     "y": 235,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Star"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 91,
     "y": 315,
     "w": 308,
     "h": 104,
+    "kind": "text",
     "example": "4.9",
-    "max": 12
+    "fits": {
+     "chars_per_line": 7,
+     "lines": 1
+    },
+    "style": "Aleo bold 66pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 91,
     "y": 428,
     "w": 308,
     "h": 60,
+    "kind": "text",
     "example": "What this number means, in one line",
-    "max": 47
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 7",
+    "x": 457,
+    "y": 183,
+    "w": 366,
+    "h": 369,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 8",
+    "x": 490,
+    "y": 216,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 509,
     "y": 235,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Clock"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 490,
     "y": 315,
     "w": 308,
     "h": 104,
+    "kind": "text",
     "example": "92%",
-    "max": 12
+    "fits": {
+     "chars_per_line": 7,
+     "lines": 1
+    },
+    "style": "Aleo bold 66pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 490,
     "y": 428,
     "w": 308,
     "h": 60,
+    "kind": "text",
     "example": "What this number means, in one line",
-    "max": 47
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 11",
+    "x": 856,
+    "y": 183,
+    "w": 366,
+    "h": 369,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 12",
+    "x": 889,
+    "y": 216,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 908,
     "y": 235,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Users"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 889,
     "y": 315,
     "w": 308,
     "h": 104,
+    "kind": "text",
     "example": "1,850",
-    "max": 12
+    "fits": {
+     "chars_per_line": 7,
+     "lines": 1
+    },
+    "style": "Aleo bold 66pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 889,
     "y": 428,
     "w": 308,
     "h": 60,
+    "kind": "text",
     "example": "What this number means, in one line",
-    "max": 47
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
    },
    {
     "name": "Text 15",
-    "kind": "text",
     "x": 57,
     "y": 576,
     "w": 1200,
     "h": 25,
+    "kind": "text",
     "example": "Example data for layout purposes only.",
-    "max": 51
+    "fits": {
+     "chars_per_line": 129,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
@@ -2064,92 +2957,148 @@
   "parts": [
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 507,
     "y": 0,
     "w": 773,
     "h": 720,
+    "kind": "picture",
     "alt": "Two Hiller technicians beside a service van"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 64,
     "y": 73,
     "w": 412,
     "h": 25,
+    "kind": "text",
     "example": "BY THE NUMBERS",
-    "max": 21
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 64,
     "y": 105,
     "w": 412,
     "h": 52,
+    "kind": "text",
     "example": "Hiller at a glance",
-    "max": 26
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 64,
+    "y": 207,
+    "w": 379,
+    "h": 0,
+    "kind": "shape"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 64,
     "y": 220,
     "w": 384,
     "h": 82,
+    "kind": "text",
     "example": "1990",
-    "max": 12
+    "fits": {
+     "chars_per_line": 11,
+     "lines": 1
+    },
+    "style": "Aleo bold 52pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 64,
     "y": 300,
     "w": 384,
     "h": 29,
+    "kind": "text",
     "example": "Founded in Antioch, Tennessee",
-    "max": 40
+    "fits": {
+     "chars_per_line": 38,
+     "lines": 1
+    },
+    "style": "Montserrat regular 15pt"
+   },
+   {
+    "name": "Shape 6",
+    "x": 64,
+    "y": 351,
+    "w": 379,
+    "h": 0,
+    "kind": "shape"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 64,
     "y": 363,
     "w": 384,
     "h": 82,
+    "kind": "text",
     "example": "4 states",
-    "max": 14
+    "fits": {
+     "chars_per_line": 11,
+     "lines": 1
+    },
+    "style": "Aleo bold 52pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 64,
     "y": 443,
     "w": 384,
     "h": 55,
+    "kind": "text",
     "example": "Tennessee, Alabama, Kentucky and Florida",
-    "max": 54
+    "fits": {
+     "chars_per_line": 38,
+     "lines": 2
+    },
+    "style": "Montserrat regular 15pt"
+   },
+   {
+    "name": "Shape 9",
+    "x": 64,
+    "y": 494,
+    "w": 379,
+    "h": 0,
+    "kind": "shape"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 64,
     "y": 507,
     "w": 384,
     "h": 82,
+    "kind": "text",
     "example": "18+",
-    "max": 12
+    "fits": {
+     "chars_per_line": 11,
+     "lines": 1
+    },
+    "style": "Aleo bold 52pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 64,
     "y": 587,
     "w": 384,
     "h": 29,
+    "kind": "text",
     "example": "Branches and growing",
-    "max": 29
+    "fits": {
+     "chars_per_line": 38,
+     "lines": 1
+    },
+    "style": "Montserrat regular 15pt"
    }
   ]
  },
@@ -2161,143 +3110,207 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Timeline headline goes here",
-    "max": 37
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 103,
+    "y": 259,
+    "w": 899,
+    "h": 5,
+    "kind": "shape"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 57,
     "y": 216,
     "w": 91,
     "h": 91,
+    "kind": "text",
     "example": "1",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 2
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 57,
     "y": 336,
     "w": 275,
     "h": 35,
+    "kind": "text",
     "example": "Step one",
-    "max": 14
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 57,
     "y": 391,
     "w": 275,
     "h": 31,
+    "kind": "text",
     "example": "One line about this step",
-    "max": 34
+    "fits": {
+     "chars_per_line": 26,
+     "lines": 1
+    },
+    "style": "Montserrat regular 16pt"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 357,
     "y": 216,
     "w": 91,
     "h": 91,
+    "kind": "text",
     "example": "2",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 2
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 357,
     "y": 336,
     "w": 275,
     "h": 35,
+    "kind": "text",
     "example": "Step two",
-    "max": 14
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 357,
     "y": 391,
     "w": 275,
     "h": 31,
+    "kind": "text",
     "example": "One line about this step",
-    "max": 34
+    "fits": {
+     "chars_per_line": 26,
+     "lines": 1
+    },
+    "style": "Montserrat regular 16pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 657,
     "y": 216,
     "w": 91,
     "h": 91,
+    "kind": "text",
     "example": "3",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 2
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 657,
     "y": 336,
     "w": 275,
     "h": 35,
+    "kind": "text",
     "example": "Step three",
-    "max": 16
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 657,
     "y": 391,
     "w": 275,
     "h": 31,
+    "kind": "text",
     "example": "One line about this step",
-    "max": 34
+    "fits": {
+     "chars_per_line": 26,
+     "lines": 1
+    },
+    "style": "Montserrat regular 16pt"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 956,
     "y": 216,
     "w": 91,
     "h": 91,
+    "kind": "text",
     "example": "4",
-    "max": 12
+    "fits": {
+     "chars_per_line": 5,
+     "lines": 2
+    },
+    "style": "Aleo bold 28pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 956,
     "y": 336,
     "w": 275,
     "h": 35,
+    "kind": "text",
     "example": "Step four",
-    "max": 15
+    "fits": {
+     "chars_per_line": 20,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 15",
-    "kind": "text",
     "x": 956,
     "y": 391,
     "w": 275,
     "h": 31,
+    "kind": "text",
     "example": "One line about this step",
-    "max": 34
+    "fits": {
+     "chars_per_line": 26,
+     "lines": 1
+    },
+    "style": "Montserrat regular 16pt"
    }
   ]
  },
@@ -2309,303 +3322,455 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Roadmap headline goes here",
-    "max": 36
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 263,
     "y": 167,
     "w": 246,
     "h": 25,
+    "kind": "text",
     "example": "Q1",
-    "max": 12
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 263,
     "y": 192,
     "w": 246,
     "h": 22,
+    "kind": "text",
     "example": "Jan – Mar",
-    "max": 15
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 502,
     "y": 167,
     "w": 246,
     "h": 25,
+    "kind": "text",
     "example": "Q2",
-    "max": 12
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 502,
     "y": 192,
     "w": 246,
     "h": 22,
+    "kind": "text",
     "example": "Apr – Jun",
-    "max": 15
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 741,
     "y": 167,
     "w": 246,
     "h": 25,
+    "kind": "text",
     "example": "Q3",
-    "max": 12
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 741,
     "y": 192,
     "w": 246,
     "h": 22,
+    "kind": "text",
     "example": "Jul – Sep",
-    "max": 15
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 980,
     "y": 167,
     "w": 246,
     "h": 25,
+    "kind": "text",
     "example": "Q4",
-    "max": 12
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 980,
     "y": 192,
     "w": 246,
     "h": 22,
+    "kind": "text",
     "example": "Oct – Dec",
-    "max": 15
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
+   },
+   {
+    "name": "Shape 11",
+    "x": 57,
+    "y": 224,
+    "w": 1165,
+    "h": 2,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 12",
+    "x": 505,
+    "y": 228,
+    "w": 1,
+    "h": 373,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 13",
+    "x": 745,
+    "y": 228,
+    "w": 1,
+    "h": 373,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 14",
+    "x": 984,
+    "y": 228,
+    "w": 1,
+    "h": 373,
+    "kind": "shape"
    },
    {
     "name": "Text 15",
-    "kind": "text",
     "x": 57,
     "y": 248,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team one",
-    "max": 14
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 16",
-    "kind": "text",
     "x": 272,
     "y": 241,
     "w": 467,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 53,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 17",
-    "kind": "text",
     "x": 750,
     "y": 241,
     "w": 467,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 53,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 18",
-    "kind": "text",
     "x": 57,
     "y": 300,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team two",
-    "max": 14
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 19",
-    "kind": "text",
     "x": 272,
     "y": 293,
     "w": 228,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 24,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 20",
-    "kind": "text",
     "x": 511,
     "y": 293,
     "w": 707,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 82,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 21",
-    "kind": "text",
     "x": 57,
     "y": 352,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team three",
-    "max": 16
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 22",
-    "kind": "text",
     "x": 511,
     "y": 345,
     "w": 467,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 53,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 23",
-    "kind": "text",
     "x": 57,
     "y": 404,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team four",
-    "max": 15
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 24",
-    "kind": "text",
     "x": 272,
     "y": 397,
     "w": 467,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 53,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 25",
-    "kind": "text",
     "x": 989,
     "y": 397,
     "w": 228,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 24,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 26",
-    "kind": "text",
     "x": 57,
     "y": 456,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team five",
-    "max": 15
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 27",
-    "kind": "text",
     "x": 272,
     "y": 449,
     "w": 228,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 24,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 28",
-    "kind": "text",
     "x": 750,
     "y": 449,
     "w": 467,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 53,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 29",
-    "kind": "text",
     "x": 57,
     "y": 508,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team six",
-    "max": 14
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 30",
-    "kind": "text",
     "x": 272,
     "y": 501,
     "w": 945,
     "h": 39,
+    "kind": "text",
     "example": "A project that runs all year",
-    "max": 39
+    "fits": {
+     "chars_per_line": 110,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 31",
-    "kind": "text",
     "x": 57,
     "y": 560,
     "w": 206,
     "h": 27,
+    "kind": "text",
     "example": "Team seven",
-    "max": 16
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 15pt"
    },
    {
     "name": "Text 32",
-    "kind": "text",
     "x": 511,
     "y": 553,
     "w": 228,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 24,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 33",
-    "kind": "text",
     "x": 750,
     "y": 553,
     "w": 228,
     "h": 39,
+    "kind": "text",
     "example": "Project name",
-    "max": 19
+    "fits": {
+     "chars_per_line": 24,
+     "lines": 2
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 34",
-    "kind": "text",
     "x": 57,
     "y": 611,
     "w": 1200,
     "h": 22,
+    "kind": "text",
     "example": "Example plan for layout purposes only.",
-    "max": 51
+    "fits": {
+     "chars_per_line": 150,
+     "lines": 1
+    },
+    "style": "Montserrat regular italic 12pt"
    }
   ]
  },
@@ -2617,155 +3782,255 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "SWOT headline goes here",
-    "max": 32
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 180,
+    "w": 566,
+    "h": 200,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 4",
+    "x": 88,
+    "y": 207,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 103,
     "y": 221,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "ThumbsUp"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 163,
     "y": 220,
     "w": 159,
     "h": 35,
+    "kind": "text",
     "example": "Strengths",
-    "max": 15
+    "fits": {
+     "chars_per_line": 11,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 97,
     "y": 279,
     "w": 510,
     "h": 59,
+    "kind": "text",
     "example": [
      "First point",
      "Second point"
     ],
-    "max": 19,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 54,
+     "lines": 2
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 7",
+    "x": 657,
+    "y": 180,
+    "w": 566,
+    "h": 200,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 8",
+    "x": 687,
+    "y": 207,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 702,
     "y": 221,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Wrench"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 762,
     "y": 220,
     "w": 202,
     "h": 35,
+    "kind": "text",
     "example": "Weaknesses",
-    "max": 16
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 696,
     "y": 279,
     "w": 510,
     "h": 59,
+    "kind": "text",
     "example": [
      "First point",
      "Second point"
     ],
-    "max": 19,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 54,
+     "lines": 2
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 11",
+    "x": 57,
+    "y": 400,
+    "w": 566,
+    "h": 200,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 12",
+    "x": 88,
+    "y": 427,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 103,
     "y": 441,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Lightbulb"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 163,
     "y": 440,
     "w": 233,
     "h": 35,
+    "kind": "text",
     "example": "Opportunities",
-    "max": 20
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 97,
     "y": 499,
     "w": 510,
     "h": 59,
+    "kind": "text",
     "example": [
      "First point",
      "Second point"
     ],
-    "max": 19,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 54,
+     "lines": 2
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 15",
+    "x": 657,
+    "y": 400,
+    "w": 566,
+    "h": 200,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 16",
+    "x": 687,
+    "y": 427,
+    "w": 59,
+    "h": 59,
+    "kind": "shape"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 702,
     "y": 441,
     "w": 29,
     "h": 29,
+    "kind": "picture",
     "alt": "Warning"
    },
    {
     "name": "Text 17",
-    "kind": "text",
     "x": 762,
     "y": 440,
     "w": 126,
     "h": 35,
+    "kind": "text",
     "example": "Threats",
-    "max": 12
+    "fits": {
+     "chars_per_line": 9,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 18",
-    "kind": "text",
     "x": 696,
     "y": 499,
     "w": 510,
     "h": 59,
+    "kind": "text",
     "example": [
      "First point",
      "Second point"
     ],
-    "max": 19,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 54,
+     "lines": 2
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
@@ -2773,336 +4038,452 @@
   "key": "plans-pricing",
   "template_slide": 31,
   "name": "Plans or Pricing",
-  "tip": "Replace $__ with real prices before presenting.",
+  "tip": "For options or packages, not only monthly plans. Every word is an example: change or delete \"per month\" and the MOST POPULAR badge unless they are true, and use [PRICE] for any price you were not given.",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 183,
+    "w": 366,
+    "h": 428,
+    "kind": "shape"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 88,
     "y": 253,
     "w": 314,
     "h": 35,
+    "kind": "text",
     "example": "Plan one",
-    "max": 14
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 88,
     "y": 295,
     "w": 314,
     "h": 64,
+    "kind": "text",
     "example": "$__",
-    "max": 12
+    "fits": {
+     "chars_per_line": 12,
+     "lines": 1
+    },
+    "style": "Aleo bold 40pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 88,
     "y": 356,
     "w": 314,
     "h": 23,
+    "kind": "text",
     "example": "per month",
-    "max": 15
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 88,
     "y": 392,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 121,
     "y": 392,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 88,
     "y": 429,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 121,
     "y": 429,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 88,
     "y": 466,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 121,
     "y": 467,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 10",
+    "x": 457,
+    "y": 167,
+    "w": 366,
+    "h": 460,
+    "kind": "shape"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 487,
     "y": 196,
     "w": 195,
     "h": 30,
+    "kind": "text",
     "example": "MOST POPULAR",
-    "max": 19
+    "fits": {
+     "chars_per_line": 18,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 487,
     "y": 238,
     "w": 314,
     "h": 35,
+    "kind": "text",
     "example": "Plan two",
-    "max": 14
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 487,
     "y": 279,
     "w": 314,
     "h": 64,
+    "kind": "text",
     "example": "$__",
-    "max": 12
+    "fits": {
+     "chars_per_line": 12,
+     "lines": 1
+    },
+    "style": "Aleo bold 40pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 487,
     "y": 341,
     "w": 314,
     "h": 23,
+    "kind": "text",
     "example": "per month",
-    "max": 15
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 487,
     "y": 376,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 15",
-    "kind": "text",
     "x": 521,
     "y": 376,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 4",
-    "kind": "picture",
     "x": 487,
     "y": 414,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 16",
-    "kind": "text",
     "x": 521,
     "y": 414,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 5",
-    "kind": "picture",
     "x": 487,
     "y": 451,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 17",
-    "kind": "text",
     "x": 521,
     "y": 451,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 6",
-    "kind": "picture",
     "x": 487,
     "y": 488,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 18",
-    "kind": "text",
     "x": 521,
     "y": 488,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
+   },
+   {
+    "name": "Shape 19",
+    "x": 856,
+    "y": 183,
+    "w": 366,
+    "h": 428,
+    "kind": "shape"
    },
    {
     "name": "Text 20",
-    "kind": "text",
     "x": 887,
     "y": 253,
     "w": 314,
     "h": 35,
+    "kind": "text",
     "example": "Plan three",
-    "max": 16
+    "fits": {
+     "chars_per_line": 22,
+     "lines": 1
+    },
+    "style": "Aleo bold 22pt"
    },
    {
     "name": "Text 21",
-    "kind": "text",
     "x": 887,
     "y": 295,
     "w": 314,
     "h": 64,
+    "kind": "text",
     "example": "$__",
-    "max": 12
+    "fits": {
+     "chars_per_line": 12,
+     "lines": 1
+    },
+    "style": "Aleo bold 40pt"
    },
    {
     "name": "Text 22",
-    "kind": "text",
     "x": 887,
     "y": 356,
     "w": 314,
     "h": 23,
+    "kind": "text",
     "example": "per month",
-    "max": 15
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 7",
-    "kind": "picture",
     "x": 887,
     "y": 392,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 23",
-    "kind": "text",
     "x": 920,
     "y": 392,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 8",
-    "kind": "picture",
     "x": 887,
     "y": 429,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 24",
-    "kind": "text",
     "x": 920,
     "y": 429,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 9",
-    "kind": "picture",
     "x": 887,
     "y": 466,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 25",
-    "kind": "text",
     "x": 920,
     "y": 467,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 10",
-    "kind": "picture",
     "x": 887,
     "y": 504,
     "w": 23,
     "h": 23,
+    "kind": "picture",
     "alt": "Check"
    },
    {
     "name": "Text 26",
-    "kind": "text",
     "x": 920,
     "y": 504,
-    "w": 137,
+    "w": 272,
     "h": 25,
+    "kind": "text",
     "example": "Plan feature",
-    "max": 19
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
@@ -3114,99 +4495,139 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Do and don’t headline",
-    "max": 30
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 57,
     "y": 183,
     "w": 559,
     "h": 293,
+    "kind": "picture",
     "alt": "Technician smiling from a van"
    },
    {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 509,
+    "w": 129,
+    "h": 54,
+    "kind": "shape"
+   },
+   {
     "name": "Image 1",
-    "kind": "picture",
     "x": 71,
     "y": 520,
     "w": 31,
     "h": 31,
+    "kind": "picture",
     "alt": ""
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 111,
     "y": 523,
     "w": 49,
     "h": 28,
+    "kind": "text",
     "example": "DO",
-    "max": 12
+    "fits": {
+     "chars_per_line": 3,
+     "lines": 1
+    },
+    "style": "Montserrat bold 16pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 211,
     "y": 511,
     "w": 417,
     "h": 29,
+    "kind": "text",
     "example": "What to do, in one or two lines.",
-    "max": 44
+    "fits": {
+     "chars_per_line": 42,
+     "lines": 1
+    },
+    "style": "Montserrat regular 15pt"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 664,
     "y": 183,
     "w": 559,
     "h": 293,
+    "kind": "picture",
     "alt": "Technician smiling from a van, shown mirrored"
    },
    {
+    "name": "Shape 6",
+    "x": 664,
+    "y": 509,
+    "w": 168,
+    "h": 54,
+    "kind": "shape"
+   },
+   {
     "name": "Image 3",
-    "kind": "picture",
     "x": 677,
     "y": 520,
     "w": 31,
     "h": 31,
+    "kind": "picture",
     "alt": ""
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 717,
     "y": 523,
     "w": 103,
     "h": 28,
+    "kind": "text",
     "example": "DON’T",
-    "max": 12
+    "fits": {
+     "chars_per_line": 7,
+     "lines": 1
+    },
+    "style": "Montserrat bold 16pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 856,
     "y": 511,
     "w": 378,
     "h": 29,
+    "kind": "text",
     "example": "What not to do, in one or two lines.",
-    "max": 49
+    "fits": {
+     "chars_per_line": 38,
+     "lines": 1
+    },
+    "style": "Montserrat regular 15pt"
    }
   ]
  },
@@ -3214,345 +4635,441 @@
   "key": "team-4",
   "template_slide": 33,
   "name": "Team",
-  "tip": "Photos crop to circles on their own.",
+  "tip": "Real employees. Use only with the right names, or swap in the right photos.",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Meet the team",
-    "max": 20
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 85,
     "y": 192,
     "w": 211,
     "h": 211,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 53,
     "y": 433,
     "w": 275,
     "h": 32,
+    "kind": "text",
     "example": "Team member 1",
-    "max": 20
+    "fits": {
+     "chars_per_line": 21,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 53,
     "y": 481,
     "w": 275,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 385,
     "y": 192,
     "w": 211,
     "h": 211,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 353,
     "y": 433,
     "w": 275,
     "h": 32,
+    "kind": "text",
     "example": "Team member 2",
-    "max": 20
+    "fits": {
+     "chars_per_line": 21,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 353,
     "y": 481,
     "w": 275,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 684,
     "y": 192,
     "w": 211,
     "h": 211,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 653,
     "y": 433,
     "w": 275,
     "h": 32,
+    "kind": "text",
     "example": "Team member 3",
-    "max": 20
+    "fits": {
+     "chars_per_line": 21,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 653,
     "y": 481,
     "w": 275,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 983,
     "y": 192,
     "w": 211,
     "h": 211,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 952,
     "y": 433,
     "w": 275,
     "h": 32,
+    "kind": "text",
     "example": "Team member 4",
-    "max": 20
+    "fits": {
+     "chars_per_line": 21,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 952,
     "y": 481,
     "w": 275,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
  {
   "key": "team-6",
   "template_slide": 34,
-  "name": "Team, two rows of three people.",
-  "tip": "",
+  "name": "Team, two rows of three",
+  "tip": "Real employees. Use only with the right names, or swap in the right photos.",
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Meet the team",
-    "max": 20
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Photo 1",
-    "kind": "picture",
     "x": 173,
     "y": 138,
     "w": 156,
     "h": 156,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Name 1",
-    "kind": "text",
     "x": 91,
     "y": 308,
     "w": 320,
     "h": 30,
+    "kind": "text",
     "example": "Team member 1",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Role 1",
-    "kind": "text",
     "x": 91,
     "y": 340,
     "w": 320,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Photo 2",
-    "kind": "picture",
     "x": 562,
     "y": 138,
     "w": 156,
     "h": 156,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Name 2",
-    "kind": "text",
     "x": 480,
     "y": 308,
     "w": 320,
     "h": 30,
+    "kind": "text",
     "example": "Team member 2",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Role 2",
-    "kind": "text",
     "x": 480,
     "y": 340,
     "w": 320,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Photo 3",
-    "kind": "picture",
     "x": 951,
     "y": 138,
     "w": 156,
     "h": 156,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Name 3",
-    "kind": "text",
     "x": 869,
     "y": 308,
     "w": 320,
     "h": 30,
+    "kind": "text",
     "example": "Team member 3",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Role 3",
-    "kind": "text",
     "x": 869,
     "y": 340,
     "w": 320,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Photo 4",
-    "kind": "picture",
     "x": 173,
     "y": 404,
     "w": 156,
     "h": 156,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Name 4",
-    "kind": "text",
     "x": 91,
     "y": 574,
     "w": 320,
     "h": 30,
+    "kind": "text",
     "example": "Team member 4",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Role 4",
-    "kind": "text",
     "x": 91,
     "y": 606,
     "w": 320,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Photo 5",
-    "kind": "picture",
     "x": 562,
     "y": 404,
     "w": 156,
     "h": 156,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Name 5",
-    "kind": "text",
     "x": 480,
     "y": 574,
     "w": 320,
     "h": 30,
+    "kind": "text",
     "example": "Team member 5",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Role 5",
-    "kind": "text",
     "x": 480,
     "y": 606,
     "w": 320,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Photo 6",
-    "kind": "picture",
     "x": 951,
     "y": 404,
     "w": 156,
     "h": 156,
+    "kind": "picture",
     "alt": "Hiller team member"
    },
    {
     "name": "Name 6",
-    "kind": "text",
     "x": 869,
     "y": 574,
     "w": 320,
     "h": 30,
+    "kind": "text",
     "example": "Team member 6",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Role 6",
-    "kind": "text",
     "x": 869,
     "y": 606,
     "w": 320,
     "h": 25,
+    "kind": "text",
     "example": "Role · Branch",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
@@ -3564,69 +5081,83 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 57,
     "y": 183,
     "w": 559,
     "h": 369,
+    "kind": "picture",
     "alt": "Technician and customer in a kitchen"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 572,
     "w": 575,
     "h": 53,
+    "kind": "text",
     "example": [
      "Photo caption",
      "Optional second line"
     ],
-    "max": 29,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 58,
+     "lines": 2
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 664,
     "y": 183,
     "w": 559,
     "h": 369,
+    "kind": "picture",
     "alt": "Technician reviewing a tablet with a homeowner"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 664,
     "y": 572,
     "w": 575,
     "h": 53,
+    "kind": "text",
     "example": [
      "Photo caption",
      "Optional second line"
     ],
-    "max": 29,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 58,
+     "lines": 2
+    },
+    "style": "Montserrat bold 14pt"
    }
   ]
  },
@@ -3638,91 +5169,121 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Before and after",
-    "max": 24
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 183,
     "w": 559,
     "h": 347,
+    "kind": "text",
     "example": "Add a before photo",
-    "max": 26
+    "fits": {
+     "chars_per_line": 60,
+     "lines": 15
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 77,
     "y": 203,
     "w": 131,
     "h": 34,
+    "kind": "text",
     "example": "BEFORE",
-    "max": 12
+    "fits": {
+     "chars_per_line": 11,
+     "lines": 1
+    },
+    "style": "Montserrat bold 13pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 57,
     "y": 549,
     "w": 575,
     "h": 53,
+    "kind": "text",
     "example": [
      "Before",
      "Short caption"
     ],
-    "max": 20,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 58,
+     "lines": 2
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 664,
     "y": 183,
     "w": 559,
     "h": 347,
+    "kind": "text",
     "example": "Add an after photo",
-    "max": 26
+    "fits": {
+     "chars_per_line": 60,
+     "lines": 15
+    },
+    "style": "Montserrat regular 14pt"
    },
    {
     "name": "Text 7",
-    "kind": "text",
     "x": 684,
     "y": 203,
     "w": 113,
     "h": 34,
+    "kind": "text",
     "example": "AFTER",
-    "max": 12
+    "fits": {
+     "chars_per_line": 9,
+     "lines": 1
+    },
+    "style": "Montserrat bold 13pt"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 664,
     "y": 549,
     "w": 575,
     "h": 53,
+    "kind": "text",
     "example": [
      "After",
      "Short caption"
     ],
-    "max": 20,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 58,
+     "lines": 2
+    },
+    "style": "Montserrat bold 14pt"
    }
   ]
  },
@@ -3734,49 +5295,57 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Slide headline goes here",
-    "max": 34
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 57,
     "y": 183,
     "w": 691,
     "h": 451,
+    "kind": "picture",
     "alt": "Technician greeting a homeowner at the door"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 782,
     "y": 183,
     "w": 441,
     "h": 209,
+    "kind": "picture",
     "alt": "Technician working on an outdoor unit"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 782,
     "y": 425,
     "w": 441,
     "h": 209,
+    "kind": "picture",
     "alt": "Technician at a doorway"
    }
   ]
@@ -3789,22 +5358,26 @@
   "parts": [
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Technician kneeling in a garden"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 57,
     "y": 595,
     "w": 367,
     "h": 50,
+    "kind": "text",
     "example": "Short caption for the photo",
-    "max": 37
+    "fits": {
+     "chars_per_line": 33,
+     "lines": 2
+    },
+    "style": "Montserrat bold 16pt"
    }
   ]
  },
@@ -3816,45 +5389,56 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 48,
     "y": -27,
     "w": 159,
     "h": 309,
+    "kind": "text",
     "example": "“",
-    "max": 12
+    "fits": {
+     "chars_per_line": 1,
+     "lines": 1
+    },
+    "style": "Aleo bold 200pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 187,
     "w": 781,
     "h": 98,
+    "kind": "text",
     "example": "Paste a short customer review here. Two or three sentences read best.",
-    "max": 90
+    "fits": {
+     "chars_per_line": 39,
+     "lines": 2
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 523,
     "w": 781,
     "h": 55,
+    "kind": "text",
     "example": [
      "Customer name",
      "City, ST · Google review"
     ],
-    "max": 34,
-    "lines": 2
+    "fits": {
+     "chars_per_line": 79,
+     "lines": 2
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 879,
     "y": 53,
     "w": 344,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician handing paperwork to a homeowner"
    }
   ]
@@ -3867,45 +5451,57 @@
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Technician reviewing a tablet with a homeowner"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 64,
     "y": 177,
     "w": 206,
     "h": 248,
+    "kind": "text",
     "example": "“",
-    "max": 12
+    "fits": {
+     "chars_per_line": 2,
+     "lines": 1
+    },
+    "style": "Aleo bold 160pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 368,
     "w": 961,
     "h": 82,
+    "kind": "text",
     "example": "A short quote goes here.",
-    "max": 34
+    "fits": {
+     "chars_per_line": 29,
+     "lines": 1
+    },
+    "style": "Aleo bold 52pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 507,
     "w": 687,
     "h": 28,
+    "kind": "text",
     "example": [
      "Name",
      " · Title"
     ],
-    "max": 20
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 1
+    },
+    "style": "Montserrat bold 16pt"
    }
   ]
  },
@@ -3917,140 +5513,208 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "CUSTOMER REVIEWS",
-    "max": 24
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "What customers are saying",
-    "max": 35
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 183,
+    "w": 366,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 88,
     "y": 216,
     "w": 153,
     "h": 25,
+    "kind": "picture",
     "alt": "Five stars"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 88,
     "y": 260,
     "w": 314,
     "h": 91,
+    "kind": "text",
     "example": "“Paste a short customer review here. Two or three sentences read best.”",
-    "max": 92
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 3
+    },
+    "style": "Aleo regular 17pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 88,
     "y": 507,
     "w": 314,
     "h": 23,
+    "kind": "text",
     "example": "Customer name",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat bold 13pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 88,
     "y": 530,
     "w": 314,
     "h": 22,
+    "kind": "text",
     "example": "City, ST · Google review",
-    "max": 34
+    "fits": {
+     "chars_per_line": 39,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
+   },
+   {
+    "name": "Shape 7",
+    "x": 457,
+    "y": 183,
+    "w": 366,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 487,
     "y": 216,
     "w": 153,
     "h": 25,
+    "kind": "picture",
     "alt": "Five stars"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 487,
     "y": 260,
     "w": 314,
     "h": 91,
+    "kind": "text",
     "example": "“Paste a short customer review here. Two or three sentences read best.”",
-    "max": 92
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 3
+    },
+    "style": "Aleo regular 17pt"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 487,
     "y": 507,
     "w": 314,
     "h": 23,
+    "kind": "text",
     "example": "Customer name",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat bold 13pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 487,
     "y": 530,
     "w": 314,
     "h": 22,
+    "kind": "text",
     "example": "City, ST · Google review",
-    "max": 34
+    "fits": {
+     "chars_per_line": 39,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
+   },
+   {
+    "name": "Shape 11",
+    "x": 856,
+    "y": 183,
+    "w": 366,
+    "h": 400,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 887,
     "y": 216,
     "w": 153,
     "h": 25,
+    "kind": "picture",
     "alt": "Five stars"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 887,
     "y": 260,
     "w": 314,
     "h": 91,
+    "kind": "text",
     "example": "“Paste a short customer review here. Two or three sentences read best.”",
-    "max": 92
+    "fits": {
+     "chars_per_line": 30,
+     "lines": 3
+    },
+    "style": "Aleo regular 17pt"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 887,
     "y": 507,
     "w": 314,
     "h": 23,
+    "kind": "text",
     "example": "Customer name",
-    "max": 20
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat bold 13pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 887,
     "y": 530,
     "w": 314,
     "h": 22,
+    "kind": "text",
     "example": "City, ST · Google review",
-    "max": 34
+    "fits": {
+     "chars_per_line": 39,
+     "lines": 1
+    },
+    "style": "Montserrat regular 12pt"
    }
   ]
  },
@@ -4062,33 +5726,45 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 149,
     "w": 182,
     "h": 48,
+    "kind": "text",
     "example": "Short label",
-    "max": 17
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 238,
     "w": 1108,
     "h": 126,
+    "kind": "text",
     "example": "One big statement goes here. Keep it short.",
-    "max": 57
+    "fits": {
+     "chars_per_line": 40,
+     "lines": 2
+    },
+    "style": "Aleo bold 44pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 475,
     "w": 989,
     "h": 31,
+    "kind": "text",
     "example": "Optional supporting line",
-    "max": 34
+    "fits": {
+     "chars_per_line": 83,
+     "lines": 1
+    },
+    "style": "Montserrat regular 18pt"
    }
   ]
  },
@@ -4100,238 +5776,370 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 1200,
     "h": 23,
+    "kind": "text",
     "example": "SHORT LABEL",
-    "max": 17
+    "fits": {
+     "chars_per_line": 97,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 1200,
     "h": 52,
+    "kind": "text",
     "example": "Diagram headline goes here",
-    "max": 36
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
+   },
+   {
+    "name": "Shape 3",
+    "x": 57,
+    "y": 200,
+    "w": 200,
+    "h": 187,
+    "kind": "shape"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 77,
     "y": 223,
     "w": 165,
     "h": 25,
+    "kind": "text",
     "example": "01",
-    "max": 12
+    "fits": {
+     "chars_per_line": 18,
+     "lines": 1
+    },
+    "style": "Aleo bold 14pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 77,
     "y": 252,
     "w": 165,
     "h": 29,
+    "kind": "text",
     "example": "Step",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 77,
     "y": 286,
     "w": 165,
     "h": 26,
+    "kind": "text",
     "example": "Short detail",
-    "max": 19
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 255,
     "y": 287,
     "w": 47,
     "h": 13,
+    "kind": "picture",
     "alt": "connector"
    },
    {
+    "name": "Shape 7",
+    "x": 299,
+    "y": 200,
+    "w": 200,
+    "h": 187,
+    "kind": "shape"
+   },
+   {
     "name": "Text 8",
-    "kind": "text",
     "x": 319,
     "y": 223,
     "w": 165,
     "h": 25,
+    "kind": "text",
     "example": "02",
-    "max": 12
+    "fits": {
+     "chars_per_line": 18,
+     "lines": 1
+    },
+    "style": "Aleo bold 14pt"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 319,
     "y": 252,
     "w": 165,
     "h": 29,
+    "kind": "text",
     "example": "Step",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 10",
-    "kind": "text",
     "x": 319,
     "y": 286,
     "w": 165,
     "h": 26,
+    "kind": "text",
     "example": "Short detail",
-    "max": 19
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 496,
     "y": 287,
     "w": 47,
     "h": 13,
+    "kind": "picture",
     "alt": "connector"
    },
    {
+    "name": "Shape 11",
+    "x": 540,
+    "y": 200,
+    "w": 200,
+    "h": 187,
+    "kind": "shape"
+   },
+   {
     "name": "Text 12",
-    "kind": "text",
     "x": 560,
     "y": 223,
     "w": 165,
     "h": 25,
+    "kind": "text",
     "example": "03",
-    "max": 12
+    "fits": {
+     "chars_per_line": 18,
+     "lines": 1
+    },
+    "style": "Aleo bold 14pt"
    },
    {
     "name": "Text 13",
-    "kind": "text",
     "x": 560,
     "y": 252,
     "w": 165,
     "h": 29,
+    "kind": "text",
     "example": "Step",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 14",
-    "kind": "text",
     "x": 560,
     "y": 286,
     "w": 165,
     "h": 26,
+    "kind": "text",
     "example": "Short detail",
-    "max": 19
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 737,
     "y": 287,
     "w": 47,
     "h": 13,
+    "kind": "picture",
     "alt": "connector"
    },
    {
+    "name": "Shape 15",
+    "x": 781,
+    "y": 200,
+    "w": 200,
+    "h": 187,
+    "kind": "shape"
+   },
+   {
     "name": "Text 16",
-    "kind": "text",
     "x": 801,
     "y": 223,
     "w": 165,
     "h": 25,
+    "kind": "text",
     "example": "04",
-    "max": 12
+    "fits": {
+     "chars_per_line": 18,
+     "lines": 1
+    },
+    "style": "Aleo bold 14pt"
    },
    {
     "name": "Text 17",
-    "kind": "text",
     "x": 801,
     "y": 252,
     "w": 165,
     "h": 29,
+    "kind": "text",
     "example": "Step",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 18",
-    "kind": "text",
     "x": 801,
     "y": 286,
     "w": 165,
     "h": 26,
+    "kind": "text",
     "example": "Short detail",
-    "max": 19
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 979,
     "y": 287,
     "w": 47,
     "h": 13,
+    "kind": "picture",
     "alt": "connector"
    },
    {
+    "name": "Shape 19",
+    "x": 1023,
+    "y": 200,
+    "w": 200,
+    "h": 187,
+    "kind": "shape"
+   },
+   {
     "name": "Text 20",
-    "kind": "text",
     "x": 1043,
     "y": 223,
     "w": 165,
     "h": 25,
+    "kind": "text",
     "example": "05",
-    "max": 12
+    "fits": {
+     "chars_per_line": 18,
+     "lines": 1
+    },
+    "style": "Aleo bold 14pt"
    },
    {
     "name": "Text 21",
-    "kind": "text",
     "x": 1043,
     "y": 252,
     "w": 165,
     "h": 29,
+    "kind": "text",
     "example": "Step",
-    "max": 12
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 18pt"
    },
    {
     "name": "Text 22",
-    "kind": "text",
     "x": 1043,
     "y": 286,
     "w": 165,
     "h": 26,
+    "kind": "text",
     "example": "Short detail",
-    "max": 19
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat regular 13pt"
+   },
+   {
+    "name": "Shape 23",
+    "x": 57,
+    "y": 433,
+    "w": 1165,
+    "h": 133,
+    "kind": "shape"
+   },
+   {
+    "name": "Shape 24",
+    "x": 91,
+    "y": 463,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 4",
-    "kind": "picture",
     "x": 109,
     "y": 481,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Lightbulb"
    },
    {
     "name": "Text 25",
-    "kind": "text",
     "x": 192,
     "y": 469,
     "w": 730,
     "h": 35,
+    "kind": "text",
     "example": "Build your own diagram",
-    "max": 31
+    "fits": {
+     "chars_per_line": 58,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    },
    {
     "name": "Text 26",
-    "kind": "text",
     "x": 192,
     "y": 506,
     "w": 851,
     "h": 28,
+    "kind": "text",
     "example": "Type over the steps above. Need another box? Click one, copy it and paste it.",
-    "max": 100
+    "fits": {
+     "chars_per_line": 91,
+     "lines": 1
+    },
+    "style": "Montserrat regular 14pt"
    }
   ]
  },
@@ -4343,13 +6151,17 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": -5,
     "y": 333,
     "w": 1291,
     "h": 35,
+    "kind": "text",
     "example": "Blank slide: add anything you need",
-    "max": 46
+    "fits": {
+     "chars_per_line": 103,
+     "lines": 1
+    },
+    "style": "Aleo bold 20pt"
    }
   ]
  },
@@ -4361,128 +6173,188 @@
   "parts": [
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 57,
     "y": 35,
     "w": 652,
     "h": 23,
+    "kind": "text",
     "example": "CONTACT US",
-    "max": 16
+    "fits": {
+     "chars_per_line": 52,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 57,
     "y": 65,
     "w": 652,
     "h": 52,
+    "kind": "text",
     "example": "We’re here to help",
-    "max": 26
+    "fits": {
+     "chars_per_line": 33,
+     "lines": 1
+    },
+    "style": "Aleo bold 32pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 57,
     "y": 167,
     "w": 652,
     "h": 62,
+    "kind": "text",
     "example": "Questions about this presentation or anything Hiller? Reach out anytime.",
-    "max": 94
+    "fits": {
+     "chars_per_line": 61,
+     "lines": 2
+    },
+    "style": "Montserrat regular 16pt"
+   },
+   {
+    "name": "Shape 4",
+    "x": 57,
+    "y": 267,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 76,
     "y": 285,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Chat"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 152,
     "y": 279,
     "w": 151,
     "h": 22,
+    "kind": "text",
     "example": "CALL",
-    "max": 12
+    "fits": {
+     "chars_per_line": 13,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 6",
-    "kind": "text",
     "x": 152,
     "y": 301,
     "w": 175,
     "h": 31,
+    "kind": "text",
     "example": "615.292.6110",
-    "max": 19
+    "fits": {
+     "chars_per_line": 13,
+     "lines": 1
+    },
+    "style": "Montserrat bold 18pt"
+   },
+   {
+    "name": "Shape 7",
+    "x": 57,
+    "y": 380,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 76,
     "y": 399,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "Globe"
    },
    {
     "name": "Text 8",
-    "kind": "text",
     "x": 152,
     "y": 392,
     "w": 215,
     "h": 22,
+    "kind": "text",
     "example": "VISIT",
-    "max": 12
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 9",
-    "kind": "text",
     "x": 152,
     "y": 414,
     "w": 250,
     "h": 31,
+    "kind": "text",
     "example": "HappyHiller.com",
-    "max": 22
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 18pt"
+   },
+   {
+    "name": "Shape 10",
+    "x": 57,
+    "y": 493,
+    "w": 75,
+    "h": 75,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 76,
     "y": 512,
     "w": 37,
     "h": 37,
+    "kind": "picture",
     "alt": "PaperPlane"
    },
    {
     "name": "Text 11",
-    "kind": "text",
     "x": 152,
     "y": 505,
     "w": 370,
     "h": 22,
+    "kind": "text",
     "example": "EMAIL",
-    "max": 12
+    "fits": {
+     "chars_per_line": 33,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    },
    {
     "name": "Text 12",
-    "kind": "text",
     "x": 152,
     "y": 527,
     "w": 432,
     "h": 31,
+    "kind": "text",
     "example": "marketing@happyhiller.com",
-    "max": 35
+    "fits": {
+     "chars_per_line": 34,
+     "lines": 1
+    },
+    "style": "Montserrat bold 18pt"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 763,
     "y": 53,
     "w": 459,
     "h": 585,
+    "kind": "picture",
     "alt": "Technician waving from a service van"
    }
   ]
@@ -4491,64 +6363,85 @@
   "key": "closing",
   "template_slide": 46,
   "name": "Closing",
-  "tip": "Swap the headshot for the presenter: right-click the photo > Change Picture.",
+  "tip": "The headshot is a real Hiller leader. Swap in the presenter's own photo, or delete the headshot, its ring and move the name and contact lines left (see `move`).",
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Two Hiller technicians beside a service van"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 72,
     "y": 210,
     "w": 544,
     "h": 101,
+    "kind": "text",
     "example": "Thank you",
-    "max": 15
+    "fits": {
+     "chars_per_line": 14,
+     "lines": 1
+    },
+    "style": "Aleo bold 64pt"
+   },
+   {
+    "name": "Shape 1",
+    "x": 72,
+    "y": 449,
+    "w": 117,
+    "h": 117,
+    "kind": "shape"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 76,
     "y": 453,
     "w": 109,
     "h": 109,
+    "kind": "picture",
     "alt": "Jimmy Hiller headshot"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 213,
     "y": 447,
     "w": 268,
     "h": 40,
+    "kind": "text",
     "example": "Presenter name",
-    "max": 21
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Montserrat bold 20pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 213,
     "y": 484,
     "w": 230,
     "h": 87,
+    "kind": "text",
     "example": [
      "Title",
      "Email address",
      "Phone number"
     ],
-    "max": 20,
-    "lines": 3,
+    "fits": {
+     "chars_per_line": 23,
+     "lines": 3
+    },
+    "style": "Montserrat regular 15pt",
     "list": true,
-    "follow": 1,
+    "follow_style": 1,
     "styles": [
-     "Title"
+     [
+      "Title"
+     ]
     ]
    }
   ]
@@ -4561,52 +6454,68 @@
   "parts": [
    {
     "name": "Image 0",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 451,
+    "kind": "picture",
     "alt": "Technician talking with a homeowner"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 424,
     "w": 187,
     "h": 54,
+    "kind": "text",
     "example": "SECTION 02",
-    "max": 16
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 2
+    },
+    "style": "Montserrat bold 13pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 504,
     "w": 781,
     "h": 79,
+    "kind": "text",
     "example": "Section title",
-    "max": 20
+    "fits": {
+     "chars_per_line": 25,
+     "lines": 1
+    },
+    "style": "Aleo bold 50pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 74,
     "y": 603,
     "w": 781,
     "h": 35,
+    "kind": "text",
     "example": "One line about this section",
-    "max": 37
+    "fits": {
+     "chars_per_line": 58,
+     "lines": 1
+    },
+    "style": "Montserrat regular 20pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 814,
     "y": 441,
     "w": 396,
     "h": 233,
+    "kind": "text",
     "example": "02",
-    "max": 12
+    "fits": {
+     "chars_per_line": 4,
+     "lines": 1
+    },
+    "style": "Aleo bold 150pt"
    }
   ]
  },
@@ -4617,70 +6526,94 @@
   "tip": "Three photos and a navy background.",
   "parts": [
    {
+    "name": "Shape 1",
+    "x": 609,
+    "y": 72,
+    "w": 144,
+    "h": 144,
+    "kind": "shape"
+   },
+   {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 192,
     "w": 553,
     "h": 25,
+    "kind": "text",
     "example": "DEPARTMENT",
-    "max": 16
+    "fits": {
+     "chars_per_line": 40,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 72,
     "y": 230,
     "w": 595,
     "h": 79,
+    "kind": "text",
     "example": "Presentation title",
-    "max": 26
+    "fits": {
+     "chars_per_line": 19,
+     "lines": 1
+    },
+    "style": "Aleo bold 50pt"
    },
    {
     "name": "Text 4",
-    "kind": "text",
     "x": 72,
     "y": 495,
     "w": 524,
     "h": 35,
+    "kind": "text",
     "example": "Subtitle or one-line summary",
-    "max": 39
+    "fits": {
+     "chars_per_line": 39,
+     "lines": 1
+    },
+    "style": "Montserrat regular 20pt"
    },
    {
     "name": "Text 5",
-    "kind": "text",
     "x": 72,
     "y": 609,
     "w": 524,
     "h": 25,
+    "kind": "text",
     "example": "Presenter · Date",
-    "max": 24
+    "fits": {
+     "chars_per_line": 53,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Image 1",
-    "kind": "picture",
     "x": 667,
     "y": 120,
     "w": 297,
     "h": 533,
+    "kind": "picture",
     "alt": "Hiller technician at work"
    },
    {
     "name": "Image 2",
-    "kind": "picture",
     "x": 989,
     "y": 43,
     "w": 235,
     "h": 293,
+    "kind": "picture",
     "alt": "Hiller technician at work"
    },
    {
     "name": "Image 3",
-    "kind": "picture",
     "x": 989,
     "y": 360,
     "w": 235,
     "h": 317,
+    "kind": "picture",
     "alt": "Hiller technician at work"
    }
   ]
@@ -4688,240 +6621,304 @@
  {
   "key": "cover-two-techs",
   "template_slide": 50,
-  "name": "Alternate cover: two technicians at the van.",
+  "name": "Alternate cover: two technicians at the van",
   "tip": "",
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Hiller technician on the job"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 135,
     "y": 205,
     "w": 455,
     "h": 24,
+    "kind": "text",
     "example": "DEPARTMENT",
-    "max": 16
+    "fits": {
+     "chars_per_line": 32,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 258,
     "w": 544,
     "h": 137,
+    "kind": "text",
     "example": [
      "Presentation ",
      "Title"
     ],
-    "max": 27
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 2
+    },
+    "style": "Aleo regular 56pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 495,
     "w": 524,
     "h": 38,
+    "kind": "text",
     "example": "Subtitle or one-line summary",
-    "max": 39
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 22pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 72,
     "y": 629,
     "w": 524,
     "h": 22,
+    "kind": "text",
     "example": "Presenter · Date",
-    "max": 24
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    }
   ]
  },
  {
   "key": "cover-tablet",
   "template_slide": 51,
-  "name": "Alternate cover: technician with a tablet and homeowner.",
+  "name": "Alternate cover: technician with a tablet and homeowner",
   "tip": "",
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Hiller technician on the job"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 135,
     "y": 205,
     "w": 455,
     "h": 24,
+    "kind": "text",
     "example": "DEPARTMENT",
-    "max": 16
+    "fits": {
+     "chars_per_line": 32,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 258,
     "w": 544,
     "h": 137,
+    "kind": "text",
     "example": [
      "Presentation ",
      "Title"
     ],
-    "max": 27
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 2
+    },
+    "style": "Aleo regular 56pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 495,
     "w": 524,
     "h": 38,
+    "kind": "text",
     "example": "Subtitle or one-line summary",
-    "max": 39
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 22pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 72,
     "y": 629,
     "w": 524,
     "h": 22,
+    "kind": "text",
     "example": "Presenter · Date",
-    "max": 24
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    }
   ]
  },
  {
   "key": "cover-van",
   "template_slide": 52,
-  "name": "Alternate cover: technician at the van.",
+  "name": "Alternate cover: technician at the van",
   "tip": "",
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Hiller technician on the job"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 135,
     "y": 205,
     "w": 455,
     "h": 24,
+    "kind": "text",
     "example": "DEPARTMENT",
-    "max": 16
+    "fits": {
+     "chars_per_line": 32,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 258,
     "w": 544,
     "h": 137,
+    "kind": "text",
     "example": [
      "Presentation ",
      "Title"
     ],
-    "max": 27
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 2
+    },
+    "style": "Aleo regular 56pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 495,
     "w": 524,
     "h": 38,
+    "kind": "text",
     "example": "Subtitle or one-line summary",
-    "max": 39
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 22pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 72,
     "y": 629,
     "w": 524,
     "h": 22,
+    "kind": "text",
     "example": "Presenter · Date",
-    "max": 24
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    }
   ]
  },
  {
   "key": "cover-building",
   "template_slide": 53,
-  "name": "Alternate cover: Hiller van outside a building.",
+  "name": "Alternate cover: Hiller van outside a building",
   "tip": "",
   "parts": [
    {
     "name": "Photo",
-    "kind": "picture",
     "x": 0,
     "y": 0,
     "w": 1280,
     "h": 720,
+    "kind": "picture",
     "alt": "Hiller technician on the job"
    },
    {
     "name": "Text 0",
-    "kind": "text",
     "x": 135,
     "y": 205,
     "w": 455,
     "h": 24,
+    "kind": "text",
     "example": "DEPARTMENT",
-    "max": 16
+    "fits": {
+     "chars_per_line": 32,
+     "lines": 1
+    },
+    "style": "Montserrat bold 14pt"
    },
    {
     "name": "Text 1",
-    "kind": "text",
     "x": 72,
     "y": 258,
     "w": 544,
     "h": 137,
+    "kind": "text",
     "example": [
      "Presentation ",
      "Title"
     ],
-    "max": 27
+    "fits": {
+     "chars_per_line": 16,
+     "lines": 2
+    },
+    "style": "Aleo regular 56pt"
    },
    {
     "name": "Text 2",
-    "kind": "text",
     "x": 72,
     "y": 495,
     "w": 524,
     "h": 38,
+    "kind": "text",
     "example": "Subtitle or one-line summary",
-    "max": 39
+    "fits": {
+     "chars_per_line": 36,
+     "lines": 1
+    },
+    "style": "Montserrat regular 22pt"
    },
    {
     "name": "Text 3",
-    "kind": "text",
     "x": 72,
     "y": 629,
     "w": 524,
     "h": 22,
+    "kind": "text",
     "example": "Presenter · Date",
-    "max": 24
+    "fits": {
+     "chars_per_line": 62,
+     "lines": 1
+    },
+    "style": "Montserrat bold 12pt"
    }
   ]
  }

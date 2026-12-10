@@ -23,6 +23,7 @@ Set this up once and Claude will build on-brand Hiller materials for you every t
 | `assets/logos/` | Hiller logos: full color and white, with and without the tagline |
 | `assets/icons/` | Trade icons: plumbing, heating, cooling, electrical |
 | `assets/art/` | Cover, section-break and closing overlays for slides |
+| `assets/fonts/` | Aleo and Montserrat (free, SIL Open Font License) for measuring and previewing decks |
 | `photos/` | Approved Hiller photos, listed in `photos/photos.json` |
 | `template/` | The Hiller PowerPoint Template 2027 and its slide list (`slides.json`) |
 | `scripts/` | `build_deck.py` builds a deck from the template's slides; `make_catalog.py` refreshes the slide catalog after the template changes |
