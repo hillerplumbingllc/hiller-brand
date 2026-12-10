@@ -341,6 +341,21 @@
    "description": "Close shot over a technician's shoulder showing the Hiller Certified Safe patch while he tests a furnace with a meter"
   },
   {
+   "file": "technicians/dsc_4472.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "heating",
+    "cooling",
+    "hvac",
+    "portrait",
+    "happy"
+   ],
+   "description": "Smiling technician portrait in front of an indoor air handler in a louvered closet, equipment on the right"
+  },
+  {
    "file": "technicians/dsc_4507.jpg",
    "width": 1602,
    "height": 2400,
@@ -352,6 +367,19 @@
     "rooftop"
    ],
    "description": "Technician in gloves using a drill on a rooftop AC unit, tool bag beside him"
+  },
+  {
+   "file": "technicians/dsc_4516.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac",
+    "rooftop"
+   ],
+   "description": "Close shot of a technician in gloves working on AC condenser wiring on a rooftop"
   },
   {
    "file": "technicians/dsc_4517.jpg",
@@ -366,6 +394,19 @@
    "description": "Technician in gloves working on AC unit wiring on a rooftop, trees behind"
   },
   {
+   "file": "technicians/dsc_4540.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "cooling",
+    "hvac",
+    "rooftop"
+   ],
+   "description": "Technician in gloves testing wiring with a meter beside an open rooftop AC condenser"
+  },
+  {
    "file": "technicians/dsc_4605.jpg",
    "width": 2400,
    "height": 1602,
@@ -378,6 +419,47 @@
     "filter"
    ],
    "description": "Technician in gloves checking a dirty air filter in an indoor air handler closet"
+  },
+  {
+   "file": "technicians/dsc_4646.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "customer",
+    "kitchen",
+    "shoe covers"
+   ],
+   "description": "Technician in shoe covers explaining a kitchen sink repair to a homeowner beside an open cabinet"
+  },
+  {
+   "file": "technicians/dsc_4651.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "customer",
+    "kitchen",
+    "happy"
+   ],
+   "description": "Smiling technician and homeowner posing together in a bright kitchen beside an island sink"
+  },
+  {
+   "file": "technicians/dsc_4677.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "plumbing",
+    "customer",
+    "kitchen"
+   ],
+   "description": "Smiling technician showing a homeowner the plumbing under a kitchen island sink, both crouched"
   },
   {
    "file": "technicians/dsc_4711.jpg",
@@ -403,6 +485,19 @@
     "panel"
    ],
    "description": "Technician checking breakers in an open electrical panel on a bright white wall"
+  },
+  {
+   "file": "technicians/dsc_4753.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "panel",
+    "happy"
+   ],
+   "description": "Smiling technician tightening a breaker panel cover that carries a Hiller 24/7 emergency service sticker"
   },
   {
    "file": "technicians/dsc_4755.jpg",
@@ -471,6 +566,19 @@
    "description": "Close view of a technician in gloves testing an electric water heater element with a meter"
   },
   {
+   "file": "technicians/dsc_4961.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "basement",
+    "pipes"
+   ],
+   "description": "Technician in gloves using a red pipe wrench on PVC drain pipes against a blue basement wall"
+  },
+  {
    "file": "technicians/dsc_4966.jpg",
    "width": 2400,
    "height": 1602,
@@ -494,6 +602,58 @@
     "drain camera"
    ],
    "description": "Technician running a drain camera line in a basement, monitor on the floor"
+  },
+  {
+   "file": "technicians/dsc_5011.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "plumbing",
+    "drain camera",
+    "basement"
+   ],
+   "description": "Technician feeding a sewer camera into a cleanout with the camera monitor glowing on the floor"
+  },
+  {
+   "file": "technicians/dsc_5024.jpg",
+   "width": 1602,
+   "height": 2400,
+   "shape": "tall",
+   "subject": "center",
+   "tags": [
+    "electrical",
+    "security camera",
+    "outdoor"
+   ],
+   "description": "Technician on a step ladder mounting an outdoor security camera under a wooden pergola"
+  },
+  {
+   "file": "technicians/dsc_5050.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "right",
+   "tags": [
+    "electrical",
+    "security camera",
+    "outdoor"
+   ],
+   "description": "Technician adjusting an outdoor security camera under a pergola, framed by leaves in the foreground"
+  },
+  {
+   "file": "technicians/dsc_5077.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "thermostat",
+    "heating",
+    "cooling"
+   ],
+   "description": "Technician in blue gloves installing a thermostat base in a hallway, kitchen visible behind"
   },
   {
    "file": "technicians/dsc_5080.jpg",
@@ -522,6 +682,33 @@
     "open space"
    ],
    "description": "Technician in gloves adjusting a wall thermostat in a hallway, wide open wall on the right for text"
+  },
+  {
+   "file": "technicians/dsc_5125.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "heating",
+    "cooling",
+    "filter",
+    "shoe covers"
+   ],
+   "description": "Technician in shoe covers kneeling on a smiley mat to inspect a return air filter with a flashlight, open wall on the right"
+  },
+  {
+   "file": "technicians/dsc_5196.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "customer",
+    "tablet",
+    "happy"
+   ],
+   "description": "Technician reviewing a tablet with a smiling couple in a teal kitchen beside a bookcase"
   },
   {
    "file": "technicians/dsc_5201.jpg",
@@ -560,6 +747,18 @@
     "generator"
    ],
    "description": "Technician opening a Kohler generator beside meters on a brick wall"
+  },
+  {
+   "file": "technicians/dsc_5267.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "left",
+   "tags": [
+    "electrical",
+    "generator"
+   ],
+   "description": "Technician lifting the lid of a Kohler standby generator beside a brick home, tool bag at his feet"
   },
   {
    "file": "technicians/dsc_5276.jpg",
@@ -995,6 +1194,18 @@
    "description": "Young technician with tool bag standing beside a Hiller van under a blue sky"
   },
   {
+   "file": "trucks/dsc_4365.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "street"
+   ],
+   "description": "Front three-quarter view of a Hiller van with ladder rack parked by brick townhomes"
+  },
+  {
    "file": "trucks/dsc_4366.jpg",
    "width": 2400,
    "height": 1602,
@@ -1045,6 +1256,31 @@
    "description": "Hiller van parked in front of brick townhomes, wide empty brick street below for text"
   },
   {
+   "file": "trucks/dsc_4373.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "street"
+   ],
+   "description": "Clean side view of a Hiller van with ladder rack on a brick street, full wrap readable"
+  },
+  {
+   "file": "trucks/dsc_4374.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "street",
+    "open space"
+   ],
+   "description": "Wide street view of a Hiller van parked by modern brick townhomes, lots of open pavement"
+  },
+  {
    "file": "trucks/dsc_4375.jpg",
    "width": 2400,
    "height": 1602,
@@ -1055,6 +1291,18 @@
     "street"
    ],
    "description": "Hiller van parked on a brick street by modern townhomes, rear and side logos visible"
+  },
+  {
+   "file": "trucks/dsc_4377.jpg",
+   "width": 2400,
+   "height": 1602,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "street"
+   ],
+   "description": "Rear three-quarter view of a Hiller van with ladder rack parked on a brick street, both side and rear branding visible"
   },
   {
    "file": "trucks/hiller-2023-496.jpg",
@@ -1148,6 +1396,19 @@
   },
   {
    "file": "trucks/septic-truck-render.jpg",
+   "width": 2400,
+   "height": 1500,
+   "shape": "wide",
+   "subject": "center",
+   "tags": [
+    "truck",
+    "septic",
+    "render"
+   ],
+   "description": "3D render of the Hiller septic service truck, side view, transparent background (a render, not a photo)"
+  },
+  {
+   "file": "trucks/septic-truck-render.png",
    "width": 2400,
    "height": 1500,
    "shape": "wide",

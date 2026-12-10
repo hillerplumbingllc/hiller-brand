@@ -20,7 +20,7 @@ Set this up once and Claude will build on-brand Hiller materials for you every t
 | `photos/` | Approved Hiller photos, listed in `photos/photos.json` |
 | `template/` | The Hiller PowerPoint template (.potx) |
 | `scripts/` | Helper to start a PowerPoint deck from the template |
-| `skill/` | Optional Claude skill version of this kit |
+| `skill/` | Optional Claude skill (`hiller-brand.skill`) that points Claude here; an alternative to the one-line preference |
 
 ## Usage
 

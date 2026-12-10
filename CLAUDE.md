@@ -22,7 +22,7 @@ Base URL for every file in this repository:
 | Anything | `guide/brand.md` (colors, type, logo, voice, photo rules) |
 | A deck in Claude Slides, a Claude Design page, or HTML | `guide/presentations.md` (slide patterns with exact sizes) |
 | A PowerPoint (.pptx) file | `guide/powerpoint.md` (the template, its layouts, and code) |
-| Choosing photos | `photos/photos.json` (every approved photo: what it shows, its shape, where the subject sits) |
+| Choosing photos | `photos/photos.json` (every approved photo: what it shows, its shape, where the subject sits). Read the descriptions and pick the photo that fits the slide's message; download only the ones you use. |
 
 ## Getting the files
 
@@ -36,7 +36,7 @@ mkdir -p hiller && cd hiller
 curl -fsSL -O "$BASE/guide/brand.md"
 curl -fsSL -O "$BASE/photos/photos.json"
 curl -fsSL -O "$BASE/assets/logos/hiller-logo-color-no-tagline.png"
-curl -fsSL -o cover.jpg "$BASE/photos/technicians/<file name from photos.json>"
+curl -fsSL -o cover.jpg "$BASE/photos/<file from photos.json, e.g. technicians/dsc_4677.jpg>"
 ```
 
 For a PowerPoint, also get `template/hiller-template.potx` and `scripts/new_deck_from_template.py` (save the script next to a `template/` folder holding the .potx, or pass `--template`).
