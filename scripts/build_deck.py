@@ -16,7 +16,7 @@ Run it from the root of the hiller-brand folder. spec.json looks like this
   {"use": "chart-bar-takeaways",
    "charts": {"Column chart": {"categories": ["Before", "After"], "series": {"Average ticket": [400, 500]},
                                "number_format": "$#,##0"}},
-   "delete": ["Text 9"]}
+   "delete": ["Text 24", "Text 25"]}
 ]}
 
 A text value is a string (one paragraph), or a list (one paragraph per item). A paragraph whose
@@ -405,7 +405,7 @@ def main(spec_path, out_path):
         for sh in slide.shapes:
             if sh.has_text_frame and sh.name in s.get("text", {}):
                 need, have, _ = box_fit(sh)
-                if need > have * 1.04 + 2:
+                if need > have + 1.5:
                     fit.append("slide %d %s: needs about %d px of height, the box has %d. Shorten it." % (i, sh.name, need, have))
     prs.save(out_path)
     # report anything still showing template example text

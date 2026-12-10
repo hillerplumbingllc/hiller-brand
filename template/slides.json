@@ -591,12 +591,12 @@
     "x": 84,
     "y": 392,
     "w": 220,
-    "h": 89,
+    "h": 162,
     "kind": "text",
     "example": "Drains, leaks, water heaters and repiping",
     "fits": {
      "chars_per_line": 20,
-     "lines": 3
+     "lines": 5
     },
     "style": "Montserrat regular 16pt"
    },
@@ -636,12 +636,12 @@
     "x": 384,
     "y": 392,
     "w": 220,
-    "h": 89,
+    "h": 162,
     "kind": "text",
     "example": "Furnaces, heat pumps and seasonal tune-ups",
     "fits": {
      "chars_per_line": 20,
-     "lines": 3
+     "lines": 5
     },
     "style": "Montserrat regular 16pt"
    },
@@ -681,12 +681,12 @@
     "x": 683,
     "y": 392,
     "w": 220,
-    "h": 89,
+    "h": 162,
     "kind": "text",
     "example": "AC repair, replacement and maintenance",
     "fits": {
      "chars_per_line": 20,
-     "lines": 3
+     "lines": 5
     },
     "style": "Montserrat regular 16pt"
    },
@@ -726,12 +726,12 @@
     "x": 983,
     "y": 392,
     "w": 220,
-    "h": 89,
+    "h": 162,
     "kind": "text",
     "example": "Panels, wiring, lighting and generators",
     "fits": {
      "chars_per_line": 20,
-     "lines": 3
+     "lines": 5
     },
     "style": "Montserrat regular 16pt"
    }
@@ -1081,7 +1081,7 @@
     "x": 65,
     "y": 279,
     "w": 567,
-    "h": 124,
+    "h": 321,
     "kind": "text",
     "example": [
      "First point",
@@ -1090,7 +1090,7 @@
     ],
     "fits": {
      "chars_per_line": 47,
-     "lines": 4
+     "lines": 10
     },
     "style": "Montserrat regular 18pt",
     "list": true,
@@ -1123,7 +1123,7 @@
     "x": 672,
     "y": 279,
     "w": 567,
-    "h": 124,
+    "h": 321,
     "kind": "text",
     "example": [
      "First point",
@@ -1132,7 +1132,7 @@
     ],
     "fits": {
      "chars_per_line": 47,
-     "lines": 4
+     "lines": 10
     },
     "style": "Montserrat regular 18pt",
     "list": true,
@@ -1209,12 +1209,12 @@
     "x": 88,
     "y": 264,
     "w": 314,
-    "h": 60,
+    "h": 324,
     "kind": "text",
     "example": "One or two sentences that explain the first idea.",
     "fits": {
      "chars_per_line": 29,
-     "lines": 2
+     "lines": 11
     },
     "style": "Montserrat regular 16pt"
    },
@@ -1245,12 +1245,12 @@
     "x": 487,
     "y": 264,
     "w": 314,
-    "h": 60,
+    "h": 324,
     "kind": "text",
     "example": "One or two sentences that explain the second idea.",
     "fits": {
      "chars_per_line": 29,
-     "lines": 2
+     "lines": 11
     },
     "style": "Montserrat regular 16pt"
    },
@@ -1281,12 +1281,12 @@
     "x": 887,
     "y": 264,
     "w": 314,
-    "h": 60,
+    "h": 324,
     "kind": "text",
     "example": "One or two sentences that explain the third idea.",
     "fits": {
      "chars_per_line": 29,
-     "lines": 2
+     "lines": 11
     },
     "style": "Montserrat regular 16pt"
    }
@@ -2066,7 +2066,7 @@
     "x": 885,
     "y": 263,
     "w": 315,
-    "h": 126,
+    "h": 343,
     "kind": "text",
     "example": [
      "First takeaway from the chart",
@@ -2075,7 +2075,7 @@
     ],
     "fits": {
      "chars_per_line": 31,
-     "lines": 5
+     "lines": 13
     },
     "style": "Montserrat regular 15pt",
     "list": true,
@@ -2818,12 +2818,12 @@
     "x": 91,
     "y": 428,
     "w": 308,
-    "h": 60,
+    "h": 96,
     "kind": "text",
     "example": "What this number means, in one line",
     "fits": {
      "chars_per_line": 29,
-     "lines": 2
+     "lines": 3
     },
     "style": "Montserrat regular 16pt"
    },
@@ -2871,12 +2871,12 @@
     "x": 490,
     "y": 428,
     "w": 308,
-    "h": 60,
+    "h": 96,
     "kind": "text",
     "example": "What this number means, in one line",
     "fits": {
      "chars_per_line": 29,
-     "lines": 2
+     "lines": 3
     },
     "style": "Montserrat regular 16pt"
    },
@@ -2924,12 +2924,12 @@
     "x": 889,
     "y": 428,
     "w": 308,
-    "h": 60,
+    "h": 96,
     "kind": "text",
     "example": "What this number means, in one line",
     "fits": {
      "chars_per_line": 29,
-     "lines": 2
+     "lines": 3
     },
     "style": "Montserrat regular 16pt"
    },
@@ -5853,13 +5853,12 @@
     "style": "Montserrat regular 13pt"
    },
    {
-    "name": "Image 0",
+    "name": "Connector 0",
     "x": 255,
-    "y": 287,
+    "y": 292,
     "w": 47,
-    "h": 13,
-    "kind": "picture",
-    "alt": "connector"
+    "h": 3,
+    "kind": "shape"
    },
    {
     "name": "Shape 7",
@@ -5912,13 +5911,12 @@
     "style": "Montserrat regular 13pt"
    },
    {
-    "name": "Image 1",
+    "name": "Connector 1",
     "x": 496,
-    "y": 287,
+    "y": 292,
     "w": 47,
-    "h": 13,
-    "kind": "picture",
-    "alt": "connector"
+    "h": 3,
+    "kind": "shape"
    },
    {
     "name": "Shape 11",
@@ -5971,13 +5969,12 @@
     "style": "Montserrat regular 13pt"
    },
    {
-    "name": "Image 2",
+    "name": "Connector 2",
     "x": 737,
-    "y": 287,
+    "y": 292,
     "w": 47,
-    "h": 13,
-    "kind": "picture",
-    "alt": "connector"
+    "h": 3,
+    "kind": "shape"
    },
    {
     "name": "Shape 15",
@@ -6030,13 +6027,12 @@
     "style": "Montserrat regular 13pt"
    },
    {
-    "name": "Image 3",
+    "name": "Connector 3",
     "x": 979,
-    "y": 287,
+    "y": 292,
     "w": 47,
-    "h": 13,
-    "kind": "picture",
-    "alt": "connector"
+    "h": 3,
+    "kind": "shape"
    },
    {
     "name": "Shape 19",

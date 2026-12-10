@@ -84,10 +84,10 @@ Install the brand fonts first, so the preview uses Aleo and Montserrat and not s
 
 ```bash
 mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
-soffice --headless --convert-to pdf "Deck Name.pptx" && pdftoppm -png -r 50 "Deck Name.pdf" slide
+timeout 180 soffice --headless --convert-to pdf "Deck Name.pptx" && pdftoppm -png -r 50 "Deck Name.pdf" slide
 ```
 
-(If a pptx skill is available, use its render step instead, after installing the fonts.) A box whose text is too long shows up shrunk to tiny type or spilling into the next part: shorten it and rebuild. If you cannot render, make sure the build printed no fit warnings.
+(If a pptx skill is available, use its render step instead, after installing the fonts: plain `soffice` can hang in some workspaces, and the skill wraps it.) A box whose text is too long shows up shrunk to tiny type or spilling into the next part: shorten it and rebuild. If you cannot render, make sure the build printed no fit warnings.
 
 ## 5. Hand it over
 

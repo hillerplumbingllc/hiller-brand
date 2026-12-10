@@ -68,19 +68,19 @@ Remove a card if a presentation covers fewer trades.
 - `Shape 3` shape, at 57,183 size 267x400
 - `Image 0` picture, at 84,220 size 100x100: Plumbing icon
 - `Text 4` text (Aleo bold 22pt), fits ~16 chars x 1 line, at 84,347 size 220x35: "Plumbing"
-- `Text 5` text (Montserrat regular 16pt), fits ~20 chars x 3 lines, at 84,392 size 220x89: "Drains, leaks, water heaters and repiping"
+- `Text 5` text (Montserrat regular 16pt), fits ~20 chars x 5 lines, at 84,392 size 220x162: "Drains, leaks, water heaters and repiping"
 - `Shape 6` shape, at 357,183 size 267x400
 - `Image 1` picture, at 384,220 size 100x100: Heating icon
 - `Text 7` text (Aleo bold 22pt), fits ~16 chars x 1 line, at 384,347 size 220x35: "Heating"
-- `Text 8` text (Montserrat regular 16pt), fits ~20 chars x 3 lines, at 384,392 size 220x89: "Furnaces, heat pumps and seasonal tune-ups"
+- `Text 8` text (Montserrat regular 16pt), fits ~20 chars x 5 lines, at 384,392 size 220x162: "Furnaces, heat pumps and seasonal tune-ups"
 - `Shape 9` shape, at 657,183 size 267x400
 - `Image 2` picture, at 683,220 size 100x100: Cooling icon
 - `Text 10` text (Aleo bold 22pt), fits ~16 chars x 1 line, at 683,347 size 220x35: "Cooling"
-- `Text 11` text (Montserrat regular 16pt), fits ~20 chars x 3 lines, at 683,392 size 220x89: "AC repair, replacement and maintenance"
+- `Text 11` text (Montserrat regular 16pt), fits ~20 chars x 5 lines, at 683,392 size 220x162: "AC repair, replacement and maintenance"
 - `Shape 12` shape, at 956,183 size 267x400
 - `Image 3` picture, at 983,220 size 100x100: Electrical icon
 - `Text 13` text (Aleo bold 22pt), fits ~16 chars x 1 line, at 983,347 size 220x35: "Electrical"
-- `Text 14` text (Montserrat regular 16pt), fits ~20 chars x 3 lines, at 983,392 size 220x89: "Panels, wiring, lighting and generators"
+- `Text 14` text (Montserrat regular 16pt), fits ~20 chars x 5 lines, at 983,392 size 220x162: "Panels, wiring, lighting and generators"
 
 ## `section`: Section Break (Full Photo)
 
@@ -118,9 +118,9 @@ Each column takes text, a table, a chart or a picture.
 - `Text 1` text (Montserrat bold 12pt), fits ~97 chars x 1 line, at 57,35 size 1200x23: "SHORT LABEL"
 - `Text 2` text (Aleo bold 32pt), fits ~62 chars x 1 line, at 57,65 size 1200x52: "Comparison headline goes here"
 - `Text 3` text (Montserrat bold 18pt), fits ~41 chars x 2 lines, at 57,183 size 559x59: "Option one"
-- `Text 4` list (Montserrat regular 18pt), fits ~47 chars x 4 lines, at 65,279 size 567x124. Example items: "First point" / "Second point" / "Third point". Item 1 takes style 1, later items style 2; pick another with {"style": n, "text": ...}: style 1 "First point"; style 2 "Second point"
+- `Text 4` list (Montserrat regular 18pt), fits ~47 chars x 10 lines, at 65,279 size 567x321. Example items: "First point" / "Second point" / "Third point". Item 1 takes style 1, later items style 2; pick another with {"style": n, "text": ...}: style 1 "First point"; style 2 "Second point"
 - `Text 5` text (Montserrat bold 18pt), fits ~41 chars x 2 lines, at 664,183 size 559x59: "Option two"
-- `Text 6` list (Montserrat regular 18pt), fits ~47 chars x 4 lines, at 672,279 size 567x124. Example items: "First point" / "Second point" / "Third point". Item 1 takes style 1, later items style 2; pick another with {"style": n, "text": ...}: style 1 "First point"; style 2 "Second point"
+- `Text 6` list (Montserrat regular 18pt), fits ~47 chars x 10 lines, at 672,279 size 567x321. Example items: "First point" / "Second point" / "Third point". Item 1 takes style 1, later items style 2; pick another with {"style": n, "text": ...}: style 1 "First point"; style 2 "Second point"
 
 ## `three-columns`: Three Columns
 
@@ -128,13 +128,13 @@ Each column takes text, a table, a chart or a picture.
 - `Text 2` text (Aleo bold 32pt), fits ~62 chars x 1 line, at 57,65 size 1200x52: "Slide headline goes here"
 - `Shape 3` shape, at 57,165 size 366x451
 - `Text 4` text (Aleo bold 22pt), fits ~22 chars x 1 line, at 88,213 size 314x35: "First idea"
-- `Text 5` text (Montserrat regular 16pt), fits ~29 chars x 2 lines, at 88,264 size 314x60: "One or two sentences that explain the first idea."
+- `Text 5` text (Montserrat regular 16pt), fits ~29 chars x 11 lines, at 88,264 size 314x324: "One or two sentences that explain the first idea."
 - `Shape 6` shape, at 457,165 size 366x451
 - `Text 7` text (Aleo bold 22pt), fits ~22 chars x 1 line, at 487,213 size 314x35: "Second idea"
-- `Text 8` text (Montserrat regular 16pt), fits ~29 chars x 2 lines, at 487,264 size 314x60: "One or two sentences that explain the second idea."
+- `Text 8` text (Montserrat regular 16pt), fits ~29 chars x 11 lines, at 487,264 size 314x324: "One or two sentences that explain the second idea."
 - `Shape 9` shape, at 856,165 size 366x451
 - `Text 10` text (Aleo bold 22pt), fits ~22 chars x 1 line, at 887,213 size 314x35: "Third idea"
-- `Text 11` text (Montserrat regular 16pt), fits ~29 chars x 2 lines, at 887,264 size 314x60: "One or two sentences that explain the third idea."
+- `Text 11` text (Montserrat regular 16pt), fits ~29 chars x 11 lines, at 887,264 size 314x324: "One or two sentences that explain the third idea."
 
 ## `text-photo`: Text and Photo
 
@@ -206,7 +206,7 @@ Insert a table and it picks up the Hiller style.
 - `Column chart` COLUMN_CLUSTERED chart, at 57,183 size 767x445: categories ['Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'], series {'Tune-up calls': [820.0, 910.0, 1040.0, 1310.0, 1180.0, 760.0]}
 - `Shape 23` shape, at 849,183 size 373x451
 - `Text 24` text (Aleo bold 20pt), fits ~25 chars x 1 line, at 880,220 size 321x32: "Key takeaways"
-- `Text 25` list (Montserrat regular 15pt), fits ~31 chars x 5 lines, at 885,263 size 315x126. Example items: "First takeaway from the chart" / "Second takeaway" / "Third takeaway". Item 1 takes style 1, later items style 2; pick another with {"style": n, "text": ...}: style 1 "First takeaway from the chart"; style 2 "Second takeaway"
+- `Text 25` list (Montserrat regular 15pt), fits ~31 chars x 13 lines, at 885,263 size 315x343. Example items: "First takeaway from the chart" / "Second takeaway" / "Third takeaway". Item 1 takes style 1, later items style 2; pick another with {"style": n, "text": ...}: style 1 "First takeaway from the chart"; style 2 "Second takeaway"
 
 ## `chart-donut`: Donut Chart
 
@@ -276,17 +276,17 @@ Three scorecards with progress to goal, plus a trend chart.
 - `Shape 4` shape, at 91,216 size 75x75
 - `Image 0` picture, at 109,235 size 37x37: Star
 - `Text 5` text (Aleo bold 66pt), fits ~7 chars x 1 line, at 91,315 size 308x104: "4.9"
-- `Text 6` text (Montserrat regular 16pt), fits ~29 chars x 2 lines, at 91,428 size 308x60: "What this number means, in one line"
+- `Text 6` text (Montserrat regular 16pt), fits ~29 chars x 3 lines, at 91,428 size 308x96: "What this number means, in one line"
 - `Shape 7` shape, at 457,183 size 366x369
 - `Shape 8` shape, at 490,216 size 75x75
 - `Image 1` picture, at 509,235 size 37x37: Clock
 - `Text 9` text (Aleo bold 66pt), fits ~7 chars x 1 line, at 490,315 size 308x104: "92%"
-- `Text 10` text (Montserrat regular 16pt), fits ~29 chars x 2 lines, at 490,428 size 308x60: "What this number means, in one line"
+- `Text 10` text (Montserrat regular 16pt), fits ~29 chars x 3 lines, at 490,428 size 308x96: "What this number means, in one line"
 - `Shape 11` shape, at 856,183 size 366x369
 - `Shape 12` shape, at 889,216 size 75x75
 - `Image 2` picture, at 908,235 size 37x37: Users
 - `Text 13` text (Aleo bold 66pt), fits ~7 chars x 1 line, at 889,315 size 308x104: "1,850"
-- `Text 14` text (Montserrat regular 16pt), fits ~29 chars x 2 lines, at 889,428 size 308x60: "What this number means, in one line"
+- `Text 14` text (Montserrat regular 16pt), fits ~29 chars x 3 lines, at 889,428 size 308x96: "What this number means, in one line"
 - `Text 15` text (Montserrat regular 14pt), fits ~129 chars x 1 line, at 57,576 size 1200x25: "Example data for layout purposes only."
 
 ## `stats-photo`: Stats with Photo
@@ -580,22 +580,22 @@ The title and logo are set; everything below is yours to build.
 - `Text 4` text (Aleo bold 14pt), fits ~18 chars x 1 line, at 77,223 size 165x25: "01"
 - `Text 5` text (Aleo bold 18pt), fits ~14 chars x 1 line, at 77,252 size 165x29: "Step"
 - `Text 6` text (Montserrat regular 13pt), fits ~19 chars x 1 line, at 77,286 size 165x26: "Short detail"
-- `Image 0` picture, at 255,287 size 47x13: connector
+- `Connector 0` shape, at 255,292 size 47x3
 - `Shape 7` shape, at 299,200 size 200x187
 - `Text 8` text (Aleo bold 14pt), fits ~18 chars x 1 line, at 319,223 size 165x25: "02"
 - `Text 9` text (Aleo bold 18pt), fits ~14 chars x 1 line, at 319,252 size 165x29: "Step"
 - `Text 10` text (Montserrat regular 13pt), fits ~19 chars x 1 line, at 319,286 size 165x26: "Short detail"
-- `Image 1` picture, at 496,287 size 47x13: connector
+- `Connector 1` shape, at 496,292 size 47x3
 - `Shape 11` shape, at 540,200 size 200x187
 - `Text 12` text (Aleo bold 14pt), fits ~18 chars x 1 line, at 560,223 size 165x25: "03"
 - `Text 13` text (Aleo bold 18pt), fits ~14 chars x 1 line, at 560,252 size 165x29: "Step"
 - `Text 14` text (Montserrat regular 13pt), fits ~19 chars x 1 line, at 560,286 size 165x26: "Short detail"
-- `Image 2` picture, at 737,287 size 47x13: connector
+- `Connector 2` shape, at 737,292 size 47x3
 - `Shape 15` shape, at 781,200 size 200x187
 - `Text 16` text (Aleo bold 14pt), fits ~18 chars x 1 line, at 801,223 size 165x25: "04"
 - `Text 17` text (Aleo bold 18pt), fits ~14 chars x 1 line, at 801,252 size 165x29: "Step"
 - `Text 18` text (Montserrat regular 13pt), fits ~19 chars x 1 line, at 801,286 size 165x26: "Short detail"
-- `Image 3` picture, at 979,287 size 47x13: connector
+- `Connector 3` shape, at 979,292 size 47x3
 - `Shape 19` shape, at 1023,200 size 200x187
 - `Text 20` text (Aleo bold 14pt), fits ~18 chars x 1 line, at 1043,223 size 165x25: "05"
 - `Text 21` text (Aleo bold 18pt), fits ~14 chars x 1 line, at 1043,252 size 165x29: "Step"
