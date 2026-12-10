@@ -28,7 +28,7 @@ Use `git clone` from `github.com`. Do not download single files from `raw.github
 
 ## Step 3: build
 
-**PowerPoint (the usual case).** Never draw a deck from scratch and never start from a blank or default PowerPoint. Build every deck from `template/Hiller-PowerPoint-Template-2027.pptx` with `scripts/build_deck.py`, which copies the template's own slides (logo, colors, fonts, locked brand art, real charts) and fills in your words, photos and numbers. `guide/powerpoint.md` shows how. Then render it and look at every slide before you hand it over.
+**PowerPoint (the usual case).** Never draw a deck from scratch and never start from a blank or default PowerPoint. Build every deck from `template/Hiller-PowerPoint-Template-2027.pptx` with `scripts/build_deck.py`, which copies the template's own slides (logo, colors, fonts, locked brand art, real charts) and fills in your words, photos and numbers. `guide/powerpoint.md` shows how. Then render it and look at every slide before you hand it over. If a general PowerPoint skill is available, use it only to render and check the file: never its from-scratch building, palettes or fonts.
 
 **Claude Slides decks and Claude Design pages.** Follow `guide/presentations.md`. Upload the logos, art and photos you use from this folder as assets.
 
@@ -39,7 +39,7 @@ Use `git clone` from `github.com`. Do not download single files from `raw.github
 1. **The Hiller logo goes on every slide and page.** In a template deck it is already there and locked. Elsewhere use the files in `assets/logos/`. Never type "Hiller" in a font in place of the logo, and never redraw the smiley.
 2. **Fonts: Aleo Bold for headlines, Montserrat for everything else.** No other fonts.
 3. **Navy is the hero, yellow is the spark.** Hiller Navy `#1D4F91` for headlines, covers and panels. Hiller Yellow `#FFDD00` for highlights and accents on navy. Red `#D40031` stays in the logo and urgent moments, never as text on navy. The old green is retired. No other colors.
-4. **Real Hiller photos only**, from `photos/` or ones the person supplies. Never AI-generated people, **never anyone wearing a face mask**, never a mirrored photo. Never put a real person's photo next to someone else's name.
+4. **Real Hiller photos only**, from `photos/` or ones the person supplies. Never AI-generated people, **never anyone wearing a face mask**, never a mirrored photo. Never put a real person's photo next to someone else's name. Skip photos whose description says they show the older van wrap (844-MYHILLER).
 5. **Light theme by default.** Navy is for covers, section breaks and closing slides.
 6. **No em dashes, no emoji, no chevron or arrow graphics.**
 7. **Never invent facts.** No made-up numbers, results, quotes, reviews, prices, warranties or product claims. Use only what the person gave you. Label example math as illustrative, and use a clear placeholder like `[GOAL %]` for anything you don't know. List every placeholder for the person.

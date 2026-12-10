@@ -304,7 +304,8 @@ def fill_text(shape, value, where):
 def fill_picture(slide, shape, value, where):
     if isinstance(value, str): value = {"file": value}
     f = value["file"]
-    path = f if os.path.isabs(f) else os.path.join(ROOT, f) if os.path.exists(os.path.join(ROOT, f)) else f
+    tries = [f] if os.path.isabs(f) else [os.path.join(ROOT, f), os.path.join(ROOT, "photos", f), f]
+    path = next((t for t in tries if os.path.exists(t)), f)   # "photos/x/y.jpg", "x/y.jpg" as in photos.json, or a given file
     if not os.path.exists(path): fail("%s: picture file not found: %s" % (where, f))
     part, rid = slide.part.get_or_add_image_part(path)
     blip = shape._element.xpath("./p:blipFill/a:blip")[0]
@@ -443,7 +444,7 @@ def main(spec_path, out_path):
             if sh is None or not sh.has_text_frame: continue
             ex_first = ex[0] if isinstance(ex, list) else ex
             ex_first = ex_first[0] if isinstance(ex_first, list) else ex_first
-            if not ex_first or ex_first.strip().isdigit() or ex_first.strip() in KEEP_AS_IS: continue
+            if not ex_first or ex_first.strip().isdigit() or ex_first.strip().lower() in {k.lower() for k in KEEP_AS_IS}: continue
             if ex_first.strip() in [pp.text.strip() for pp in sh.text_frame.paragraphs]:
                 leftovers.append("slide %d %s: %r" % (i, name, sh.text_frame.text[:60]))
     print("Built %s with %d slides." % (out_path, len(check.slides)))

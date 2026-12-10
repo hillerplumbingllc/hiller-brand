@@ -35,8 +35,9 @@ More rules for a deck people want to watch:
 
 - **Fill the layout.** Each layout is designed for an amount of content: a card meant for four lines looks empty with one. If your text fills less than half of a box, choose a smaller layout (icon rows, big numbers) or give it more substance. `build_deck.py` warns about boxes that are mostly empty.
 - **Never use the same layout on two slides in a row**, and don't repeat a layout more than twice in a deck.
-- **Use each photo only once per deck**, and pick photos that match the slide: the trade being discussed, a technician with a customer for customer-experience points, a tablet for coaching or reviews.
+- **Use each photo only once per deck**, never use a photo whose description says it shows the older van wrap (844-MYHILLER), and pick photos that match the slide: the trade being discussed, a technician with a customer for customer-experience points, a tablet for coaching or reviews.
 - **Six or fewer words in a headline when you can.** Short headlines and short lines beat full sentences on slides. Put the detail in the speaker notes.
+- **Don't say the same thing twice.** If two slides would list the same items (for example the GM's tools as both "your role" and "action items"), merge them into one slide and use the freed slide for something new.
 - **Vary the rhythm.** Follow a dense slide (chart, cards) with a simple one (statement, big photo). A section break or statement every 4 to 5 slides helps a longer deck breathe.
 
 ## 2. Write the plan (spec.json)
